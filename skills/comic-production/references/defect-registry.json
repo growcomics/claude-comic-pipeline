@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "version": 4,
-  "updated": "2026-09-02",
+  "version": 5,
+  "updated": "2026-10-11",
   "source_of_truth": "This JSON is the MACHINE-readable canonical defect taxonomy. The narrative registry (DEFECT-REGISTRY.md, same directory) is the human-readable companion — edit BOTH when adding a class. Studio's inc/defect-taxonomy.php is GENERATED from this file by ../scripts/gen_defect_taxonomy.py — never hand-edit that include.",
   "fields": {
    "id": "stable canonical ID (never renumbered; retire via deprecated:true)",
@@ -800,6 +800,58 @@
    "ck_type": null,
    "scanner_line": null,
    "prevention": "State a different camera in plain words on every rung (low looking up → high diagonal → knee-up → mirror → ECU) and an eyeline on the part that grew.",
+   "pick": true
+  },
+  {
+   "id": "CAM-11",
+   "slug": "ref_composition_copy",
+   "label": "Composition copied from a reference image",
+   "category": "CAM",
+   "severity": "major",
+   "frequency": "H",
+   "vision": "feasible",
+   "ck_type": null,
+   "scanner_line": "REF COMPOSITION COPY — the panel repeats the framing/layout of an attached reference (full-body turnaround sheet, wide location plate, or the previous page) instead of the camera the beat asks for.",
+   "prevention": "References define appearance, not camera placement. Write the camera first (shot name, distance, height, angle, crop line); attach bust/torso crops for close shots; never chain the previous page for framing.",
+   "pick": true
+  },
+  {
+   "id": "CAM-12",
+   "slug": "crop_line_ignored",
+   "label": "Crop line ignored (legs/feet in a chest-up shot)",
+   "category": "CAM",
+   "severity": "major",
+   "frequency": "H",
+   "vision": "feasible",
+   "ck_type": null,
+   "scanner_line": "CROP IGNORED — the spec banned legs/feet (chest-up / waist-up shot) but hips, legs or feet of a main character are visible.",
+   "prevention": "The bottom edge of the image cuts across her chest/ribs; stomachs, hips, legs and feet are completely outside the frame.",
+   "pick": true
+  },
+  {
+   "id": "CAM-13",
+   "slug": "perspective_size_inversion",
+   "label": "Perspective makes the biggest character read smallest",
+   "category": "CAM",
+   "severity": "major",
+   "frequency": "M",
+   "vision": "feasible",
+   "ck_type": null,
+   "scanner_line": "SIZE INVERSION — the character the story says is biggest reads smaller than the others because she is furthest from a low/worm's-eye camera.",
+   "prevention": "Put the character who must read biggest NEAREST the lens; the others crowd in behind her shoulders, smaller because they are further back.",
+   "pick": true
+  },
+  {
+   "id": "CAM-14",
+   "slug": "offscreen_character_leak",
+   "label": "Offscreen character leaks into an insert",
+   "category": "CAM",
+   "severity": "minor",
+   "frequency": "M",
+   "vision": "feasible",
+   "ck_type": null,
+   "scanner_line": "OFFSCREEN LEAK — an insert/close-up that should show only one subject (a fist and a face, a glove and abs) also shows the character who was meant to stay out of frame.",
+   "prevention": "Her body stays outside the frame; no other person visible.",
    "pick": true
   },
   {

@@ -14,6 +14,8 @@ A cinematic comic varies its shots deliberately. This guide covers the view cate
 - When writing the shot-type section of a panel prompt
 - During QA — check the camera assignments across the sequence as a whole, not just per-panel
 
+**Read first: `cutscene-camera-rules.md` (2026-10-11).** It is the measured fix for the full-body / knees-up default. It covers the shot-first prompt order, crop wording that works, the cutscene and action shot menu, how to keep refs from setting the camera, and camera-only re-shoots of approved panels.
+
 Pairs with **L1.5** in `lessons-learned.md` (view-aware chaining). L1.5 tells you which prior panel a new view can chain from; this guide tells you what view to assign in the first place.
 
 ---

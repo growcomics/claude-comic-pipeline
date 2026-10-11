@@ -617,6 +617,42 @@ L36–L48 for its prevention gates; those reservations stand.
 - **Repair**: re-roll with the camera clause hoisted to the front of the prompt.
 - **Links**: `size-taste-rules.md` §4 · `feedback_camera_must_change_every_rung` memory · L40.
 
+### CAM-11 · Composition copied from a reference image · `ref_composition_copy`
+- **Symptom**: the panel repeats the framing of an attached ref instead of the beat's camera. Examples: full-body sheets give full-body panels, and a wide plate gives a wide panel. With the previous page attached, the same three-in-a-row layout and the same foreground crates come back page after page (Three Wishes p38→p39→p41).
+- **Root cause**: refs carry composition as well as appearance. Troupe pages chain the previous page ("prev"). Character blocks say "exactly as in her turnaround sheet".
+- **Severity/Frequency**: MAJOR / H.
+- **Detect**: J (compare against the attached refs) · H.
+- **Prevent**: "References define appearance, not camera placement." Write the camera first. Use bust or torso crops for close shots, and never chain the previous page for framing.
+- **Repair**: a camera-only re-shoot of the approved panel (`cutscene-camera-rules.md` §7).
+- **Links**: `cutscene-camera-rules.md` §1, §6 · CAM-01 · CAM-03.
+
+### CAM-12 · Crop line ignored (legs/feet in a chest-up shot) · `crop_line_ignored`
+- **Symptom**: the spec banned legs and feet, but hips, legs or boots of a main character are in frame.
+- **Root cause**: "Cropped at the waist; no legs" is weak wording; it was ignored on ~60% of Three Wishes round-1 takes.
+- **Severity/Frequency**: MAJOR / H.
+- **Detect**: V (feasible) · J.
+- **Prevent**: name the edge and the body line it cuts: "The bottom edge of the image cuts across her chest; stomachs, hips, legs and feet are completely outside the frame."
+- **Repair**: re-roll with that wording as a new prompt key.
+- **Links**: `cutscene-camera-rules.md` §3 · CAM-06.
+
+### CAM-13 · Perspective makes the biggest character read smallest · `perspective_size_inversion`
+- **Symptom**: in a low or worm's-eye group shot, the character the story says is biggest looks smallest, because she is furthest from the lens. Three Wishes p39g: Viv shrank in all three low takes.
+- **Root cause**: perspective scale beats the size cue in the prompt.
+- **Severity/Frequency**: MAJOR / M on low-angle group growth shots.
+- **Detect**: J (with the story's size order) · H.
+- **Prevent**: put the biggest character NEAREST the lens, with the others behind her shoulders.
+- **Repair**: re-roll as "LOW HERO, BIGGEST NEAREST" (p39h, kept by the owner).
+- **Links**: `cutscene-camera-rules.md` §6 · BODY-01.
+
+### CAM-14 · Offscreen character leaks into an insert · `offscreen_character_leak`
+- **Symptom**: an impact or reaction insert that should hold one subject also shows the character meant to stay out of frame. Example: Chun-Li's face and buns behind the fist-on-cheek shot.
+- **Root cause**: both characters' refs are attached, so the model tries to show both.
+- **Severity/Frequency**: MINOR / M (owner's 10-07 tests: 5 of 24 takes).
+- **Detect**: V (feasible) · J.
+- **Prevent**: "her body stays outside the frame; no other person visible".
+- **Repair**: pick another take, or crop.
+- **Links**: `cutscene-camera-rules.md` §4.
+
 ## STYLE
 
 ### STYLE-01 · 2D/illustration drift · `style_2d_drift`

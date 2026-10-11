@@ -12,6 +12,25 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ---
 
+## 2026-10-11
+
+### Added
+
+- **Cutscene camera rules, the structural fix for the full-body / knees-up default** (`skills/comic-production/references/cutscene-camera-rules.md`, 11:40). Why: the owner raised it a sixth time and asked for a fix that goes around the full-body refs, using game-cutscene shots: over the shoulder, torso from below, torso side-on.
+  - **Measured causes.** A spotter audit of Three Wishes found 4 of 44 pages true full-body and 19 knees-up, with the same centred trio on p31/37/39/41/43. The causes were a camera block hard-coding "Framed from mid-thigh up", distances in feet, "all heads fully in frame", head-to-toe wardrobe lists, and previous-page refs.
+  - **The doc covers:**
+    - the shot-first prompt order, plus the line "References define appearance, not camera placement";
+    - crop wording that works ("bottom edge cuts across her chest; … completely outside the frame") versus "no legs", which failed on ~60% of takes;
+    - a cutscene shot menu, plus the owner's 10-07 action set (IMPACT STUDY, WHIPLASH IMPACT, REAR FOLLOW-THROUGH, NEAR-LENS PARRY, body-impact insert);
+    - a sequence budget of at most 1 full or wide panel in 8 and no symmetric rows;
+    - keeping refs from setting the camera;
+    - camera-only re-shoots of approved panels.
+  - **Validated on Three Wishes:** 11 pages re-shot, 64 takes at 0 credits, and the owner kept all 11.
+  - A pointer was added at the top of `cinematic-framing.md`.
+- **Registry v5: CAM-11 `ref_composition_copy`, CAM-12 `crop_line_ignored`, CAM-13 `perspective_size_inversion`, CAM-14 `offscreen_character_leak`.** Added in `defect-registry.json` + `DEFECT-REGISTRY.md`, with scanner lines and prevention text. `studio/inc/defect-taxonomy.php` was regenerated; the Studio deploy was not run.
+
+---
+
 ## 2026-09-02
 
 ### Added
