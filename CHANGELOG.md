@@ -14,6 +14,9 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ## 2026-11-17 (3DMC Studio Tools v2.11.0: 🌶 Spice ↻ Try next model)
 
+### Added (tools)
+- **`tools/spice-bakeoff/`**: the local scripts behind the 2026-11-17 Spice model bake-off (owner: "Commit them"). They are the comparison page server (localhost:8770, Siray key form, beast vs every Siray spicy model per past job), the Siray rerun scripts and the beast ComfyUI runner. Prompts and images stay outside git in `~/Downloads/beast/spice/`; the key is in `~/.config/siray/key`. See the folder README.
+
 ### Changed
 - **Released 2.11.0** (2026-11-17 22:50 PST): `flow-studio-deluxe/` regenerated with `build_deluxe.py --all`. Zips are live: `/toolbox/3dmc-studio-tools-v2.11.0.zip` (128,966 B, `a46e38a8…`, sha256-matched) and `admin/packages/flow-studio-deluxe-v2.11.0.zip` (129,791 B). `latest.json`, `extensions.json`, the /extensions/ and /toolbox/ pages, and Admin → What's new (`upd-studio-tools-2-11-0-try-next`) were updated. Site repo commit eca695c.
 
