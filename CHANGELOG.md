@@ -12,6 +12,13 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ---
 
+## 2026-11-29 (3DMC Studio Tools v2.11.1: 🌶 loads Flow images again)
+
+### Fixed
+- **🌶 Spice: "Couldn't load that image from Flow."** on every image (owner hit it on a Flow edit page, flow.google.com/u/5/…/edit/…). Cause: Flow now appends a signed query to every same-origin `/asb/` image URL (`…=s1600-rw?<one param>`, and `…=s0?<…>` for the edit page's full-size image). `sized()` swapped the size suffix by rewriting the last `=` of the whole URL, which landed inside that query, so every resized fetch returned 403 (measured live 2026-11-29: old rewrite 403, path-only rewrite 200 `image/jpeg` for s2048-rj, s384-rj, s128 and s0). `sized()` now rewrites the URL path only and keeps the query. With it, `loadImage()` (started 2026-11-23 on `fix/spice-viewer-load`) tries every source in turn: the 2048 px and as-shown `/asb/` copies, the small copy, the image on screen, and finally a canvas grab of the shown image. A failed load now gives the reason in the toast and logs each attempt to the console (host and path tail only, never the signed query). On the edit page the viewer image has no `data-media-id`, so the job's media id now comes from the `/edit/<id>` URL. Verified live on a flow.google.com edit page: the loader returns the 1376×768 original as JPEG on the first try. Not yet run end to end through the installed extension and Siray.
+
+---
+
 ## 2026-11-17 (3DMC Studio Tools v2.11.0: 🌶 Spice ↻ Try next model)
 
 ### Changed

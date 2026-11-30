@@ -22,7 +22,14 @@
     for (const k of kids.flat()) if (k != null && k !== false) n.append(k);
     return n;
   };
-  const sized = (src, suffix) => /\/asb\//.test(src || "") ? src.replace(/=[^=/]*$/, "") + "=" + suffix : src;
+  // The size suffix lives at the end of the /asb/ PATH. Since 2026-11 Flow appends a signed query to every /asb/ URL
+  // (…=s1600-rw?<one param>, measured live 2026-11-29); rewriting the last "=" of the whole URL cut into that query
+  // and every sized fetch came back 403 → "Couldn't load that image from Flow". Rewrite the path only, keep the query.
+  const sized = (src, suffix) => {
+    if (!/\/asb\//.test(src || "")) return src;
+    try { const u = new URL(src, location.href); u.pathname = u.pathname.replace(/=[^=/]*$/, "") + "=" + suffix; return u.href; }
+    catch (e) { return src; }
+  };
   // Flow's full-size viewer (…/project/<id>/edit/<id>) shows the ORIGINAL from a signed
   // https://flow-content.google/image/<media id>?Expires&KeyName&Signature URL (verified live 2026-11-16: 1376×768,
   // fetchable from the page as-is). Tiles use the same-origin /asb/ thumbnail. Either is an image we can send.
@@ -127,23 +134,60 @@
   }
 
   // ───── run ─────
-  async function dataUrl(src) {
+  let lastWhy = "";   // why the last load attempt failed, for the toast and the console
+  async function dataUrl(src, creds) {
+    if (!src) return null;
     try {
       // The signed flow-content.google URL answers CORS only WITHOUT cookies (verified live 2026-11-16: "omit" → 200
       // image/jpeg, "include" → blocked); the same-origin /asb/ path needs them.
-      const r = await fetch(src, { credentials: isViewerSrc(src) ? "omit" : "include" });
+      const r = await fetch(src, { credentials: creds || (isViewerSrc(src) ? "omit" : "include") });
       const ct = r.headers.get("content-type") || "";
-      if (!r.ok || !/^image\//.test(ct)) return null;
+      if (!r.ok || !/^image\//.test(ct)) { lastWhy = r.ok ? "not an image: " + (ct || "no type") : "HTTP " + r.status; return null; }
       const b = await r.blob();
       return await new Promise((res) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = () => res(null); fr.readAsDataURL(b); });
-    } catch (e) { return null; }
+    } catch (e) { lastWhy = String((e && e.message) || e).slice(0, 80); return null; }
   }
-  async function run(src, small, meta, opts) {
+  // Last resort: the pixels the page is already showing. A same-origin /asb/ image draws cleanly; a cross-origin one
+  // taints the canvas and throws, which only means this route is out too.
+  function fromShown(img) {
+    try {
+      if (!img || !img.isConnected || !img.complete || !img.naturalWidth) return null;
+      const c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight;
+      c.getContext("2d").drawImage(img, 0, 0);
+      return c.toDataURL("image/jpeg", 0.95);
+    } catch (e) { lastWhy = "canvas " + String((e && e.name) || e); return null; }
+  }
+  // Every way to get the image, best first. 2026-11-23: Flow's viewer now shows a same-origin /asb/…=s0?<sig> original (not
+  // flow-content.google), and its filmstrip thumbs carry no data-media-id, so the old "twin thumb" fallback found
+  // nothing and one failed fetch ended in "Couldn't load that image from Flow". Now each source is tried in turn.
+  async function loadImage(src, small, shown) {
+    const tries = [];
+    const add = (u, creds) => { if (u && !tries.some((t) => t[0] === u && t[1] === creds)) tries.push([u, creds]); };
+    if (/\/asb\//.test(src)) { add(sized(src, "s2048-rj")); add(src); }
+    else { add(src); add(src, isViewerSrc(src) ? "include" : "omit"); }
+    if (small && small !== src) { add(sized(small, "s2048-rj")); add(small); }
+    const now = shown && shown.isConnected ? (shown.currentSrc || shown.src) : "";
+    if (now && now !== src && usable(now)) add(/\/asb\//.test(now) ? sized(now, "s2048-rj") : now);
+    const log = [];
+    for (const [u, creds] of tries) {
+      const d = await dataUrl(u, creds);
+      if (d) return d;
+      log.push(new URL(u, location.href).host + " …" + u.split("?")[0].slice(-10) + (creds ? " (" + creds + ")" : "") + " → " + lastWhy);   // never log the signed query
+    }
+    const fetchWhy = lastWhy; lastWhy = "";
+    const d = fromShown(shown);
+    if (d) return d;
+    log.push("shown image → " + (lastWhy || "not on screen any more"));
+    lastWhy = fetchWhy || lastWhy;
+    console.warn("[3DMC 🌶] Couldn't load the image from Flow:\n" + log.join("\n"));
+    return null;
+  }
+  async function run(src, small, meta, opts, shown) {
     const key = progStart("up" + Date.now(), sized(small, "s128"));
     const remote = /^https:\/\/([a-z0-9-]+\.)*siray\.ai\//i.test(src);   // a Spice result: Siray reads its own URL
-    let [image, thumb] = remote ? [src, src] : await Promise.all([dataUrl(sized(src, "s2048-rj")), dataUrl(sized(small, "s384-rj"))]);
-    if (!image && small !== src) image = await dataUrl(sized(small, "s2048-rj"));   // viewer original refused → the 2048px copy of the same image
-    if (!image) { progEnd(key); toast("🌶 Couldn't load that image from Flow.", { err: true, ms: 8000 }); return; }
+    lastWhy = "";
+    let [image, thumb] = remote ? [src, src] : await Promise.all([loadImage(src, small, shown), dataUrl(sized(small, "s384-rj"))]);
+    if (!image) { progEnd(key); toast("🌶 Couldn't load that image from Flow (" + (lastWhy || "no image") + "). Reload the Flow tab and try again; the details are in the console.", { err: true, ms: 12000 }); return; }
     const res = await bg(Object.assign({ type: "fst-spice-run", image, thumb: thumb || "", src: meta }, opts));
     if (!res || !res.ok) { progEnd(key); toast("🌶 " + ((res && res.reason) || "Spice failed"), { err: true, ms: 10000, action: res && res.needKey ? { label: "Open Spice settings", run: () => openPage() } : null }); return; }
     mine.add(res.jobId);
@@ -158,11 +202,12 @@
     const src = img.currentSrc || img.getAttribute("src") || "";
     if (!usable(src)) { toast("🌶 That tile hasn't loaded yet — try again in a second.", { err: true }); return; }
     const tile = img.closest("flow-grid-tile-container");
-    const mid = img.getAttribute("data-media-id") || (isViewerSrc(src) ? viewerMediaId(src) : "");
+    const editId = (location.pathname.match(/\/edit\/([^/?#]+)/) || [])[1] || "";   // the viewer's /asb/ image has no data-media-id; its edit URL names it
+    const mid = img.getAttribute("data-media-id") || (isViewerSrc(src) ? viewerMediaId(src) : "") || (!tile && editId) || "";
     const twin = !/\/asb\//.test(src) && mid ? document.querySelector('img[data-media-id="' + CSS.escape(mid) + '"]') : null;   // the viewer's filmstrip thumb
     const small = twin && /\/asb\//.test(twin.currentSrc || twin.src) ? (twin.currentSrc || twin.src) : src;
     const meta = { id: mid, title: ((tile && tile.getAttribute("aria-label")) || "").slice(0, 160), projectId: (location.pathname.match(/\/project\/([^/]+)/) || [])[1] || "" };
-    return openBoxFor({ src, small, meta, ar: img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 0, heading: "🌶 Spice this image" });
+    return openBoxFor({ src, small, meta, shown: img, ar: img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 0, heading: "🌶 Spice this image" });
   }
   // A finished Spice result → the box again ("Spice again"). Siray takes the result's own URL as the input image,
   // so nothing is fetched here and nothing goes through Flow. The shape is read from the image itself.
@@ -200,7 +245,7 @@
       if (!p) { prompt.focus(); return; }
       const m = SP.modelById(model.value);
       closeBox();
-      run(src, small, meta, { prompt: p, model: m.id, size: size.value, n: m.n ? +count.value : 1, aspect, ar: S.ar });
+      run(src, small, meta, { prompt: p, model: m.id, size: size.value, n: m.n ? +count.value : 1, aspect, ar: S.ar }, S.shown);
     };
     const presets = (c.presets || []).slice(0, 12);
     const box = el("div", { id: "fsp-box" },
