@@ -22,8 +22,8 @@
     for (const k of kids.flat()) if (k != null && k !== false) n.append(k);
     return n;
   };
-  // The size suffix lives at the end of the /asb/ PATH. Since 2026-11 Flow appends a signed query to every /asb/ URL
-  // (…=s1600-rw?<one param>, measured live 2026-11-29); rewriting the last "=" of the whole URL cut into that query
+  // The size suffix lives at the end of the /asb/ PATH. On any account but the default one (…/u/N/…) Flow appends
+  // "?authuser=N" to every /asb/ URL (measured live 2026-11-29 / 12-09); rewriting the last "=" of the whole URL cut into that query
   // and every sized fetch came back 403 → "Couldn't load that image from Flow". Rewrite the path only, keep the query.
   const sized = (src, suffix) => {
     if (!/\/asb\//.test(src || "")) return src;

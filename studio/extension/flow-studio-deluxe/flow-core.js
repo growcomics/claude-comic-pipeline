@@ -22,7 +22,15 @@
   // ("…=s512-rw") and a record's lh3 URL carries NONE (it is itself a 512px thumbnail), so we
   // strip any existing "=<suffix>" and append "=s0" — that returns the original either way
   // (verified 2026-09-15: 512px thumb → 768×1376 / 1280×720 originals; "=s0" won over "=s1024").
-  const fullRes = (u) => u ? u.replace(/=[^=/]*$/, "") + "=s0" : u;
+  // The suffix is on the PATH. On any account but the default one (flow.google.com/u/N/…) Flow's /asb/ URLs end in
+  // "?authuser=N" (…=s512-rw?authuser=5); swapping the last "=" of the whole URL cut into that query → 403 on every
+  // full-res Download / → Studio / Review from those accounts (measured 2026-12-09: old 403, path-only 200 1376×768).
+  // Fixed 2.11.3, same bug as 🌶 in 2.11.1. Rewrite the path only and keep the query.
+  const fullRes = (u) => {
+    if (!u) return u;
+    try { const x = new URL(u, location.href); x.pathname = x.pathname.replace(/=[^=/]*$/, "") + "=s0"; return x.href; }
+    catch (e) { return u.replace(/=[^=/]*$/, "") + "=s0"; }
+  };
   // GET a labs.google API path as JSON: direct when the page IS labs.google, else via the worker.
   async function apiJson(path) {
     const url = API + path;
