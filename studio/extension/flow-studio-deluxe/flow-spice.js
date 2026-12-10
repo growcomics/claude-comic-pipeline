@@ -283,14 +283,32 @@
       tile.appendChild(b);
     }
   }
-  // Flow's full-size viewer (click a tile) has no grid tile, so a floating 🌶 sits on its top-left instead. The
-  // viewer image = the largest same-origin /asb/ <img> outside the grid that covers a good part of the window.
-  // Found by size, not by Flow's element names, so a viewer redesign doesn't break it.
+  // Flow's full-size view (click a tile) has no grid tile, so a floating 🌶 sits by the image instead.
   let viewBtn = null;
+  // 2026-12-09: Flow's edit view (…/edit/<id>) now draws the image with Konva on a <canvas> inside
+  // <flow-image-stage-editor>, with segment chips ("Character"…) and Edit / Animate pills over it: there is no <img>
+  // to find. The image on the stage is the filmstrip thumb marked aria-current (same /asb/ base, measured live: the
+  // stage's 1248×832 =s0 original and the 512×341 thumb share it), and Konva fits it "contain", centred in the canvas.
+  // The content script can't read the page's Konva object, so the drawn rect is worked out from the canvas and the
+  // thumb's shape.
+  function stageView() {
+    const ed = document.querySelector("flow-image-stage-editor");
+    const cv = ed && ed.querySelector("canvas");
+    const th = ed && document.querySelector('flow-navigation-rail-thumbnail button[aria-current="true"] img, button[aria-current="true"] img.thumbnail-image');
+    if (!cv || !th || !th.naturalWidth || !usable(th.currentSrc || th.getAttribute("src") || "")) return null;
+    const r = cv.getBoundingClientRect();
+    if (r.width < 200 || r.height < 200) return null;
+    const ar = th.naturalWidth / th.naturalHeight;
+    let w = r.width, h = w / ar;
+    if (h > r.height) { h = r.height; w = h * ar; }
+    return { img: th, stage: true, rect: { left: r.left + (r.width - w) / 2, top: r.top + (r.height - h) / 2, width: w, height: h } };
+  }
+  // The older full-size viewer: the largest same-origin /asb/ <img> outside the grid that covers a good part of the
+  // window. Found by size, not by Flow's element names, so a viewer redesign doesn't break it.
   function viewerImg() {
     let best = null, area = 0;
     for (const img of document.querySelectorAll("img")) {
-      if (img.closest("flow-grid-tile-container, #fsp-veil")) continue;
+      if (img.closest("flow-grid-tile-container, #fsp-veil, flow-navigation-rail-thumbnail")) continue;
       if (!usable(img.currentSrc || img.getAttribute("src") || "")) continue;
       const r = img.getBoundingClientRect();
       // Big in EITHER direction: a portrait original in a wide window is tall but narrow (measured 2026-11-17: an
@@ -300,23 +318,33 @@
     }
     return best;
   }
+  function viewTarget() {
+    const st = stageView();
+    if (st) return st;
+    const img = viewerImg();
+    return img ? { img, stage: false, rect: img.getBoundingClientRect() } : null;
+  }
   function placeViewBtn() {
-    const img = active ? viewerImg() : null;
-    if (!img) { if (viewBtn) viewBtn.style.display = "none"; return; }
+    const t = active ? viewTarget() : null;
+    if (!t) { if (viewBtn) viewBtn.style.display = "none"; return; }
     if (!viewBtn || !viewBtn.isConnected) {
       viewBtn = el("button", { class: "fsp-btn fsp-view", title: "🌶 Spice this image (Siray, your own key)" }, "🌶");
       viewBtn.addEventListener("pointerdown", (e) => e.stopPropagation());
-      viewBtn.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); const cur = viewerImg(); if (cur) openBox(cur); });
+      viewBtn.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); const cur = viewTarget(); if (cur) openBox(cur.img); });
       document.documentElement.appendChild(viewBtn);
     }
-    const r = img.getBoundingClientRect();
-    Object.assign(viewBtn.style, { display: "", position: "fixed", left: Math.max(4, r.left + 12) + "px", top: Math.max(4, r.top + 12) + "px", zIndex: "2147483000", width: "40px", height: "40px", fontSize: "21px", lineHeight: "38px" });
+    const r = t.rect;
+    // On the canvas stage Flow puts its own chips on the image, so the 🌶 sits just OUTSIDE its top-left corner
+    // (inside the image only when there's no room on the left).
+    const left = t.stage ? (r.left >= 56 ? r.left - 50 : r.left + 12) : r.left + 12;
+    const top = t.stage ? r.top : r.top + 12;
+    Object.assign(viewBtn.style, { display: "", position: "fixed", left: Math.max(4, left) + "px", top: Math.max(4, top) + "px", zIndex: "2147483000", width: "40px", height: "40px", fontSize: "21px", lineHeight: "38px" });
   }
   function start() {
     if (active) return; active = true; ensureStyle(); decorate();
     placeViewBtn();
     mo = new MutationObserver(() => { clearTimeout(mo._t); mo._t = setTimeout(() => { decorate(); placeViewBtn(); }, 150); });
-    mo.observe(document.body, { childList: true, subtree: true });
+    mo.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["aria-current"] });   // aria-current: another filmstrip image picked → its shape moves the 🌶
     scrollH = () => { clearTimeout(self.__fspS); self.__fspS = setTimeout(() => { decorate(); placeViewBtn(); }, 120); };
     addEventListener("scroll", scrollH, true);
     addEventListener("resize", scrollH);

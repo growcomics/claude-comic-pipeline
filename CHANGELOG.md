@@ -12,6 +12,13 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ---
 
+## 2026-12-09 (3DMC Studio Tools v2.11.2: 🌶 on Flow's new canvas edit view)
+
+### Fixed
+- **No 🌶 on Flow's edit view** (owner report: "the Spice button doesn't seem to display there anymore"). Flow's edit page (`…/edit/<id>`) no longer shows the image as an `<img>`: it draws it with Konva on a `<canvas>` inside `<flow-image-stage-editor>`, with segment chips ("Character"…) and Edit / Animate pills over it. The 🌶 looked for the largest `/asb/` `<img>` and found none. It now takes the image from the filmstrip thumb marked `aria-current="true"` (`flow-navigation-rail-thumbnail`), which has the same `/asb/` base as the stage's `=s0` original, and works out where the image is drawn from the canvas box and the thumb's shape (Konva fits it "contain", centred). Measured live 2026-12-09: computed rect 287,100 827×551 = Konva's own; the 2048 px fetch returns the 1248×832 original as JPEG. On the stage the 🌶 sits just outside the image's top-left corner so it stays clear of Flow's chips; it moves when another filmstrip image is picked (the observer now also watches `aria-current`). The old `<img>` viewer path stays as a fallback. Grid tiles are unchanged. Not yet run through the installed extension.
+
+---
+
 ## 2026-11-29 (3DMC Studio Tools v2.11.1: 🌶 loads Flow images again)
 
 ### Changed
