@@ -14,6 +14,9 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ## 2026-12-09 (3DMC Studio Tools v2.11.3: full-res Download fixed on extra Google accounts)
 
+### Changed
+- **Released 2.11.3** (2026-12-09 21:34 PST): zips live at `/toolbox/3dmc-studio-tools-v2.11.3.zip` (131,021 B, `8b1410c8…`, sha256-matched) and `admin/packages/flow-studio-deluxe-v2.11.3.zip` (131,847 B). `latest.json`, `extensions.json`, the /extensions/ and /toolbox/ pages, and Admin → What's new (`upd-studio-tools-2-11-3-fullres-authuser`) were updated. Site repo commit 99e4522.
+
 ### Fixed
 - **Full-res Download / → Studio / Auto-sync / Review returned 403 on every image from a non-default account.** On `flow.google.com/u/N/…` Flow's `/asb/` image URLs end in `?authuser=N` (`…=s512-rw?authuser=5`). `fullRes()` in `flow-core.js` swapped the size suffix by rewriting the last `=` of the whole URL, which landed inside `authuser=`, so every full-res URL was broken. It now rewrites the URL path only and keeps the query. Measured live 2026-12-09 on a `/u/5` project: old URL 403, new URL 200 at 1376×768 (the shown tile is 512 px). On the default account (no query) both forms already worked. Same root cause as the 🌶 load bug fixed in 2.11.1; the comments there called the query a signature, and now say what it is (`authuser`).
 
