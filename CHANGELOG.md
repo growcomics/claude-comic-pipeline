@@ -14,6 +14,9 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ## 2026-12-09 (3DMC Studio Tools v2.11.2: 🌶 on Flow's new canvas edit view)
 
+### Changed
+- **Released 2.11.2** (2026-12-09 21:21 PST): `flow-studio-deluxe/` regenerated with `build_deluxe.py --all`. Zips are live: `/toolbox/3dmc-studio-tools-v2.11.2.zip` (130,747 B, `a38c9eb9…`, sha256-matched) and `admin/packages/flow-studio-deluxe-v2.11.2.zip` (131,572 B). `latest.json`, `extensions.json`, the /extensions/ and /toolbox/ pages, and Admin → What's new (`upd-studio-tools-2-11-2-stage-view`) were updated. Site repo commit 2e86bd6.
+
 ### Fixed
 - **No 🌶 on Flow's edit view** (owner report: "the Spice button doesn't seem to display there anymore"). Flow's edit page (`…/edit/<id>`) no longer shows the image as an `<img>`: it draws it with Konva on a `<canvas>` inside `<flow-image-stage-editor>`, with segment chips ("Character"…) and Edit / Animate pills over it. The 🌶 looked for the largest `/asb/` `<img>` and found none. It now takes the image from the filmstrip thumb marked `aria-current="true"` (`flow-navigation-rail-thumbnail`), which has the same `/asb/` base as the stage's `=s0` original, and works out where the image is drawn from the canvas box and the thumb's shape (Konva fits it "contain", centred). Measured live 2026-12-09: computed rect 287,100 827×551 = Konva's own; the 2048 px fetch returns the 1248×832 original as JPEG. On the stage the 🌶 sits just outside the image's top-left corner so it stays clear of Flow's chips; it moves when another filmstrip image is picked (the observer now also watches `aria-current`). The old `<img>` viewer path stays as a fallback. Grid tiles are unchanged. Not yet run through the installed extension.
 
