@@ -506,11 +506,13 @@
     "nyx",
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "low-angle full shot, 28mm, slight upward tilt \u2014 composed for a 2:3 frame",
-   "action": "Nyx and Tess level up in a burst of light; Nyx smirks with hands clasped behind her head while Tess laughs, fists flexed and the cleaver resting at her side; their clothes stretch and rip as their bodies grow.",
+   "action": "On the canyon floor beside the fallen column, Nyx and Tess level up in a burst of golden light; Nyx smirks with hands clasped behind her head while Tess laughs, fists flexed and the cleaver resting at her side; their clothes stretch and rip as their bodies grow.",
    "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt; nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p16-05"
+   ],
    "dialogue": [
     {
      "speaker": "BROADCAST",
@@ -538,7 +540,11 @@
     }
    ],
    "sfx": "BAAM! (x9, small, scattered)",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded",
+   "popups": [
+    "+1,800 XP",
+    "+1,800 XP"
+   ]
   },
   "plan": {
    "id": "p17-01",
@@ -569,7 +575,7 @@
    "spatial_rules": [
     "Tess: 2 hands, one fist raised, one gripping the cleaver; Nyx: 2 hands behind her head; total 4 hands"
    ],
-   "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+   "lighting": "radiant golden level-up glow around the figures, canyon daylight and settling dust behind, strong rim light"
   }
  },
  {
@@ -580,11 +586,13 @@
     "nyx",
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "medium two-shot, 35mm, eye level",
-   "action": "Nyx and Tess stand facing each other amid clouds, admiring each other's new bodies; Nyx plants a hand on her hip while Tess gestures toward her with an open hand.",
+   "action": "Nyx and Tess stand facing each other on the canyon floor in the settling dust, admiring each other's new bodies; Nyx plants a hand on her hip while Tess gestures toward her with an open hand.",
    "costume_state": "tess: sleeveless ripped black tee, frayed denim cutoffs, belt; nyx: leotard, thigh-high boots torn",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p16-04"
+   ],
    "dialogue": [
     {
      "speaker": "Nyx",
@@ -592,12 +600,12 @@
     }
    ],
    "sfx": "",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p18-01",
-   "aspect": "16:9",
-   "camera": "medium two-shot, 35mm, eye level",
+   "aspect": "3:2",
+   "camera": "medium two-shot, 35mm, eye level \u2014 composed for a 3:2 frame",
    "turnarounds": {
     "tess": "turnaround_t3",
     "nyx": "turnaround_t1b"
@@ -620,7 +628,7 @@
    "spatial_rules": [
     "Nyx: 2 hands, one on hip, one at side; Tess: 2 hands, one gesturing, one on belt; total 4 hands"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
   }
  },
  {
@@ -630,11 +638,13 @@
    "characters": [
     "tess"
    ],
-   "location": null,
+   "location": "lair",
    "camera": "medium close-up, low and tight, 35mm, slightly toward camera \u2014 composed for a 9:16 frame",
-   "action": "Stylised black studio void with cyan halftone dots. Against a black background with cyan halftone, Tess flexes a giant bicep toward the lens and grins, bragging.",
+   "action": "On the canyon floor in the settling dust, Tess flexes a giant bicep toward the lens and grins, bragging. The flexed arm grows from her shoulder; both arms clearly attached at the shoulders, other hand on her hip.",
    "costume_state": "tess: sleeveless torn tee, denim shorts with frayed white pocket lining",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p16-04"
+   ],
    "dialogue": [
     {
      "speaker": "Tess",
@@ -642,7 +652,10 @@
     }
    ],
    "sfx": "",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded",
+   "popups": [
+    "MIGHT 25"
+   ]
   },
   "plan": {
    "id": "p18-02",
@@ -665,7 +678,7 @@
    "spatial_rules": [
     "Tess: 2 hands, one in a flex, one on hip"
    ],
-   "lighting": "Graphic cyan rim light on black, strong key from the front-left."
+   "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
   }
  },
  {
@@ -676,11 +689,13 @@
     "nyx",
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "tall frame, low-angle wide, 28mm \u2014 composed for a 9:16 frame",
-   "action": "Nyx leaps high across the upper half of the frame, arms flung wide; below her Tess swings the spiked cleaver one-handed and rests it across her thighs, grinning up at Nyx.",
+   "action": "On the canyon floor, Nyx leaps high across the upper half of the frame, arms flung wide; below her Tess swings the spiked cleaver one-handed and rests it across her thighs, grinning up at Nyx.",
    "costume_state": "tess: sleeveless tee, denim cutoffs; nyx: leotard, thigh-high boots",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p16-04"
+   ],
    "dialogue": [
     {
      "speaker": "Nyx",
@@ -688,7 +703,7 @@
     }
    ],
    "sfx": "",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p18-03",
@@ -720,7 +735,7 @@
    "spatial_rules": [
     "Nyx: 2 hands spread wide; Tess: 1 hand on the cleaver, 1 on hip; total 4 hands"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
   }
  },
  {
@@ -964,11 +979,13 @@
     "nyx",
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair-shattered",
    "camera": "medium wide shot from behind, 35mm \u2014 composed for a 3:4 frame",
-   "action": "From behind, Nyx and Tess stand on a cliff edge looking up at a large glowing stat panel in the sky; Tess recoils slightly as the numbers resolve. Seen from behind, Nyx's leotard fully covers her hips and buttocks (a full-coverage cut, no bare skin below the waist except her legs).",
+   "action": "From behind, Nyx and Tess stand on the broken edge of the shattered plateau looking up at a large glowing stat panel floating in the sky; Tess recoils slightly as the numbers resolve. Seen from behind, Nyx's leotard fully covers her hips and buttocks (a full-coverage cut, no bare skin below the waist except her legs).",
    "costume_state": "tess: sleeveless torn tee; nyx: leotard, bare back",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p19-05"
+   ],
    "dialogue": [
     {
      "speaker": "HUD",
@@ -980,7 +997,7 @@
     }
    ],
    "sfx": "",
-   "source_flag": "none"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p20-01",
@@ -1011,7 +1028,7 @@
    "spatial_rules": [
     "Nyx: 2 hands crossed at her waist; Tess: 1 hand raised, 1 at her side; total 4 hands"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures. Blank glowing cyan interface panel adds a cool light."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  },
  {
@@ -1021,11 +1038,13 @@
    "characters": [
     "tess"
    ],
-   "location": null,
+   "location": "lair-shattered",
    "camera": "close-up, slightly low angle, 50mm \u2014 composed for a 5:4 frame",
-   "action": "Stylised starry green-teal void. Against a starry green-teal background, Tess tilts her head up and shouts in protest, one fist clenched.",
+   "action": "On the shattered plateau, Tess tilts her head up toward the floating stat panel and shouts in protest, one fist clenched.",
    "costume_state": "tess: torn black tee neckline",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p19-05"
+   ],
    "dialogue": [
     {
      "speaker": "Tess",
@@ -1033,12 +1052,12 @@
     }
    ],
    "sfx": "",
-   "source_flag": "none"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p20-02",
-   "aspect": "5:4",
-   "camera": "close-up, slightly low angle, 50mm \u2014 composed for a 5:4 frame",
+   "aspect": "16:9",
+   "camera": "close-up, slightly low angle, 50mm",
    "turnarounds": {
     "tess": "turnaround_t3"
    },
@@ -1055,7 +1074,7 @@
    "spatial_rules": [
     "Tess: 1 visible fist, other hand out of frame"
    ],
-   "lighting": "Cool teal ambient glow with soft starlight rim."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  },
  {
@@ -1065,11 +1084,13 @@
    "characters": [
     "nyx"
    ],
-   "location": null,
+   "location": "lair-shattered",
    "camera": "close-up, 50mm, eye level \u2014 composed for a 5:4 frame",
-   "action": "Stylised starry green-teal void. Against a starry green-teal background, Nyx looks up with a wry smile and shrugs, making a joke.",
+   "action": "On the shattered plateau, Nyx looks up at the floating panel with a wry smile and shrugs, making a joke.",
    "costume_state": "nyx: bare shoulders",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p19-05"
+   ],
    "dialogue": [
     {
      "speaker": "HUD",
@@ -1081,12 +1102,12 @@
     }
    ],
    "sfx": "",
-   "source_flag": "none"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p20-03",
-   "aspect": "5:4",
-   "camera": "close-up, 50mm, eye level \u2014 composed for a 5:4 frame",
+   "aspect": "16:9",
+   "camera": "close-up, 50mm, eye level",
    "turnarounds": {
     "nyx": "turnaround_t1"
    },
@@ -1105,7 +1126,7 @@
    "spatial_rules": [
     "Nyx: hands out of frame"
    ],
-   "lighting": "Cool teal ambient glow with soft starlight rim."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  },
  {
@@ -1118,9 +1139,11 @@
    ],
    "location": "lair-shattered",
    "camera": "wide low-angle shot, 24mm, looking up the stairs \u2014 composed for a 5:4 frame",
-   "action": "Nyx and Tess descend a purple rock stairwell toward the camera into a starry cyan void; Nyx glances sideways at Tess as she speaks, and Tess walks forward with determination.",
+   "action": "Nyx and Tess descend the purple rock stairwell of the shattered plateau toward the camera, the open blue daytime sky above them and a faint cyan glow rising from the stairwell's depths below; Nyx glances sideways at Tess as she speaks, and Tess walks forward with determination.",
    "costume_state": "tess: sleeveless tee, denim cutoffs, belt, white sneakers; nyx: leotard, thigh-high boots torn at thigh, white gloves",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p19-05"
+   ],
    "dialogue": [
     {
      "speaker": "Nyx",
@@ -1128,7 +1151,7 @@
     }
    ],
    "sfx": "",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p20-04",
@@ -1156,7 +1179,7 @@
    "spatial_rules": [
     "Nyx: 2 hands, one on the rock wall, one swinging; Tess: 2 fists at her sides; total 4 hands"
    ],
-   "lighting": "Cool cyan starlight from the void below, purple rock rimlit."
+   "lighting": "canyon daylight from the open blue sky above, cool cyan glow rising from below, purple rock rimlit"
   }
  },
  {
@@ -1180,7 +1203,12 @@
     }
    ],
    "sfx": "",
-   "source_flag": "none"
+   "source_flag": "none",
+   "board": true,
+   "drawn_text": [
+    "GLOBAL BROADCAST",
+    "FLOOR 1 \u00b7 TOP 10 SURVIVORS"
+   ]
   },
   "plan": {
    "id": "p21-01",
@@ -1209,11 +1237,13 @@
     "nyx",
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair-shattered",
    "camera": "medium close-up two-shot, low angle, 35mm, cut at chest \u2014 composed for a 3:2 frame",
-   "action": "Nyx and Tess tilt their heads up toward a leaderboard in the sky; Tess frowns and says she dislikes it while Nyx points up questioningly.",
+   "action": "On the shattered plateau, Nyx and Tess tilt their heads up toward a leaderboard floating in the sky; Tess frowns and says she dislikes it while Nyx points up questioningly.",
    "costume_state": "tess: sleeveless torn black tee; nyx: leotard",
-   "continuity_refs": [],
+   "continuity_refs": [
+    "p19-05"
+   ],
    "dialogue": [
     {
      "speaker": "Tess",
@@ -1221,7 +1251,7 @@
     }
    ],
    "sfx": "",
-   "source_flag": "suggestive"
+   "source_flag": "regrounded"
   },
   "plan": {
    "id": "p21-02",
@@ -1251,7 +1281,7 @@
    "spatial_rules": [
     "Nyx: 1 hand pointing up, 1 at her side; Tess: 2 hands folded across her chest; total 4 hands"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  }
 ]

@@ -1,0 +1,79 @@
+{
+ "job": "page:p18-02b",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "ccb2c2a0",
+ "winner_file": "_flow/page__p18-02b__a16x9/ccb2c2a0.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "ccb2c2a0",
+   "file": "_flow/page__p18-02b__a16x9/ccb2c2a0.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "1d03eb33",
+   "file": "_flow/page__p18-02b/1d03eb33.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "817fee97",
+   "file": "_flow/page__p18-02b/817fee97.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "9a23e9c7",
+   "file": "_flow/page__p18-02b/9a23e9c7.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "cf8be7ed",
+   "file": "_flow/page__p18-02b/cf8be7ed.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "809b3e0f",
+   "file": "_flow/page__p18-02b__a16x9/809b3e0f.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "a1082433",
+   "file": "_flow/page__p18-02b__a16x9/a1082433.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "fd24fa4f",
+   "file": "_flow/page__p18-02b__a16x9/fd24fa4f.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Purple canyon arch/column/eggs real place; back double-biceps, back is widest mass; covered.",
+ "pass": true
+}

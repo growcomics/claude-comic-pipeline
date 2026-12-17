@@ -1,76 +1,80 @@
 {
  "job": "page:p17-01b",
- "judge": "sonnet-fresh-closeup",
- "winner": "0442ea5a",
- "winner_file": "_flow/page__p17-01b__a4x5/0442ea5a.jpg",
+ "pass": true,
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "beebe4bf",
+ "winner_file": "_flow/page__p17-01b__a4x5/beebe4bf.jpg",
  "winner_aspect": "4:5",
  "ranked": [
   {
-   "flow_id": "0442ea5a",
-   "file": "_flow/page__p17-01b__a4x5/0442ea5a.jpg",
+   "flow_id": "beebe4bf",
+   "file": "_flow/page__p17-01b__a4x5/beebe4bf.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "best: ecstatic open-mouth shout, golden backlight, face-card dark hair, torn tee covers chest",
-   "pass": true
+   "notes": "winner"
   },
   {
-   "flow_id": "043255c5",
-   "file": "_flow/page__p17-01b__a4x5/043255c5.jpg",
+   "flow_id": "50b062af",
+   "file": "_flow/page__p17-01b/50b062af.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "5aad30c3",
+   "file": "_flow/page__p17-01b/5aad30c3.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "6d38342d",
+   "file": "_flow/page__p17-01b/6d38342d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "aef17851",
+   "file": "_flow/page__p17-01b/aef17851.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0237cce0",
+   "file": "_flow/page__p17-01b__a4x5/0237cce0.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "good, ecstatic, less head-tip than winner",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "4e831e70",
-   "file": "_flow/page__p17-01b__a4x5/4e831e70.jpg",
+   "flow_id": "3f87eb09",
+   "file": "_flow/page__p17-01b__a4x5/3f87eb09.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "head tipped back, eyes squint-closed, strong but hair lighter than card",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "845dd7e9",
-   "file": "_flow/page__p17-01b__a4x5/845dd7e9.jpg",
+   "flow_id": "57403fb3",
+   "file": "_flow/page__p17-01b__a4x5/57403fb3.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "good shout, hair lighter",
-   "pass": true
-  },
-  {
-   "flow_id": "00ceecd1",
-   "file": "_flow/page__p17-01b/00ceecd1.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "good, wide framing, lighting slightly flat",
-   "pass": true
-  },
-  {
-   "flow_id": "2bc09b15",
-   "file": "_flow/page__p17-01b/2bc09b15.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "laughing, eyes closed, hair lighter",
-   "pass": true
-  },
-  {
-   "flow_id": "872a135e",
-   "file": "_flow/page__p17-01b/872a135e.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "eyes closed, mild",
-   "pass": true
-  },
-  {
-   "flow_id": "dc40ece8",
-   "file": "_flow/page__p17-01b/dc40ece8.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "good, eyes open, less golden",
-   "pass": true
+   "notes": ""
   }
  ],
- "tags": [],
- "notes_main": "tall frame, golden light, head tipped, wide-open shout; subtitle zone holds only black tee",
- "pass": true
+ "tags": [
+  "reground",
+  "closeup",
+  "real-location-ok"
+ ],
+ "notes_main": "Ecstatic head-back shout, golden sparks, purple canyon, muscle growth visible. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

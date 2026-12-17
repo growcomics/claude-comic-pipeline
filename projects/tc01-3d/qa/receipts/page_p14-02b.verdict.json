@@ -1,76 +1,84 @@
 {
  "job": "page:p14-02b",
  "pass": true,
- "judge": "sonnet-fresh-closeup",
- "winner": "c15ce7f4",
- "winner_file": "_flow/page__p14-02b__a4x5/c15ce7f4.jpg",
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "8ebce1ee",
+ "winner_file": "_flow/page__p14-02b__a4x5/8ebce1ee.jpg",
  "winner_aspect": "4:5",
  "ranked": [
   {
-   "flow_id": "0eed129b",
-   "file": "_flow/page__p14-02b/0eed129b.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, restrained smile"
-  },
-  {
-   "flow_id": "830e2657",
-   "file": "_flow/page__p14-02b/830e2657.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, strong rim light"
-  },
-  {
-   "flow_id": "b5857b1f",
-   "file": "_flow/page__p14-02b/b5857b1f.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, less eager"
-  },
-  {
-   "flow_id": "eda72715",
-   "file": "_flow/page__p14-02b/eda72715.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, plain"
-  },
-  {
-   "flow_id": "5183fec2",
-   "file": "_flow/page__p14-02b__a4x5/5183fec2.jpg",
+   "flow_id": "8ebce1ee",
+   "file": "_flow/page__p14-02b__a4x5/8ebce1ee.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, cave lighting"
+   "notes": "winner"
   },
   {
-   "flow_id": "8cef4d64",
-   "file": "_flow/page__p14-02b__a4x5/8cef4d64.jpg",
+   "flow_id": "693f77c4",
+   "file": "_flow/page__p14-02b/693f77c4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "6ea642a5",
+   "file": "_flow/page__p14-02b/6ea642a5.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "9e4d2631",
+   "file": "_flow/page__p14-02b/9e4d2631.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "09c4fce2",
+   "file": "_flow/page__p14-02b__a4x5/09c4fce2.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, tall, arch"
+   "notes": ""
   },
   {
-   "flow_id": "a841cde0",
-   "file": "_flow/page__p14-02b__a4x5/a841cde0.jpg",
+   "flow_id": "fac73a72",
+   "file": "_flow/page__p14-02b__a4x5/fac73a72.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, profile"
+   "notes": ""
   },
   {
-   "flow_id": "c15ce7f4",
-   "file": "_flow/page__p14-02b__a4x5/c15ce7f4.jpg",
+   "flow_id": "45355550",
+   "file": "_flow/page__p14-02b/45355550.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "Nyx hair partial figure at frame edge (C1)"
+   ],
+   "notes": ""
+  },
+  {
+   "flow_id": "55ab6757",
+   "file": "_flow/page__p14-02b__a4x5/55ab6757.jpg",
    "aspect": "4:5",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "best eager reckless grin, wide bright eyes"
+   "pass": false,
+   "blocking_defects": [
+    "purple partial figure bottom right (C1)"
+   ],
+   "notes": ""
   }
  ],
- "tags": [],
- "notes_main": "Eager bright-eyed open-mouth grin, pink Nyx rim light matches parent."
+ "tags": [
+  "reground",
+  "closeup",
+  "real-location-ok"
+ ],
+ "notes_main": "Eager grin, lair arch and canyon, clean single figure. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

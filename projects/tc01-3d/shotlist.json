@@ -610,11 +610,13 @@
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "medium close-up, three-quarter back view over her shoulder, 50mm \u2014 composed for a 1:1 frame",
-     "action": "Against a flat green-tinted alarm backdrop, Tess glances back over her shoulder as a blank glowing red warning panel pops up beside her.",
+     "action": "On the grassy dusk hillside below the red cliffs, Tess glances back over her shoulder as a blank glowing red warning panel pops up beside her.",
      "costume_state": "tess: black tee, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p08-03"
+     ],
      "dialogue": [
       {
        "speaker": "HUD",
@@ -626,7 +628,7 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p08-05",
@@ -745,7 +747,11 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "none",
+     "popups": [
+      "LEVEL UP! \u2022 4 STAT POINTS",
+      "+30 XP"
+     ]
     }
    ]
   },
@@ -776,14 +782,16 @@
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "close-up on the face, 85mm",
-     "action": "Against a flat green-lit backdrop, Tess narrows her eyes as she focuses on something far away.",
+     "action": "In the open meadow, Tess narrows her eyes as she focuses on something far away across the valley.",
      "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p10-05"
+     ],
      "dialogue": [],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p10-03",
@@ -804,11 +812,13 @@
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "close-up on the face, 85mm \u2014 composed for a 1:1 frame",
-     "action": "Against a flat green backdrop, Tess grimaces then grins in amazement, eyes wide as she stares into the distance.",
+     "action": "In the open meadow, Tess grimaces then grins in amazement, eyes wide as she stares into the distance across the valley.",
      "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p10-05"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -816,7 +826,7 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p10-05",
@@ -846,11 +856,13 @@
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "medium shot from behind, 50mm \u2014 composed for a 5:4 frame",
-     "action": "Against a flat green-lit backdrop, Tess stands at left seen from behind and taps a blank glowing cyan menu panel with one finger; a large cleaver rests at her hip.",
+     "action": "In the meadow, Tess stands at left seen from behind and taps a blank glowing cyan menu panel with one finger; a large cleaver rests at her hip.",
      "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p10-05"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -862,14 +874,14 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p10-06b",
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; jaw set, eyes narrowed in decision, green menu glow on her face. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
@@ -888,18 +900,23 @@
      ],
      "sfx": "",
      "source_flag": "dialogue-closeup",
-     "parent": "p10-06"
+     "parent": "p10-06",
+     "popups": [
+      "MIGHT 1 \u2192 5"
+     ]
     },
     {
      "panel_id": "p10-07",
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
-     "action": "Against a flat orange backdrop, Tess hoists the big cleaver onto her shoulder with one hand and flexes her other arm, testing the weight.",
+     "action": "In the meadow, Tess hoists the big cleaver onto her shoulder with one hand and flexes her other arm, testing the weight.",
      "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p10-05"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -907,7 +924,31 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded",
+     "popups": [
+      "POWER UP!",
+      "MIGHT +4"
+     ]
+    },
+    {
+     "panel_id": "p10-07b",
+     "characters": [
+      "tess"
+     ],
+     "location": "floor1-hills",
+     "camera": "extreme close-up on the upper arm, 85mm, slightly low angle",
+     "action": "Body close-up: Tess's bicep swelling for the first time as she curls her arm, the torn tee sleeve riding up and pulling tight around it, her other hand pressing the new muscle in disbelief. Skin sheen, veins faint. No text, no lettering.",
+     "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+     "continuity_refs": [
+      "p10-07"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p10-07",
+     "popups": [
+      "ARMS +2"
+     ]
     }
    ]
   },
@@ -940,7 +981,10 @@
       }
      ],
      "sfx": "SWING",
-     "source_flag": "none"
+     "source_flag": "none",
+     "popups": [
+      "+8 XP"
+     ]
     },
     {
      "panel_id": "p11-02",
@@ -992,18 +1036,24 @@
       }
      ],
      "sfx": "SHHKK!",
-     "source_flag": "none"
+     "source_flag": "none",
+     "popups": [
+      "LEVEL 4 \u00b7 MIGHT +2",
+      "+16 XP"
+     ]
     },
     {
      "panel_id": "p11-04",
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "floor1-hills",
      "camera": "medium close-up, 50mm \u2014 composed for a 2:3 frame",
-     "action": "Against a black and orange backdrop, Tess grins and flexes a huge bicep, her shirt seams straining and splitting at the shoulders.",
+     "action": "On the rocky hillside where she fought the Hollows, Tess grins and flexes a huge bicep, her shirt seams straining and splitting at the shoulders.",
      "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p11-03"
+     ],
      "dialogue": [
       {
        "speaker": "HUD",
@@ -1019,7 +1069,31 @@
       }
      ],
      "sfx": "TEAR / TEAR",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded",
+     "popups": [
+      "LEVEL 5",
+      "+ 3 MUSCLE STRENGTH"
+     ]
+    },
+    {
+     "panel_id": "p11-04b",
+     "characters": [
+      "tess"
+     ],
+     "location": "floor1-hills",
+     "camera": "extreme close-up, low angle looking up at the flexed arm, 50mm",
+     "action": "Body close-up: Tess's flexed bicep peak at the moment the tee's shoulder seam splits, threads popping, the muscle round and hard under warm rim light; her grin just visible at the top edge. No text, no lettering.",
+     "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+     "continuity_refs": [
+      "p11-04"
+     ],
+     "dialogue": [],
+     "sfx": "seam rips",
+     "source_flag": "muscle-showcase",
+     "parent": "p11-04",
+     "popups": [
+      "POWER UP!"
+     ]
     }
    ]
   },
@@ -1344,9 +1418,11 @@
      ],
      "location": "lair",
      "camera": "medium close-up, 50mm \u2014 composed for a 3:4 frame",
-     "action": "Against a pink radial burst, Nyx protests and tugs her top straight with both hands while Tess, shoulder in the left foreground, gestures toward a blank glowing cyan bonus panel.",
+     "action": "On the canyon ledge, Nyx protests and tugs her top straight with both hands while Tess, shoulder in the left foreground, gestures toward a blank glowing cyan bonus panel.",
      "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p14-01"
+     ],
      "dialogue": [
       {
        "speaker": "Nyx",
@@ -1358,7 +1434,7 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p14-02b",
@@ -1712,11 +1788,13 @@
       "nyx",
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "low-angle full shot, 28mm, slight upward tilt \u2014 composed for a 2:3 frame",
-     "action": "Nyx and Tess level up in a burst of light; Nyx smirks with hands clasped behind her head while Tess laughs, fists flexed and the cleaver resting at her side; their clothes stretch and rip as their bodies grow.",
+     "action": "On the canyon floor beside the fallen column, Nyx and Tess level up in a burst of golden light; Nyx smirks with hands clasped behind her head while Tess laughs, fists flexed and the cleaver resting at her side; their clothes stretch and rip as their bodies grow.",
      "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt; nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p16-05"
+     ],
      "dialogue": [
       {
        "speaker": "BROADCAST",
@@ -1744,14 +1822,18 @@
       }
      ],
      "sfx": "BAAM! (x9, small, scattered)",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded",
+     "popups": [
+      "+1,800 XP",
+      "+1,800 XP"
+     ]
     },
     {
      "panel_id": "p17-01b",
      "characters": [
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; ecstatic shout, head tipped back in the golden light. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
@@ -1773,7 +1855,7 @@
      "characters": [
       "nyx"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; thrilled, laughing shout, eyes wide with wonder. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
@@ -1789,6 +1871,132 @@
      "sfx": "",
      "source_flag": "dialogue-closeup",
      "parent": "p17-01"
+    },
+    {
+     "panel_id": "p17-01t1",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up, 85mm, eye-level",
+     "action": "Growth triptych 1 of 3: Tess's bicep and shoulder swelling in the golden burst, the shredded sleeve splitting off the arm. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01t",
+     "popups": [
+      "MIGHT +8"
+     ]
+    },
+    {
+     "panel_id": "p17-01t2",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up on the torso, 85mm, eye-level",
+     "action": "Growth triptych 2 of 3: Tess's chest and abs from collarbone to belt, the ripped black tee stretched taut across her chest and fully covering it, a hem tear showing hard abs; golden light behind. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01t",
+     "popups": [
+      "TOUGHNESS +6"
+     ]
+    },
+    {
+     "panel_id": "p17-01t3",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up from behind, rear three-quarter, 85mm, hip height",
+     "action": "Growth triptych 3 of 3: rear three-quarter view of Tess from waist to mid-thigh, glutes and thighs swelling inside the torn denim cutoffs, frayed hems splitting at the sides; the denim fully covers her seat. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "denim tearing",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01t",
+     "popups": [
+      "LEVEL 13"
+     ]
+    },
+    {
+     "panel_id": "p17-01u1",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up on the leg, 85mm, knee height",
+     "action": "Growth triptych 1 of 3: Nyx's thigh swelling against the thigh-high boot, the boot top tearing open at the thigh and knee in the golden burst. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01u",
+     "popups": [
+      "AGILITY +9"
+     ]
+    },
+    {
+     "panel_id": "p17-01u2",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up from behind, rear three-quarter, 85mm, hip height",
+     "action": "Growth triptych 2 of 3: rear three-quarter view of Nyx from waist to mid-thigh, glutes rounding out inside the full-seat leotard, which fully covers her seat; thigh-high boot tops below. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01u",
+     "popups": [
+      "SPEED +6"
+     ]
+    },
+    {
+     "panel_id": "p17-01u3",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "tight vertical close-up on the upper body, 85mm, eye-level",
+     "action": "Growth triptych 3 of 3: Nyx's shoulders, chest and toned arms as she arches back with hands behind her head, the strapless leotard stretched across her chest and fully covering it; golden light behind. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p17-01",
+     "triptych": "p17-01u",
+     "popups": [
+      "LEVEL 12"
+     ]
     }
    ]
   },
@@ -1801,11 +2009,13 @@
       "nyx",
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "medium two-shot, 35mm, eye level",
-     "action": "Nyx and Tess stand facing each other amid clouds, admiring each other's new bodies; Nyx plants a hand on her hip while Tess gestures toward her with an open hand.",
+     "action": "Nyx and Tess stand facing each other on the canyon floor in the settling dust, admiring each other's new bodies; Nyx plants a hand on her hip while Tess gestures toward her with an open hand.",
      "costume_state": "tess: sleeveless ripped black tee, frayed denim cutoffs, belt; nyx: leotard, thigh-high boots torn",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p16-04"
+     ],
      "dialogue": [
       {
        "speaker": "Nyx",
@@ -1813,14 +2023,14 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p18-01b",
      "characters": [
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; beaming, amazed, looking Nyx up and down off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "tess: sleeveless ripped black tee, frayed denim cutoffs, belt",
@@ -1838,15 +2048,34 @@
      "parent": "p18-01"
     },
     {
+     "panel_id": "p18-01c",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "low-angle close-up from behind, rear three-quarter, 35mm, knee height",
+     "action": "Body close-up: Nyx shows off her new legs from behind, one boot planted on a mossy rock, long powerful thighs and calves, glutes covered by the full-seat leotard, sky islands soft behind. No text, no lettering.",
+     "costume_state": "nyx: leotard, thigh-high boots torn",
+     "continuity_refs": [
+      "p18-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p18-01"
+    },
+    {
      "panel_id": "p18-02",
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "lair",
      "camera": "medium close-up, low and tight, 35mm, slightly toward camera \u2014 composed for a 9:16 frame",
-     "action": "Stylised black studio void with cyan halftone dots. Against a black background with cyan halftone, Tess flexes a giant bicep toward the lens and grins, bragging.",
+     "action": "On the canyon floor in the settling dust, Tess flexes a giant bicep toward the lens and grins, bragging. The flexed arm grows from her shoulder; both arms clearly attached at the shoulders, other hand on her hip.",
      "costume_state": "tess: sleeveless torn tee, denim shorts with frayed white pocket lining",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p16-04"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -1854,7 +2083,30 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded",
+     "popups": [
+      "MIGHT 25"
+     ]
+    },
+    {
+     "panel_id": "p18-02b",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "medium close-up from behind, 50mm, eye-level",
+     "action": "Body close-up: Tess hits a back double-biceps pose seen from behind, the sleeveless torn tee stretched over a broad muscular back, both biceps peaked, denim cutoffs below; cyan halftone void behind. No text, no lettering.",
+     "costume_state": "tess: sleeveless torn tee, denim shorts with frayed white pocket lining",
+     "continuity_refs": [
+      "p18-02"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "muscle-showcase",
+     "parent": "p18-02",
+     "popups": [
+      "POWER UP!"
+     ]
     },
     {
      "panel_id": "p18-03",
@@ -1862,11 +2114,13 @@
       "nyx",
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "tall frame, low-angle wide, 28mm \u2014 composed for a 9:16 frame",
-     "action": "Nyx leaps high across the upper half of the frame, arms flung wide; below her Tess swings the spiked cleaver one-handed and rests it across her thighs, grinning up at Nyx.",
+     "action": "On the canyon floor, Nyx leaps high across the upper half of the frame, arms flung wide; below her Tess swings the spiked cleaver one-handed and rests it across her thighs, grinning up at Nyx.",
      "costume_state": "tess: sleeveless tee, denim cutoffs; nyx: leotard, thigh-high boots",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p16-04"
+     ],
      "dialogue": [
       {
        "speaker": "Nyx",
@@ -1874,14 +2128,14 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p18-03b",
      "characters": [
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; fierce eager grin, battle-ready, cleaver hilt resting on her shoulder. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "tess: sleeveless tee, denim cutoffs",
@@ -2066,11 +2320,13 @@
       "nyx",
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair-shattered",
      "camera": "medium wide shot from behind, 35mm \u2014 composed for a 3:4 frame",
-     "action": "From behind, Nyx and Tess stand on a cliff edge looking up at a large glowing stat panel in the sky; Tess recoils slightly as the numbers resolve. Seen from behind, Nyx's leotard fully covers her hips and buttocks (a full-coverage cut, no bare skin below the waist except her legs).",
+     "action": "From behind, Nyx and Tess stand on the broken edge of the shattered plateau looking up at a large glowing stat panel floating in the sky; Tess recoils slightly as the numbers resolve. Seen from behind, Nyx's leotard fully covers her hips and buttocks (a full-coverage cut, no bare skin below the waist except her legs).",
      "costume_state": "tess: sleeveless torn tee; nyx: leotard, bare back",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p19-05"
+     ],
      "dialogue": [
       {
        "speaker": "HUD",
@@ -2082,18 +2338,20 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p20-02",
      "characters": [
       "tess"
      ],
-     "location": null,
+     "location": "lair-shattered",
      "camera": "close-up, slightly low angle, 50mm \u2014 composed for a 5:4 frame",
-     "action": "Stylised starry green-teal void. Against a starry green-teal background, Tess tilts her head up and shouts in protest, one fist clenched.",
+     "action": "On the shattered plateau, Tess tilts her head up toward the floating stat panel and shouts in protest, one fist clenched.",
      "costume_state": "tess: torn black tee neckline",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p19-05"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -2101,18 +2359,20 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p20-03",
      "characters": [
       "nyx"
      ],
-     "location": null,
+     "location": "lair-shattered",
      "camera": "close-up, 50mm, eye level \u2014 composed for a 5:4 frame",
-     "action": "Stylised starry green-teal void. Against a starry green-teal background, Nyx looks up with a wry smile and shrugs, making a joke.",
+     "action": "On the shattered plateau, Nyx looks up at the floating panel with a wry smile and shrugs, making a joke.",
      "costume_state": "nyx: bare shoulders",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p19-05"
+     ],
      "dialogue": [
       {
        "speaker": "HUD",
@@ -2124,7 +2384,7 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p20-04",
@@ -2134,9 +2394,11 @@
      ],
      "location": "lair-shattered",
      "camera": "wide low-angle shot, 24mm, looking up the stairs \u2014 composed for a 5:4 frame",
-     "action": "Nyx and Tess descend a purple rock stairwell toward the camera into a starry cyan void; Nyx glances sideways at Tess as she speaks, and Tess walks forward with determination.",
+     "action": "Nyx and Tess descend the purple rock stairwell of the shattered plateau toward the camera, the open blue daytime sky above them and a faint cyan glow rising from the stairwell's depths below; Nyx glances sideways at Tess as she speaks, and Tess walks forward with determination.",
      "costume_state": "tess: sleeveless tee, denim cutoffs, belt, white sneakers; nyx: leotard, thigh-high boots torn at thigh, white gloves",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p19-05"
+     ],
      "dialogue": [
       {
        "speaker": "Nyx",
@@ -2144,7 +2406,7 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p20-04b",
@@ -2192,7 +2454,12 @@
       }
      ],
      "sfx": "",
-     "source_flag": "none"
+     "source_flag": "none",
+     "board": true,
+     "drawn_text": [
+      "GLOBAL BROADCAST",
+      "FLOOR 1 \u00b7 TOP 10 SURVIVORS"
+     ]
     },
     {
      "panel_id": "p21-02",
@@ -2200,11 +2467,13 @@
       "nyx",
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair-shattered",
      "camera": "medium close-up two-shot, low angle, 35mm, cut at chest \u2014 composed for a 3:2 frame",
-     "action": "Nyx and Tess tilt their heads up toward a leaderboard in the sky; Tess frowns and says she dislikes it while Nyx points up questioningly.",
+     "action": "On the shattered plateau, Nyx and Tess tilt their heads up toward a leaderboard floating in the sky; Tess frowns and says she dislikes it while Nyx points up questioningly.",
      "costume_state": "tess: sleeveless torn black tee; nyx: leotard",
-     "continuity_refs": [],
+     "continuity_refs": [
+      "p19-05"
+     ],
      "dialogue": [
       {
        "speaker": "Tess",
@@ -2212,14 +2481,14 @@
       }
      ],
      "sfx": "",
-     "source_flag": "suggestive"
+     "source_flag": "regrounded"
     },
     {
      "panel_id": "p21-02b",
      "characters": [
       "nyx"
      ],
-     "location": "sky-islands",
+     "location": "lair-shattered",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; puzzled frown, squinting at the glowing board off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "nyx: leotard",
@@ -2241,7 +2510,7 @@
      "characters": [
       "tess"
      ],
-     "location": "sky-islands",
+     "location": "lair-shattered",
      "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
      "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; wary and grim, eyes narrowed, lips tight between words. Background soft and out of focus. No text, no speech balloon, no lettering.",
      "costume_state": "tess: sleeveless torn black tee",

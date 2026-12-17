@@ -1,0 +1,18 @@
+{
+ "job": "sheet:surv-siren-face",
+ "pass": true,
+ "judge": "sonnet-fresh-survivor",
+ "winner": "49f7bbdf",
+ "winner_file": "_flow/sheet__surv-siren-face/49f7bbdf.jpg",
+ "ranked": [
+  "49f7bbdf",
+  "6b25f70d",
+  "98298377",
+  "a5e9be3f",
+  "d19f2631",
+  "e22bdfc2",
+  "e75638b4",
+  "fa99a5f2"
+ ],
+ "notes_main": "front-facing, fin ears, white hair, aqua-lavender skin, armour covers chest"
+}

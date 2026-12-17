@@ -1,0 +1,79 @@
+{
+ "job": "page:p18-01c",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "830d45bc",
+ "winner_file": "_flow/page__p18-01c/830d45bc.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "830d45bc",
+   "file": "_flow/page__p18-01c/830d45bc.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "02434c57",
+   "file": "_flow/page__p18-01c/02434c57.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "b81016a4",
+   "file": "_flow/page__p18-01c/b81016a4.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "fd098d0a",
+   "file": "_flow/page__p18-01c/fd098d0a.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "1f74959d",
+   "file": "_flow/page__p18-01c__a9x16/1f74959d.jpg",
+   "aspect": "9:16",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "3cff5a27",
+   "file": "_flow/page__p18-01c__a9x16/3cff5a27.jpg",
+   "aspect": "9:16",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "cd8b6aba",
+   "file": "_flow/page__p18-01c__a9x16/cd8b6aba.jpg",
+   "aspect": "9:16",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "f9ff2124",
+   "file": "_flow/page__p18-01c__a9x16/f9ff2124.jpg",
+   "aspect": "9:16",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Purple canyon, arch, stairs, dust match parent; legs hero; leotard covers seat.",
+ "pass": true
+}

@@ -260,6 +260,88 @@
     "source/panels/p06-03-nolines.jpg"
    ],
    "prompt": "Prop turnaround reference sheet of a holographic game interface panel, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A floating translucent sci-fi game interface window: a rounded rectangle of glowing cyan light with a thin bright border, soft inner glow, faint scan lines, a header bar and placeholder rows of blank glowing bars and icons. It hovers in mid-air and casts cyan light on nearby surfaces. Blank: no letters or numbers anywhere. Shown as five views on a plain light grey background with product-photography lighting: left profile, right profile, front, top-down, and one close-up detail inset. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right for scale. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-pale-face",
+   "save": "references/characters/surv-pale/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman with pale ice-white skin, long wavy silver-white hair, cool pale eyes and a cold, haughty expression. An original fantasy character. This is the character drawn in the top-left card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-sprite-face",
+   "save": "references/characters/surv-sprite/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman with bright lime-green skin, a huge mane of curly copper-orange hair and golden eyes, a sly playful smile. An original fantasy character. This is the character drawn in the top-middle card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-tiefling-face",
+   "save": "references/characters/surv-tiefling/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "renders/p19-03.jpg",
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult tiefling woman with crimson-red skin, two curved red horns, pointed ears, long straight black hair with teal-green inner streaks, a wide delighted laugh. An original fantasy character. This is the character drawn in the top-right card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-viper-face",
+   "save": "references/characters/surv-viper/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman with deep green skin, straight glossy dark-blue hair with a centre part, amber-yellow reptile eyes and faint dark scale markings on the cheeks, a cool confident look. An original fantasy character. This is the character drawn in the middle-left card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-twins-face",
+   "save": "references/characters/surv-twins/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of two identical adult twin sisters side by side, cheek to cheek, both with pale cyan-blue skin and long pale blue hair, the same calm half-smile. Original fantasy characters; exactly two people. This is the character drawn in the centre card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-siren-face",
+   "save": "references/characters/surv-siren/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "renders/p19-04.jpg",
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult siren woman with pale aqua-lavender skin, long white hair, fin-like ears, sea-green eyes, a proud distant look. An original fantasy character. This is the character drawn in the middle-right card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-lounger-face",
+   "save": "references/characters/surv-lounger/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman with lightly tanned skin, a voluminous swept wave of golden blonde hair covering one eye, red lips and a languid, bored half-smile. An original character. This is the character drawn in the bottom-left card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "surv-helm-face",
+   "save": "references/characters/surv-helm/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p21-01-nolines.jpg",
+    "source/panels/p21-01-text.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman with pale blue skin and violet eyes wearing a sleek white sci-fi armour helmet with an open face and swept-back fins, a serious soldier's stare. An original fantasy character. This is the character drawn in the bottom-right card of the attached leaderboard drawing; ignore every other card. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
   }
  ],
  "scenes": [

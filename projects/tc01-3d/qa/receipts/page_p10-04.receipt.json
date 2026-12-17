@@ -1,10 +1,12 @@
 {
  "job": "page:p10-04",
  "kind": "page",
- "prompt_sha": "baef2a22f6815150302d90cbb47f5d9b2878c7897025418060bdb14fdee7de54",
+ "prompt_sha": "3e3306250439b2decfa81d7aca01c5637b0226d4361dd72f5a22e15841f5a086",
  "attach": [
   "turnaround:tess:turnaround_t0_plain",
+  "scene:floor1-hills:medium",
   "layout:source/panels/p10-04-nolines.jpg",
+  "prior:p10-05",
   "face:tess"
  ],
  "aspect": "1:1",

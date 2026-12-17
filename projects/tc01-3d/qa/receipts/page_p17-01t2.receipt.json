@@ -1,0 +1,18 @@
+{
+ "job": "page:p17-01t2",
+ "kind": "page",
+ "prompt_sha": "33dfba5099963d020ba47a97dbde8db527d0da500d3727963d6b55e8c411b123",
+ "attach": [
+  "turnaround:tess:turnaround_t3",
+  "scene:lair:medium",
+  "prior:p17-01",
+  "face:tess"
+ ],
+ "aspect": "2:3",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

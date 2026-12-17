@@ -1,0 +1,98 @@
+{
+ "p08-04": {
+  "location": null,
+  "action": "Against a flat green-tinted alarm backdrop, Tess glances back over her shoulder as a blank glowing red warning panel pops up beside her.",
+  "lighting": "green-tinted flat lighting with a red glow from the warning panel",
+  "continuity_refs": []
+ },
+ "p10-02": {
+  "location": null,
+  "action": "Against a flat green-lit backdrop, Tess narrows her eyes as she focuses on something far away.",
+  "lighting": "flat green backlight with soft front fill",
+  "continuity_refs": []
+ },
+ "p10-04": {
+  "location": null,
+  "action": "Against a flat green backdrop, Tess grimaces then grins in amazement, eyes wide as she stares into the distance.",
+  "lighting": "flat green backlight with soft front fill",
+  "continuity_refs": []
+ },
+ "p10-06": {
+  "location": null,
+  "action": "Against a flat green-lit backdrop, Tess stands at left seen from behind and taps a blank glowing cyan menu panel with one finger; a large cleaver rests at her hip.",
+  "lighting": "green interface glow, soft cool fill",
+  "continuity_refs": []
+ },
+ "p10-07": {
+  "location": null,
+  "action": "Against a flat orange backdrop, Tess hoists the big cleaver onto her shoulder with one hand and flexes her other arm, testing the weight.",
+  "lighting": "flat warm orange backlight with strong rim light",
+  "continuity_refs": []
+ },
+ "p11-04": {
+  "location": null,
+  "action": "Against a black and orange backdrop, Tess grins and flexes a huge bicep, her shirt seams straining and splitting at the shoulders.",
+  "lighting": "hard orange rim light on black",
+  "continuity_refs": []
+ },
+ "p14-02": {
+  "location": "lair",
+  "action": "Against a pink radial burst, Nyx protests and tugs her top straight with both hands while Tess, shoulder in the left foreground, gestures toward a blank glowing cyan bonus panel.",
+  "lighting": "pink burst backlight with canyon daylight",
+  "continuity_refs": []
+ },
+ "p17-01": {
+  "location": "sky-islands",
+  "action": "Nyx and Tess level up in a burst of light; Nyx smirks with hands clasped behind her head while Tess laughs, fists flexed and the cleaver resting at her side; their clothes stretch and rip as their bodies grow.",
+  "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light.",
+  "continuity_refs": []
+ },
+ "p18-01": {
+  "location": "sky-islands",
+  "action": "Nyx and Tess stand facing each other amid clouds, admiring each other's new bodies; Nyx plants a hand on her hip while Tess gestures toward her with an open hand.",
+  "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures.",
+  "continuity_refs": []
+ },
+ "p18-02": {
+  "location": null,
+  "action": "Stylised black studio void with cyan halftone dots. Against a black background with cyan halftone, Tess flexes a giant bicep toward the lens and grins, bragging.",
+  "lighting": "Graphic cyan rim light on black, strong key from the front-left.",
+  "continuity_refs": []
+ },
+ "p18-03": {
+  "location": "sky-islands",
+  "action": "Nyx leaps high across the upper half of the frame, arms flung wide; below her Tess swings the spiked cleaver one-handed and rests it across her thighs, grinning up at Nyx.",
+  "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures.",
+  "continuity_refs": []
+ },
+ "p20-01": {
+  "location": "sky-islands",
+  "action": "From behind, Nyx and Tess stand on a cliff edge looking up at a large glowing stat panel in the sky; Tess recoils slightly as the numbers resolve. Seen from behind, Nyx's leotard fully covers her hips and buttocks (a full-coverage cut, no bare skin below the waist except her legs).",
+  "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures. Blank glowing cyan interface panel adds a cool light.",
+  "continuity_refs": []
+ },
+ "p20-02": {
+  "location": null,
+  "action": "Stylised starry green-teal void. Against a starry green-teal background, Tess tilts her head up and shouts in protest, one fist clenched.",
+  "lighting": "Cool teal ambient glow with soft starlight rim.",
+  "continuity_refs": []
+ },
+ "p20-03": {
+  "location": null,
+  "action": "Stylised starry green-teal void. Against a starry green-teal background, Nyx looks up with a wry smile and shrugs, making a joke.",
+  "lighting": "Cool teal ambient glow with soft starlight rim.",
+  "continuity_refs": []
+ },
+ "p21-02": {
+  "location": "sky-islands",
+  "action": "Nyx and Tess tilt their heads up toward a leaderboard in the sky; Tess frowns and says she dislikes it while Nyx points up questioningly.",
+  "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures.",
+  "continuity_refs": []
+ },
+ "p20-04": {
+  "location": "lair-shattered",
+  "action": "Nyx and Tess descend a purple rock stairwell toward the camera into a starry cyan void; Nyx glances sideways at Tess as she speaks, and Tess walks forward with determination.",
+  "lighting": "Cool cyan starlight from the void below, purple rock rimlit.",
+  "continuity_refs": []
+ }
+}

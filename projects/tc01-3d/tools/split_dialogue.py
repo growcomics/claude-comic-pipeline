@@ -4,7 +4,8 @@
 close-up of the speaker's face, mouth open mid-word, expression matching the line. Writes plan/batch-4-closeups.json
 and strips the moved lines from the parents in plan/batch-1..3.json. Idempotent (re-running rebuilds from BEATS).
   python3 tools/split_dialogue.py && python3 tools/merge_plan.py"""
-import glob, json, os
+import glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from winner import winner
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 
 # (beat id, parent, speaker, char id, line text(s) moved, extra non-speech lines moved, look, location override, prior override)
@@ -57,11 +58,9 @@ for bid, par, speaker, cid, lines, extra, look, loc_over, prior_over in BEATS:
             "sfx": "", "source_flag": "dialogue-closeup", "parent": par}
     plan = {"id": bid, "aspect": "16:9", "camera": shot["camera"],
             "turnarounds": {cid: turn[cid]} if cid in turn else {}, "props": [], "alt_aspect": "4:5"}
-    vf = f"qa/receipts/page_{bid}.verdict.json"  # keep the orientation the judge picked (tools/variant.py)
-    if os.path.exists(vf):
-        win = json.load(open(vf))["winner_file"].split("/")[-2]
-        info = json.load(open("plan/variants.json")).get(bid, {}).get(win)
-        if info and info["camera_suffix"]:
+    info = winner(bid, fresh_only=r["shot"].get("source_flag") == "regrounded")  # orientation the judge picked
+    if info:
+        if info["camera_suffix"]:
             plan["aspect"] = info["aspect"]; plan["camera"] = plan["camera"] + info["camera_suffix"]
     staging = {"staging_type": "single-subject",
                cid: {"position": "centre-left of frame, face turned three-quarters toward the listener off frame",

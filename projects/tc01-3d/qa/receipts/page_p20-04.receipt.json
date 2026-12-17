@@ -1,19 +1,20 @@
 {
  "job": "page:p20-04",
  "kind": "page",
- "prompt_sha": "4763e7779e2e7901b575872a8d4c6dc26dddfad60ea9c9b7fedc1fee3b6245e4",
+ "prompt_sha": "a159561f259b4050e8c89a307eafd9c48d12660fe43226e52e486799bd74ff72",
  "attach": [
   "turnaround:nyx:turnaround_t1b",
   "turnaround:tess:turnaround_t3",
   "scene:lair-shattered:wide",
   "layout:source/panels/p20-04-nolines.jpg",
-  "face:nyx"
+  "prior:p19-05"
  ],
  "aspect": "5:4",
  "flags": {
   "bootstrap": false,
   "tier_job": false,
   "dropped_refs": [
+   "face:nyx",
    "face:tess"
   ]
  },

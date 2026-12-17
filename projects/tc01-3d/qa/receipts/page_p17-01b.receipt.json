@@ -1,10 +1,10 @@
 {
  "job": "page:p17-01b",
  "kind": "page",
- "prompt_sha": "cf3dbb719854c34de53f91ab0215697595305b6fca6a21149c95f43bb7c1e4f1",
+ "prompt_sha": "904fed8306c403a0ec1e2fac7167c95f839d0b6144a45d86dcd1b30b15be5258",
  "attach": [
   "turnaround:tess:turnaround_t3",
-  "scene:sky-islands:wide",
+  "scene:lair:medium",
   "prior:p17-01",
   "face:tess"
  ],

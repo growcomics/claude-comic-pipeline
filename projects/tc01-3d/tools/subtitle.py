@@ -27,10 +27,11 @@ def kind_of(speaker):
 
 def lines_for(panel):
     out = []
+    drawn = set(panel.get("popups") or []) | set(panel.get("drawn_text") or [])
     for d in panel.get("dialogue") or []:
         k, name = kind_of(d.get("speaker", ""))
         t = " ".join(d.get("text", "").split())
-        if not t: continue
+        if not t or t in drawn: continue
         if k == "caption": out.append(("italic", None, f"— {t} —"))
         elif k == "hud": out.append(("hud", None, f"[ {t} ]"))
         elif k == "sfx": out.append(("sfx", None, f"[{t}]"))
@@ -52,8 +53,43 @@ def trim_black(im, thresh=10, max_frac=.12):
     while box[2] - box[0] > W * (1 - max_frac) and dark((box[0], 0, box[0] + 2, H)): box[0] += 2
     return im.crop(tuple(box)) if box != [0, 0, W, H] else im
 
+def popups(im, texts):
+    """Floating game toasts (LEVEL UP / POWER UP / stat gains) stacked in the upper right, with a soft glow."""
+    if not texts: return im
+    from PIL import ImageFilter
+    W, H = im.size; base = max(22, int(min(W, H) / 16))
+    layer = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
+    y = int(H * .06)
+    for t in texts:
+        big = any(k in t for k in ("LEVEL", "POWER UP"))
+        f = ImageFont.truetype(F + "Impact.ttf", int(base * (1.15 if big else .85)))
+        col = (255, 214, 90) if big else (120, 255, 190)
+        tw = f.getlength(t); pad = int(base * .35)
+        x = W - tw - pad * 2 - int(W * .04)
+        d.rounded_rectangle([x, y, x + tw + pad * 2, y + f.size + pad * 1.4], radius=pad, fill=(10, 16, 30, 150),
+                            outline=col + (220,), width=max(2, base // 14))
+        d.text((x + pad, y + pad * .55), t, font=f, fill=col + (255,), stroke_width=max(2, base // 12), stroke_fill=(0, 0, 0, 255))
+        y += int(f.size + pad * 2.2)
+    glow = layer.filter(ImageFilter.GaussianBlur(base / 5))
+    out = Image.alpha_composite(im.convert("RGBA"), glow); out = Image.alpha_composite(out, layer)
+    return out.convert("RGB")
+
+def triptych(srcs, gutter=10, pops=None):
+    """Join the parts side by side at a common height with black gutters (TC01 growth triptychs)."""
+    ims = [trim_black(Image.open(s).convert("RGB")) for s in srcs]
+    ims = [popups(i, p) for i, p in zip(ims, pops or [None] * len(ims))]
+    h = min(i.size[1] for i in ims)
+    ims = [i.resize((round(i.size[0] * h / i.size[1]), h), Image.LANCZOS) for i in ims]
+    out = Image.new("RGB", (sum(i.size[0] for i in ims) + gutter * (len(ims) - 1), h), (0, 0, 0))
+    x = 0
+    for i in ims: out.paste(i, (x, 0)); x += i.size[0] + gutter
+    return out
+
 def render(pid, panel, src, dst):
-    im = trim_black(Image.open(src).convert("RGB")); W, H = im.size
+    im = src if isinstance(src, Image.Image) else trim_black(Image.open(src).convert("RGB"))
+    if panel.get("board"):
+        sys.path.insert(0, "tools"); import leaderboard; im = leaderboard.draw(im)
+    im = popups(im, panel.get("popups")); W, H = im.size
     items = lines_for(panel)
     if not items:
         im.save(dst, quality=92); return
@@ -96,3 +132,13 @@ os.makedirs("final", exist_ok=True)
 for pid in want:
     if pid not in done: print("not banked:", pid); continue
     render(pid, shot[pid], done[pid]["disk"], f"final/{pid}.jpg"); print("final/" + pid + ".jpg")
+groups = {}
+for p in shot.values():
+    if p.get("triptych"): groups.setdefault(p["triptych"], []).append(p["panel_id"])
+for g, parts in sorted(groups.items()):
+    parts.sort()
+    if sys.argv[1:] and not set(parts) & set(want): continue
+    if not all(x in done for x in parts): print("triptych incomplete:", g); continue
+    combo = {"dialogue": [d for x in parts for d in shot[x].get("dialogue") or []],
+             "sfx": " · ".join(shot[x]["sfx"] for x in parts if shot[x].get("sfx"))}
+    render(g, combo, triptych([done[x]["disk"] for x in parts], pops=[shot[x].get("popups") for x in parts]), f"final/{g}.jpg"); print("final/" + g + ".jpg (triptych)")

@@ -1,11 +1,11 @@
 {
  "job": "page:p17-01",
  "kind": "page",
- "prompt_sha": "8453ddae6c77a3b11418fe986c826ce990a2a7c5b26ecd8166096f5ca7d2ac56",
+ "prompt_sha": "a224641adbfb11da72c29980ee07e772c79eb479b12a485f2b90e3e66dfc6a52",
  "attach": [
   "turnaround:nyx:turnaround_t1b",
   "turnaround:tess:turnaround_t3",
-  "scene:sky-islands:wide",
+  "scene:lair:medium",
   "prop:cleaver",
   "prop:hud"
  ],
@@ -14,6 +14,7 @@
   "bootstrap": false,
   "tier_job": false,
   "dropped_refs": [
+   "prior:p16-05",
    "face:nyx",
    "face:tess"
   ]

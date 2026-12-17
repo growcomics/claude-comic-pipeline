@@ -1,76 +1,82 @@
 {
  "job": "page:p18-01b",
- "judge": "sonnet-fresh-closeup",
- "winner": "1b9a81c2",
- "winner_file": "_flow/page__p18-01b__a4x5/1b9a81c2.jpg",
+ "pass": true,
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "db1ae8de",
+ "winner_file": "_flow/page__p18-01b__a4x5/db1ae8de.jpg",
  "winner_aspect": "4:5",
  "ranked": [
   {
-   "flow_id": "1b9a81c2",
-   "file": "_flow/page__p18-01b__a4x5/1b9a81c2.jpg",
+   "flow_id": "db1ae8de",
+   "file": "_flow/page__p18-01b__a4x5/db1ae8de.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "best: faces left toward Nyx per parent, open mid-word, no outline under tee, dark hair matches card",
-   "pass": true
+   "notes": "winner"
   },
   {
-   "flow_id": "27ad97c1",
-   "file": "_flow/page__p18-01b__a4x5/27ad97c1.jpg",
+   "flow_id": "267151e5",
+   "file": "_flow/page__p18-01b/267151e5.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "56d78613",
+   "file": "_flow/page__p18-01b/56d78613.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "b95f49f6",
+   "file": "_flow/page__p18-01b/b95f49f6.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0cbd67ed",
+   "file": "_flow/page__p18-01b__a4x5/0cbd67ed.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "faces left, mid-word, slightly lower energy",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "33560fd8",
-   "file": "_flow/page__p18-01b__a4x5/33560fd8.jpg",
+   "flow_id": "9b3ba905",
+   "file": "_flow/page__p18-01b__a4x5/9b3ba905.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "faces left, good, mild chest contour under tee",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "197cc780",
-   "file": "_flow/page__p18-01b__a4x5/197cc780.jpg",
+   "flow_id": "f74f886d",
+   "file": "_flow/page__p18-01b__a4x5/f74f886d.jpg",
    "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "faces right (opposes parent), mild contour",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "a81582ca",
-   "file": "_flow/page__p18-01b/a81582ca.jpg",
+   "flow_id": "931f775f",
+   "file": "_flow/page__p18-01b/931f775f.jpg",
    "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "faces right, smiling mid-word",
-   "pass": true
-  },
-  {
-   "flow_id": "d5da718a",
-   "file": "_flow/page__p18-01b/d5da718a.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "faces right, smile, mouth barely open",
-   "pass": true
-  },
-  {
-   "flow_id": "84578dff",
-   "file": "_flow/page__p18-01b/84578dff.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "faces right, speech small, flat",
-   "pass": true
-  },
-  {
-   "flow_id": "659089da",
-   "file": "_flow/page__p18-01b/659089da.jpg",
-   "aspect": "16:9",
-   "blocking_defects": [],
-   "notes": "faces right, mouth barely open, not beaming",
-   "pass": true
+   "pass": false,
+   "blocking_defects": [
+    "dark partial figure at right edge (C1)"
+   ],
+   "notes": ""
   }
  ],
- "tags": [],
- "notes_main": "eye-line left toward Nyx as in parent; beaming open mouth; tee covers chest",
- "pass": true
+ "tags": [
+  "reground",
+  "closeup",
+  "real-location-ok"
+ ],
+ "notes_main": "Beaming amazed, fallen column and arch match parent, dust. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

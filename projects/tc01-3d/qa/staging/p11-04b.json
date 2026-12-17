@@ -1,0 +1,13 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "flexed arm dominant in the foreground, face small at the top edge",
+  "pose": "full bicep flex, fist by her ear",
+  "expression": "cocky grin"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible",
+  "clothing covers chest and hips completely"
+ ],
+ "lighting": "late daylight, warm rim light on her arm, dust still hanging in the air"
+}

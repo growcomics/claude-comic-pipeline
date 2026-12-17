@@ -1,11 +1,11 @@
 {
  "job": "page:p18-03",
  "kind": "page",
- "prompt_sha": "40f573386e4d34e38710fae38aa07cfe366ab0a15bba325e1b32bb4ca82b9f4d",
+ "prompt_sha": "ab416cf5f2504e6ec2e00c103747cf36251cba5719aa1649d9994eb4721c994f",
  "attach": [
   "turnaround:nyx:turnaround_t1b",
   "turnaround:tess:turnaround_t3",
-  "scene:sky-islands:wide",
+  "scene:lair:wide",
   "prop:cleaver",
   "prop:hud"
  ],
@@ -15,6 +15,7 @@
   "tier_job": false,
   "dropped_refs": [
    "layout:source/panels/p18-03-nolines.jpg",
+   "prior:p16-04",
    "face:nyx",
    "face:tess"
   ]

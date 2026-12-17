@@ -1,79 +1,76 @@
 {
  "job": "page:p11-04",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "52f5f55c",
- "winner_file": "_flow/page__p11-04__a2x3/52f5f55c.jpg",
- "winner_aspect": "2:3",
+ "judge": "sonnet-fresh-reground",
+ "winner": "67048919",
+ "winner_file": "_flow/page__p11-04__a2x3/67048919.jpg",
+ "winner_aspect": "2x3",
  "ranked": [
   {
-   "flow_id": "52f5f55c",
-   "file": "_flow/page__p11-04__a2x3/52f5f55c.jpg",
-   "aspect": "2:3",
+   "flow_id": "356cb3f7",
+   "file": "_flow/page__p11-04/356cb3f7.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Frontal grin, flexed arm, shoulder tears, hand on hip; matches tall original; clean subtitle zone"
+   "notes": ""
   },
   {
-   "flow_id": "57edca84",
-   "file": "_flow/page__p11-04__a2x3/57edca84.jpg",
-   "aspect": "2:3",
+   "flow_id": "b74c58c7",
+   "file": "_flow/page__p11-04/b74c58c7.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Over-shoulder pose, passes, less like original"
+   "notes": ""
   },
   {
-   "flow_id": "89e391f4",
-   "file": "_flow/page__p11-04__a2x3/89e391f4.jpg",
-   "aspect": "2:3",
+   "flow_id": "d02a136f",
+   "file": "_flow/page__p11-04/d02a136f.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Over-shoulder, sparks; passes"
+   "notes": ""
   },
   {
-   "flow_id": "d19e0b35",
-   "file": "_flow/page__p11-04__a2x3/d19e0b35.jpg",
-   "aspect": "2:3",
+   "flow_id": "f6d0b094",
+   "file": "_flow/page__p11-04/f6d0b094.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Over-shoulder; passes"
+   "notes": ""
   },
   {
-   "flow_id": "48d8e197",
-   "file": "_flow/page__p11-04/48d8e197.jpg",
-   "aspect": "16:9",
+   "flow_id": "66666ec4",
+   "file": "_flow/page__p11-04__a2x3/66666ec4.jpg",
+   "aspect": "2x3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Passes; wide empty sides"
+   "notes": ""
   },
   {
-   "flow_id": "814f28eb",
-   "file": "_flow/page__p11-04/814f28eb.jpg",
-   "aspect": "16:9",
+   "flow_id": "67048919",
+   "file": "_flow/page__p11-04__a2x3/67048919.jpg",
+   "aspect": "2x3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Passes"
+   "notes": "WINNER: Grinning flex, seams tearing at shoulders, hill/canyon/lake matches p11-03 exactly."
   },
   {
-   "flow_id": "cf2d6c9a",
-   "file": "_flow/page__p11-04/cf2d6c9a.jpg",
-   "aspect": "16:9",
+   "flow_id": "83ca8038",
+   "file": "_flow/page__p11-04__a2x3/83ca8038.jpg",
+   "aspect": "2x3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Passes"
+   "notes": ""
   },
   {
-   "flow_id": "f2ff86f2",
-   "file": "_flow/page__p11-04/f2ff86f2.jpg",
-   "aspect": "16:9",
+   "flow_id": "f81d0999",
+   "file": "_flow/page__p11-04__a2x3/f81d0999.jpg",
+   "aspect": "2x3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Passes"
+   "notes": ""
   }
  ],
- "tags": [
-  "tall-wins"
- ],
- "notes_main": "Tall frame fits the single-figure flex; frontal grin matches original.",
- "verified_fullres": true
+ "tags": [],
+ "notes_main": "Grinning flex, seams tearing at shoulders, hill/canyon/lake matches p11-03 exactly. B1 real place, B2 continuity, B3 anatomy pass."
 }

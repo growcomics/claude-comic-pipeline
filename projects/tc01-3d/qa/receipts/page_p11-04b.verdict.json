@@ -1,0 +1,79 @@
+{
+ "job": "page:p11-04b",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "62a9e7bd",
+ "winner_file": "_flow/page__p11-04b/62a9e7bd.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "62a9e7bd",
+   "file": "_flow/page__p11-04b/62a9e7bd.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "1b1783dc",
+   "file": "_flow/page__p11-04b/1b1783dc.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "3e8f034f",
+   "file": "_flow/page__p11-04b/3e8f034f.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "8daa6898",
+   "file": "_flow/page__p11-04b/8daa6898.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "5006e8ba",
+   "file": "_flow/page__p11-04b__a16x9/5006e8ba.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "6083f5f4",
+   "file": "_flow/page__p11-04b__a16x9/6083f5f4.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "6b27ef94",
+   "file": "_flow/page__p11-04b__a16x9/6b27ef94.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "88917d97",
+   "file": "_flow/page__p11-04b__a16x9/88917d97.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Meadow cliffs/sky continue parent; low-angle flexed bicep, grin, thread-popping seam.",
+ "pass": true
+}

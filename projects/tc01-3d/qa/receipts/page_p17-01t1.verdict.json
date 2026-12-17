@@ -1,0 +1,79 @@
+{
+ "job": "page:p17-01t1",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "2f9704a1",
+ "winner_file": "_flow/page__p17-01t1__a2x3/2f9704a1.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "2f9704a1",
+   "file": "_flow/page__p17-01t1__a2x3/2f9704a1.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "8f6d24ed",
+   "file": "_flow/page__p17-01t1/8f6d24ed.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "c20a8f76",
+   "file": "_flow/page__p17-01t1/c20a8f76.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "eaf591dc",
+   "file": "_flow/page__p17-01t1/eaf591dc.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "fc680894",
+   "file": "_flow/page__p17-01t1/fc680894.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "63cd1259",
+   "file": "_flow/page__p17-01t1__a2x3/63cd1259.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "9c204fcd",
+   "file": "_flow/page__p17-01t1__a2x3/9c204fcd.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "ff692e5f",
+   "file": "_flow/page__p17-01t1__a2x3/ff692e5f.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Golden surge, canyon backdrop, sleeve splitting; warm tone matches t2/t3 winners.",
+ "pass": true
+}

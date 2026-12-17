@@ -318,6 +318,110 @@
           "prompt_sha": "cd48f1754f55ee98f2c5e28fbbc517c9a772157fc49af029dfa25f6da511c662"
         }
       }
+    },
+    "surv-pale": {
+      "face": {
+        "flow_id": "7917236a-93f5-43ab-a6ee-2638c0c29da0",
+        "disk": "references/characters/surv-pale/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-pale-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-pale-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-pale-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "127fabc10eb7d57b21631f8b86e4aaeb60d870e9d02be5aeda5d1d0c824407ad"
+        }
+      }
+    },
+    "surv-sprite": {
+      "face": {
+        "flow_id": "30d3aa11-6259-410c-bfe4-ed89f02edb51",
+        "disk": "references/characters/surv-sprite/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-sprite-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-sprite-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-sprite-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "9df637c92e3737d8af7b36028f4cf5ebf7ec3002c841702f94ce155302c56a59"
+        }
+      }
+    },
+    "surv-tiefling": {
+      "face": {
+        "flow_id": "7a7ea4ac-2cd2-4138-b09c-7aa315459452",
+        "disk": "references/characters/surv-tiefling/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-tiefling-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-tiefling-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-tiefling-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "6152cb7dda06e2f7d8e99ac812b92b146a8ecb93c6adc7c37f9d267213bf18e9"
+        }
+      }
+    },
+    "surv-viper": {
+      "face": {
+        "flow_id": "39c25399",
+        "disk": "references/characters/surv-viper/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-viper-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-viper-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-viper-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "80bb73473bc39e3bbdfc67ef2897dd26ad9ca333feb13fca072ecb602a16ba25"
+        }
+      }
+    },
+    "surv-twins": {
+      "face": {
+        "flow_id": "8b1f2fcc-6530-42cc-aeab-c093fefbe9a6",
+        "disk": "references/characters/surv-twins/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-twins-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-twins-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-twins-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "5ef5412cf1d68d1df421cedb2e092693e7e7888845dd847dc4661cf6551e5029"
+        }
+      }
+    },
+    "surv-siren": {
+      "face": {
+        "flow_id": "49f7bbdf",
+        "disk": "references/characters/surv-siren/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-siren-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-siren-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-siren-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "9c3ff5b22672ad8be26783135c28e01c42695785dd3432176c2f2081e11c6a27"
+        }
+      }
+    },
+    "surv-lounger": {
+      "face": {
+        "flow_id": "d6fda828",
+        "disk": "references/characters/surv-lounger/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-lounger-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-lounger-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-lounger-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "74036dbef3b264b570d47c6fdf783c0d2a336be33323f1d97051ef9fe31a1e58"
+        }
+      }
+    },
+    "surv-helm": {
+      "face": {
+        "flow_id": "7203d678",
+        "disk": "references/characters/surv-helm/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_surv-helm-face.receipt.json",
+          "audit": "qa/receipts/sheet_surv-helm-face.audit-pass",
+          "verdict": "qa/receipts/sheet_surv-helm-face.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "9624534d6c746198d6e26858ffcbba5255519b894214ef77d1f0e69aeecb97bb"
+        }
+      }
     }
   },
   "scene_ladders": {

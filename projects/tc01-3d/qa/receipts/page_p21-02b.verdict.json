@@ -1,80 +1,80 @@
 {
  "job": "page:p21-02b",
  "pass": true,
- "judge": "sonnet-fresh-closeup",
- "winner": "c3e88076",
- "winner_file": "_flow/page__p21-02b__a4x5/c3e88076.jpg",
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "9a9d795f",
+ "winner_file": "_flow/page__p21-02b__a4x5/9a9d795f.jpg",
  "winner_aspect": "4:5",
  "ranked": [
   {
-   "flow_id": "c3e88076",
-   "file": "_flow/page__p21-02b__a4x5/c3e88076.jpg",
+   "flow_id": "9a9d795f",
+   "file": "_flow/page__p21-02b__a4x5/9a9d795f.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "best: puzzled frown, mouth open, eyes up toward blank HUD edge, strapless visible"
+   "notes": "winner"
   },
   {
-   "flow_id": "64b56d82",
-   "file": "_flow/page__p21-02b__a4x5/64b56d82.jpg",
+   "flow_id": "03045a39",
+   "file": "_flow/page__p21-02b/03045a39.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "7be1f403",
+   "file": "_flow/page__p21-02b/7be1f403.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "978a7727",
+   "file": "_flow/page__p21-02b/978a7727.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "b61a06a9",
+   "file": "_flow/page__p21-02b/b61a06a9.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "3bbc8ec2",
+   "file": "_flow/page__p21-02b__a4x5/3bbc8ec2.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, hand in frame, mouth slightly open"
+   "notes": ""
   },
   {
-   "flow_id": "6f4eb322",
-   "file": "_flow/page__p21-02b__a4x5/6f4eb322.jpg",
+   "flow_id": "83006252",
+   "file": "_flow/page__p21-02b__a4x5/83006252.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "reads angry/shouting not puzzled"
+   "notes": ""
   },
   {
-   "flow_id": "f6095ac7",
-   "file": "_flow/page__p21-02b__a4x5/f6095ac7.jpg",
+   "flow_id": "92535fd2",
+   "file": "_flow/page__p21-02b__a4x5/92535fd2.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, shouting-ish"
-  },
-  {
-   "flow_id": "2c2f0290",
-   "file": "_flow/page__p21-02b/2c2f0290.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, HUD edge blank"
-  },
-  {
-   "flow_id": "6921003f",
-   "file": "_flow/page__p21-02b/6921003f.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "ok"
-  },
-  {
-   "flow_id": "86a7f2f6",
-   "file": "_flow/page__p21-02b/86a7f2f6.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "hand intrudes"
-  },
-  {
-   "flow_id": "9e7fc4b1",
-   "file": "_flow/page__p21-02b/9e7fc4b1.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "mouth small"
+   "notes": ""
   }
  ],
  "tags": [
+  "reground",
   "closeup",
-  "nyx",
-  "note:hair warm-blonde in sunlight"
+  "real-location-ok"
  ],
- "notes_main": "Single speaker, covered, HUD blank."
+ "notes_main": "Puzzled squint, shattered plateau with stairs, strapless top visible. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

@@ -1,0 +1,68 @@
+{
+ "job": "page:p17-01u3",
+ "pass": true,
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "c261574b",
+ "winner_file": "_flow/page__p17-01u3__a2x3/c261574b.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "c261574b",
+   "file": "_flow/page__p17-01u3__a2x3/c261574b.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "canyon+column match parent; arms behind head, glow"
+  },
+  {
+   "flow_id": "bb69a7fd",
+   "file": "_flow/page__p17-01u3__a2x3/bb69a7fd.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "canyon+column, no glow"
+  },
+  {
+   "flow_id": "5884a158",
+   "file": "_flow/page__p17-01u3/5884a158.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch bg"
+  },
+  {
+   "flow_id": "16a08127",
+   "file": "_flow/page__p17-01u3/16a08127.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "0db2cf1e",
+   "file": "_flow/page__p17-01u3/0db2cf1e.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "0a6d5892",
+   "file": "_flow/page__p17-01u3__a2x3/0a6d5892.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "canyon, no column"
+  },
+  {
+   "flow_id": "7d6dc218",
+   "file": "_flow/page__p17-01u3__a2x3/7d6dc218.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bg blurred void-like"
+  },
+  {
+   "flow_id": "e5e1b2ae",
+   "file": "_flow/page__p17-01u3/e5e1b2ae.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bg blurred, face tilted up"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Best background and light match across triptych."
+}

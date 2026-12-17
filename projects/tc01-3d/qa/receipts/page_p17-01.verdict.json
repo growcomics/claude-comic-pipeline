@@ -1,77 +1,82 @@
 {
  "job": "page:p17-01",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "dd4c0668",
- "winner_file": "_flow/page__p17-01__a2x3/dd4c0668.jpg",
+ "judge": "sonnet-fresh-reground",
+ "winner": "c9117218",
+ "winner_file": "_flow/page__p17-01__a2x3/c9117218.jpg",
  "winner_aspect": "2:3",
  "ranked": [
   {
-   "flow_id": "dd4c0668",
-   "file": "page__p17-01__a2x3/dd4c0668.jpg",
+   "flow_id": "c9117218",
+   "file": "_flow/page__p17-01__a2x3/c9117218.jpg",
    "aspect": "2:3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "WINNER. Nyx strapless full-coverage leotard; HUD panels blurry, no legible glyphs."
+   "notes": "best: full-height canyon, clean, no HUD text"
   },
   {
-   "flow_id": "1f6658f5",
-   "file": "page__p17-01/1f6658f5.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "38aad032",
-   "file": "page__p17-01/38aad032.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "7a168a02",
-   "file": "page__p17-01/7a168a02.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "dda86b7b",
-   "file": "page__p17-01/dda86b7b.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "a182d6cf",
-   "file": "page__p17-01__a2x3/a182d6cf.jpg",
+   "flow_id": "e5b9092b",
+   "file": "_flow/page__p17-01__a2x3/e5b9092b.jpg",
    "aspect": "2:3",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "good but odd ivy and flame fx"
   },
   {
-   "flow_id": "e7ce1434",
-   "file": "page__p17-01__a2x3/e7ce1434.jpg",
+   "flow_id": "7ddc3513",
+   "file": "_flow/page__p17-01__a2x3/7ddc3513.jpg",
    "aspect": "2:3",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "pass": false,
+   "blocking_defects": [
+    "foreground log blocks; faux HUD glyph panels"
+   ],
+   "notes": ""
   },
   {
-   "flow_id": "ff7e38dd",
-   "file": "page__p17-01__a2x3/ff7e38dd.jpg",
+   "flow_id": "0c27c370",
+   "file": "_flow/page__p17-01__a2x3/0c27c370.jpg",
    "aspect": "2:3",
+   "pass": false,
+   "blocking_defects": [
+    "HUD windows with numbers/glyphs"
+   ],
+   "notes": ""
+  },
+  {
+   "flow_id": "87ef2def",
+   "file": "_flow/page__p17-01/87ef2def.jpg",
+   "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "good 16:9, wide"
+  },
+  {
+   "flow_id": "4c7f0657",
+   "file": "_flow/page__p17-01/4c7f0657.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, Tess crop of cleaver"
+  },
+  {
+   "flow_id": "4c22a0b9",
+   "file": "_flow/page__p17-01/4c22a0b9.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, Nyx small"
+  },
+  {
+   "flow_id": "dd927a78",
+   "file": "_flow/page__p17-01/dd927a78.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
   }
  ],
- "tags": [],
- "notes_main": "Tall full-body hero poses on the cliff. Nyx strapless full-coverage leotard; HUD panels blurry, no legible glyphs.",
- "verified_fullres": true
+ "tags": [
+  "reground-ok"
+ ],
+ "notes_main": "Golden level-up in canyon, Nyx hands behind head, Tess laughing flexing, cleaver low; no HUD text; arms attached; leotard covered."
 }

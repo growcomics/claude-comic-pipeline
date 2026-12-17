@@ -1,76 +1,82 @@
 {
  "job": "page:p17-01c",
- "judge": "sonnet-fresh-closeup",
- "winner": "b3996408",
- "winner_file": "_flow/page__p17-01c__a4x5/b3996408.jpg",
- "winner_aspect": "4:5",
+ "pass": true,
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "7359fd20",
+ "winner_file": "_flow/page__p17-01c/7359fd20.jpg",
+ "winner_aspect": "16:9",
  "ranked": [
   {
-   "flow_id": "b3996408",
-   "file": "_flow/page__p17-01c__a4x5/b3996408.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "best: wide-eyed thrilled shout, strapless top covers chest, golden backlight, likeness good",
-   "pass": true
-  },
-  {
-   "flow_id": "c1f4a864",
-   "file": "_flow/page__p17-01c/c1f4a864.jpg",
+   "flow_id": "7359fd20",
+   "file": "_flow/page__p17-01c/7359fd20.jpg",
    "aspect": "16:9",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "strong laughing shout, backlit; 16:9 runner-up",
-   "pass": true
+   "notes": "winner"
   },
   {
-   "flow_id": "0bd08b75",
-   "file": "_flow/page__p17-01c__a4x5/0bd08b75.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "good but top barely at edge",
-   "pass": true
-  },
-  {
-   "flow_id": "d1576a7d",
-   "file": "_flow/page__p17-01c__a4x5/d1576a7d.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "good, no garment visible, shoulders only",
-   "pass": true
-  },
-  {
-   "flow_id": "025e154e",
-   "file": "_flow/page__p17-01c__a4x5/025e154e.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "extra gesturing hands enter frame edges, distracting",
-   "pass": true
-  },
-  {
-   "flow_id": "0b346e3f",
-   "file": "_flow/page__p17-01c/0b346e3f.jpg",
+   "flow_id": "c4721414",
+   "file": "_flow/page__p17-01c/c4721414.jpg",
    "aspect": "16:9",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "mouth open, less wonder",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "509f2f45",
-   "file": "_flow/page__p17-01c/509f2f45.jpg",
+   "flow_id": "eab28d84",
+   "file": "_flow/page__p17-01c/eab28d84.jpg",
    "aspect": "16:9",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "good but expression milder",
-   "pass": true
+   "notes": ""
   },
   {
-   "flow_id": "be5c62a7",
-   "file": "_flow/page__p17-01c/be5c62a7.jpg",
-   "aspect": "16:9",
+   "flow_id": "1bc8b699",
+   "file": "_flow/page__p17-01c__a4x5/1bc8b699.jpg",
+   "aspect": "4:5",
+   "pass": true,
    "blocking_defects": [],
-   "notes": "good, hair wisps; expression OK",
-   "pass": true
+   "notes": ""
+  },
+  {
+   "flow_id": "3362ac4a",
+   "file": "_flow/page__p17-01c__a4x5/3362ac4a.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "92d9ac1b",
+   "file": "_flow/page__p17-01c__a4x5/92d9ac1b.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "d8853ee6",
+   "file": "_flow/page__p17-01c__a4x5/d8853ee6.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "b5b45478",
+   "file": "_flow/page__p17-01c/b5b45478.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "partial Tess head at right edge (C1)"
+   ],
+   "notes": ""
   }
  ],
- "tags": [],
- "notes_main": "tall close-up with open-mouth shout, wide eyes; strapless top visible; bottom sixth clear",
- "pass": true
+ "tags": [
+  "reground",
+  "closeup",
+  "real-location-ok"
+ ],
+ "notes_main": "Nyx laughing shout, lair arch and column, sparks, strapless top covers chest. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

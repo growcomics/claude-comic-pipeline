@@ -1,76 +1,81 @@
 {
  "job": "page:p18-02",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "33e553ef",
- "winner_file": "_flow/page__p18-02__a9x16/33e553ef.jpg",
+ "judge": "sonnet-fresh-reground",
+ "winner": "1e4664f1",
+ "winner_file": "_flow/page__p18-02__a9x16/1e4664f1.jpg",
  "winner_aspect": "9:16",
  "ranked": [
   {
-   "flow_id": "33e553ef",
-   "file": "page__p18-02__a9x16/33e553ef.jpg",
+   "flow_id": "1e4664f1",
+   "file": "_flow/page__p18-02__a9x16/1e4664f1.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "winner"
+   "notes": "best: grin, both arms at shoulders, canyon continuity"
   },
   {
-   "flow_id": "35fd0119",
-   "file": "page__p18-02__a9x16/35fd0119.jpg",
+   "flow_id": "df2ed4db",
+   "file": "_flow/page__p18-02__a9x16/df2ed4db.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "good, smaller smile"
   },
   {
-   "flow_id": "aab60add",
-   "file": "page__p18-02__a9x16/aab60add.jpg",
+   "flow_id": "acd84a86",
+   "file": "_flow/page__p18-02__a9x16/acd84a86.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "good, smirk only"
   },
   {
-   "flow_id": "c021f485",
-   "file": "page__p18-02__a9x16/c021f485.jpg",
+   "flow_id": "c3aa276a",
+   "file": "_flow/page__p18-02__a9x16/c3aa276a.jpg",
    "aspect": "9:16",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "pass": false,
+   "blocking_defects": [
+    "extra figure (Nyx) in dust"
+   ],
+   "notes": ""
   },
   {
-   "flow_id": "6d7c19d4",
-   "file": "page__p18-02/6d7c19d4.jpg",
+   "flow_id": "00c2532e",
+   "file": "_flow/page__p18-02/00c2532e.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "arms ok, wide; shorts hidden"
   },
   {
-   "flow_id": "b38bc398",
-   "file": "page__p18-02/b38bc398.jpg",
+   "flow_id": "47b2438f",
+   "file": "_flow/page__p18-02/47b2438f.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "ok"
   },
   {
-   "flow_id": "d1b3924c",
-   "file": "page__p18-02/d1b3924c.jpg",
+   "flow_id": "4ed97732",
+   "file": "_flow/page__p18-02/4ed97732.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "jeans not shorts"
   },
   {
-   "flow_id": "e2b424ee",
-   "file": "page__p18-02/e2b424ee.jpg",
+   "flow_id": "ac5e983c",
+   "file": "_flow/page__p18-02/ac5e983c.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "not chosen; no hard-gate fail seen at overview read"
+   "notes": "ok"
   }
  ],
- "tags": [],
- "notes_main": "tall flex portrait, face and biceps dominate [winner re-checked at full resolution: all hard gates pass]"
+ "tags": [
+  "reground-ok",
+  "arm-attach-ok"
+ ],
+ "notes_main": "Tess flexes giant bicep and grins; both arms attach at shoulders; canyon plate matches p16-04; shorts and tee intact."
 }

@@ -1,0 +1,16 @@
+{
+ "job": "sheet:surv-viper-face",
+ "kind": "sheet",
+ "prompt_sha": "80bb73473bc39e3bbdfc67ef2897dd26ad9ca333feb13fca072ecb602a16ba25",
+ "attach": [
+  "source/panels/p21-01-nolines.jpg",
+  "source/panels/p21-01-text.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "face",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

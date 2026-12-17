@@ -9,6 +9,9 @@ os.makedirs("review/read", exist_ok=True)
 files, cards, last = [], [], None
 for p in shot:
     pid = p["panel_id"]; pg = pid[:3]
+    if p.get("triptych"):  # show the joined image once, at the first part
+        if not pid.endswith("1"): continue
+        pid = p["triptych"]; plan.setdefault(pid, {"aspect": "triptych"})
     if pg != last: cards.append(f'<h2 id="{pg}">Page {int(pg[1:])}</h2>'); last = pg
     src = f"final/{pid}.jpg"
     if os.path.exists(src):
@@ -20,9 +23,11 @@ for p in shot:
         cards.append(f'<figure class="todo"><div class="ph">{pid}<span>not rendered yet</span></div></figure>')
 n = len(files)
 shapes = {}
-for e in plan.values(): shapes[e["aspect"]] = shapes.get(e["aspect"], 0) + 1
+parts = {p["panel_id"] for p in shot if p.get("triptych")}
+for e in (e for k, e in plan.items() if k not in parts): shapes[e["aspect"]] = shapes.get(e["aspect"], 0) + 1
 shape_txt = " · ".join(f"{k} ×{v}" for k, v in sorted(shapes.items(), key=lambda x: -x[1]))
 page = f'''<title>TC01 3D Reader</title>
+<meta name="claude:search" content="A scrolling reader for a photoreal 3D comic remake, one subtitled image per story beat in page order. Readers scroll down through the panels, dialogue close-ups, muscle-growth triptychs and game pop-ups. Dark page with large images; a webcomic or graphic-novel reader.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500&display=swap">
 <style>

@@ -1,18 +1,21 @@
 {
  "job": "page:p08-04",
  "kind": "page",
- "prompt_sha": "3b8e126e2773b4cbb9881f668383b2f01582dd75ef60fcbf155a69409f46e080",
+ "prompt_sha": "631d5388ded06e94044b58dcc5a28c513095ce87a480b12cb72c7b8855b78893",
  "attach": [
   "turnaround:tess:turnaround_t0_plain",
+  "scene:floor1-hills:medium",
   "prop:hud",
   "layout:source/panels/p08-04-nolines.jpg",
-  "face:tess"
+  "prior:p08-03"
  ],
- "aspect": "1:1",
+ "aspect": "16:9",
  "flags": {
   "bootstrap": false,
   "tier_job": false,
-  "dropped_refs": []
+  "dropped_refs": [
+   "face:tess"
+  ]
  },
  "gates_fingerprint": "37472623612ff090"
 }

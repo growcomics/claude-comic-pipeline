@@ -1,0 +1,13 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "upper body from chin to waist fills the frame",
+  "pose": "hands clasped behind her head, back arched",
+  "expression": "smirk at the top edge"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible",
+  "clothing covers chest and hips completely"
+ ],
+ "lighting": "radiant golden level-up glow around the figures, canyon daylight and settling dust behind, strong rim light"
+}

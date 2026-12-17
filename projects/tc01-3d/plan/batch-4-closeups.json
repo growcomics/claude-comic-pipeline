@@ -98,7 +98,7 @@
    "characters": [
     "tess"
    ],
-   "location": null,
+   "location": "floor1-hills",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; jaw set, eyes narrowed in decision, green menu glow on her face. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
@@ -117,12 +117,15 @@
    ],
    "sfx": "",
    "source_flag": "dialogue-closeup",
-   "parent": "p10-06"
+   "parent": "p10-06",
+   "popups": [
+    "MIGHT 1 \u2192 5"
+   ]
   },
   "plan": {
    "id": "p10-06b",
-   "aspect": "4:5",
-   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "aspect": "16:9",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "turnarounds": {
     "tess": "turnaround_t0_plain"
    },
@@ -139,7 +142,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "green interface glow, soft cool fill"
+   "lighting": "warm late-afternoon daylight across the meadow, clear blue sky, the low sun as a rim light; cyan menu glow on her hand"
   }
  },
  {
@@ -374,7 +377,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "pink burst backlight with canyon daylight"
+   "lighting": "canyon daylight, purple rock shade, cyan glow from the bonus panel"
   }
  },
  {
@@ -525,7 +528,7 @@
    "characters": [
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; ecstatic shout, head tipped back in the golden light. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
@@ -562,7 +565,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+   "lighting": "radiant golden level-up glow around the figures, canyon daylight and settling dust behind, strong rim light"
   }
  },
  {
@@ -572,7 +575,7 @@
    "characters": [
     "nyx"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; thrilled, laughing shout, eyes wide with wonder. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
@@ -591,8 +594,8 @@
   },
   "plan": {
    "id": "p17-01c",
-   "aspect": "4:5",
-   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "aspect": "16:9",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "turnarounds": {
     "nyx": "turnaround_t1b"
    },
@@ -609,7 +612,7 @@
    "spatial_rules": [
     "Only Nyx in frame; nobody else visible"
    ],
-   "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+   "lighting": "radiant golden level-up glow around the figures, canyon daylight and settling dust behind, strong rim light"
   }
  },
  {
@@ -619,7 +622,7 @@
    "characters": [
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; beaming, amazed, looking Nyx up and down off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "tess: sleeveless ripped black tee, frayed denim cutoffs, belt",
@@ -656,7 +659,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
   }
  },
  {
@@ -666,7 +669,7 @@
    "characters": [
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; fierce eager grin, battle-ready, cleaver hilt resting on her shoulder. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "tess: sleeveless tee, denim cutoffs",
@@ -707,7 +710,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
   }
  },
  {
@@ -848,7 +851,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "Cool cyan starlight from the void below, purple rock rimlit."
+   "lighting": "canyon daylight from the open blue sky above, cool cyan glow rising from below, purple rock rimlit"
   }
  },
  {
@@ -858,7 +861,7 @@
    "characters": [
     "nyx"
    ],
-   "location": "sky-islands",
+   "location": "lair-shattered",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; puzzled frown, squinting at the glowing board off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "nyx: leotard",
@@ -895,7 +898,7 @@
    "spatial_rules": [
     "Only Nyx in frame; nobody else visible"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  },
  {
@@ -905,7 +908,7 @@
    "characters": [
     "tess"
    ],
-   "location": "sky-islands",
+   "location": "lair-shattered",
    "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
    "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; wary and grim, eyes narrowed, lips tight between words. Background soft and out of focus. No text, no speech balloon, no lettering.",
    "costume_state": "tess: sleeveless torn black tee",
@@ -950,7 +953,7 @@
    "spatial_rules": [
     "Only Tess in frame; nobody else visible"
    ],
-   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+   "lighting": "canyon daylight with dust haze and cool shadows; the cyan glow of the floating panel above adds a cool fill"
   }
  }
 ]

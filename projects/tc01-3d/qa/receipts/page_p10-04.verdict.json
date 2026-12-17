@@ -1,77 +1,76 @@
 {
-  "job": "page:p10-04",
-  "pass": true,
-  "judge": "sonnet-fresh-orient",
-  "winner": "e76762a4",
-  "winner_file": "_flow/page__p10-04__a1x1/e76762a4.jpg",
-  "winner_aspect": "1:1",
-  "ranked": [
-    {
-      "flow_id": "e76762a4",
-      "file": "_flow/page__p10-04__a1x1/e76762a4.jpg",
-      "aspect": "1:1",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "WINNER: wide-eyed amazed, open mouth, gaze up and away, flat green"
-    },
-    {
-      "flow_id": "1ac8b909",
-      "file": "_flow/page__p10-04__a1x1/1ac8b909.jpg",
-      "aspect": "1:1",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "a5edf2de",
-      "file": "_flow/page__p10-04__a1x1/a5edf2de.jpg",
-      "aspect": "1:1",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "f1257693",
-      "file": "_flow/page__p10-04__a1x1/f1257693.jpg",
-      "aspect": "1:1",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "0ea580c3",
-      "file": "_flow/page__p10-04/0ea580c3.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "13008d03",
-      "file": "_flow/page__p10-04/13008d03.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "afc23aca",
-      "file": "_flow/page__p10-04/afc23aca.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "c7023afd",
-      "file": "_flow/page__p10-04/c7023afd.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    }
-  ],
-  "tags": [],
-  "notes_main": "All pass. 1:1 close-up with the strongest wide-eyed amazement, matches near-square original; no neck/chest below frame problem.",
-  "verified_fullres": true
+ "job": "page:p10-04",
+ "pass": true,
+ "judge": "sonnet-fresh-reground",
+ "winner": "dc5df923",
+ "winner_file": "_flow/page__p10-04__a1x1/dc5df923.jpg",
+ "winner_aspect": "1x1",
+ "ranked": [
+  {
+   "flow_id": "036ae14d",
+   "file": "_flow/page__p10-04/036ae14d.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "736310a7",
+   "file": "_flow/page__p10-04/736310a7.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "a1a6bcd8",
+   "file": "_flow/page__p10-04/a1a6bcd8.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "f3513f92",
+   "file": "_flow/page__p10-04/f3513f92.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "41025b0c",
+   "file": "_flow/page__p10-04__a1x1/41025b0c.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "49823d5f",
+   "file": "_flow/page__p10-04__a1x1/49823d5f.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "8019818f",
+   "file": "_flow/page__p10-04__a1x1/8019818f.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "dc5df923",
+   "file": "_flow/page__p10-04__a1x1/dc5df923.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER: Wide-eyed amazed open mouth gazing at lake valley, daylight matches prior; torn shoulder absent (soft)."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Wide-eyed amazed open mouth gazing at lake valley, daylight matches prior; torn shoulder absent (soft). B1 real place, B2 continuity, B3 anatomy pass."
 }

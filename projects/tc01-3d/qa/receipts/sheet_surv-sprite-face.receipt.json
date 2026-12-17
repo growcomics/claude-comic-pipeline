@@ -1,0 +1,16 @@
+{
+ "job": "sheet:surv-sprite-face",
+ "kind": "sheet",
+ "prompt_sha": "9df637c92e3737d8af7b36028f4cf5ebf7ec3002c841702f94ce155302c56a59",
+ "attach": [
+  "source/panels/p21-01-nolines.jpg",
+  "source/panels/p21-01-text.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "face",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

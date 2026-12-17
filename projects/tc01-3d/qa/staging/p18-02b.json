@@ -1,0 +1,13 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "back to camera, centred, head to hips",
+  "pose": "back double-biceps flex",
+  "expression": "face turned in profile, grinning"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible",
+  "clothing covers chest and hips completely"
+ ],
+ "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
+}

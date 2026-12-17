@@ -1,13 +1,14 @@
 {
  "job": "page:p10-06b",
  "kind": "page",
- "prompt_sha": "65cbcf027eb17052f3739c8b204687a16008a86ff1b3a83a979a1029103654ed",
+ "prompt_sha": "72c1dcbb2868fc8e45ae581b727e6732cf1ebbdbdd53f4ee30d2f066ebdb4c89",
  "attach": [
   "turnaround:tess:turnaround_t0_plain",
+  "scene:floor1-hills:medium",
   "prior:p10-06",
   "face:tess"
  ],
- "aspect": "4:5",
+ "aspect": "16:9",
  "flags": {
   "bootstrap": false,
   "tier_job": false,

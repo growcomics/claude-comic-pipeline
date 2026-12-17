@@ -1,0 +1,16 @@
+{
+ "job": "sheet:surv-lounger-face",
+ "kind": "sheet",
+ "prompt_sha": "74036dbef3b264b570d47c6fdf783c0d2a336be33323f1d97051ef9fe31a1e58",
+ "attach": [
+  "source/panels/p21-01-nolines.jpg",
+  "source/panels/p21-01-text.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "face",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

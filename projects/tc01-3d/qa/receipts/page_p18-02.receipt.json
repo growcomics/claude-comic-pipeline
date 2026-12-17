@@ -1,10 +1,12 @@
 {
  "job": "page:p18-02",
  "kind": "page",
- "prompt_sha": "d268e9ab833d3d3500d2056cdf306e23a967660e01b3474adb8989a2e18c0a4f",
+ "prompt_sha": "55a4f448952d25a29be9d9bab6424d7c40fa5802b6e4d50b49d3a322b5aaf601",
  "attach": [
   "turnaround:tess:turnaround_t3",
+  "scene:lair:medium",
   "layout:source/panels/p18-02-nolines.jpg",
+  "prior:p16-04",
   "face:tess"
  ],
  "aspect": "9:16",

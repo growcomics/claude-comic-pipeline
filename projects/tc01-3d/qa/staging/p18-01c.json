@@ -1,0 +1,13 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "legs and hips fill the frame, seen from behind, looking back over her shoulder",
+  "pose": "one foot up on the rock, hand on hip",
+  "expression": "proud grin, looking back over her shoulder"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible",
+  "clothing covers chest and hips completely"
+ ],
+ "lighting": "canyon daylight with settling dust haze, warm rim light, cool bounce from the purple rock walls"
+}

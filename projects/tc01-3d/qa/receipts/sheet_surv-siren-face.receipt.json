@@ -1,0 +1,17 @@
+{
+ "job": "sheet:surv-siren-face",
+ "kind": "sheet",
+ "prompt_sha": "9c3ff5b22672ad8be26783135c28e01c42695785dd3432176c2f2081e11c6a27",
+ "attach": [
+  "renders/p19-04.jpg",
+  "source/panels/p21-01-nolines.jpg",
+  "source/panels/p21-01-text.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "face",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

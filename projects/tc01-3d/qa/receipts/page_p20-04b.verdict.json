@@ -1,84 +1,86 @@
 {
  "job": "page:p20-04b",
  "pass": true,
- "judge": "sonnet-fresh-closeup",
- "winner": "20378859",
- "winner_file": "_flow/page__p20-04b__a4x5/20378859.jpg",
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "b34274a1",
+ "winner_file": "_flow/page__p20-04b__a4x5/b34274a1.jpg",
  "winner_aspect": "4:5",
  "ranked": [
   {
-   "flow_id": "20378859",
-   "file": "_flow/page__p20-04b__a4x5/20378859.jpg",
+   "flow_id": "b34274a1",
+   "file": "_flow/page__p20-04b__a4x5/b34274a1.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "best: steely, hard eyes, mouth open mid-word, only Tess"
+   "notes": "winner"
   },
   {
-   "flow_id": "5567496e",
-   "file": "_flow/page__p20-04b/5567496e.jpg",
+   "flow_id": "33a57034",
+   "file": "_flow/page__p20-04b/33a57034.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good but expression neutral"
+   "notes": ""
   },
   {
-   "flow_id": "321dd618",
-   "file": "_flow/page__p20-04b/321dd618.jpg",
+   "flow_id": "d7551ed4",
+   "file": "_flow/page__p20-04b/d7551ed4.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, eyes off-axis"
+   "notes": ""
   },
   {
-   "flow_id": "75f88e5b",
-   "file": "_flow/page__p20-04b/75f88e5b.jpg",
+   "flow_id": "e4b9d8d6",
+   "file": "_flow/page__p20-04b/e4b9d8d6.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, purple rim light heavy"
+   "notes": ""
   },
   {
-   "flow_id": "d2136ab7",
-   "file": "_flow/page__p20-04b/d2136ab7.jpg",
+   "flow_id": "b50e1c34",
+   "file": "_flow/page__p20-04b__a4x5/b50e1c34.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "da1d136a",
+   "file": "_flow/page__p20-04b/da1d136a.jpg",
    "aspect": "16:9",
    "pass": false,
    "blocking_defects": [
-    "C1: partial second figure (white hair/purple) at right edge"
+    "background figure and partial figure at right (C1)"
    ],
-   "notes": "fails one-person"
+   "notes": ""
   },
   {
-   "flow_id": "18b4a453",
-   "file": "_flow/page__p20-04b__a4x5/18b4a453.jpg",
-   "aspect": "4:5",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, speech readable"
-  },
-  {
-   "flow_id": "a4307909",
-   "file": "_flow/page__p20-04b__a4x5/a4307909.jpg",
+   "flow_id": "8c90d9d5",
+   "file": "_flow/page__p20-04b__a4x5/8c90d9d5.jpg",
    "aspect": "4:5",
    "pass": false,
    "blocking_defects": [
-    "C1: partial figure at right edge and lower right"
+    "dark blob lower right, likely partial figure (C1)"
    ],
-   "notes": "fails one-person"
+   "notes": ""
   },
   {
-   "flow_id": "bc668431",
-   "file": "_flow/page__p20-04b__a4x5/bc668431.jpg",
+   "flow_id": "fa593250",
+   "file": "_flow/page__p20-04b__a4x5/fa593250.jpg",
    "aspect": "4:5",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "good, looking off-axis left"
+   "pass": false,
+   "blocking_defects": [
+    "partial figure bottom right (C1)"
+   ],
+   "notes": ""
   }
  ],
  "tags": [
+  "reground",
   "closeup",
-  "tess",
-  "note:tee torn vs parent clean (all takes)"
+  "real-location-ok"
  ],
- "notes_main": "All takes show torn tee though parent is clean; equal across takes. Winner has hard forward gaze and open mouth."
+ "notes_main": "Steely resolve, shattered lair with stairs, clean single figure. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

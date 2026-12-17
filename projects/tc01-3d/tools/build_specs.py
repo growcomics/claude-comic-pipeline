@@ -248,6 +248,40 @@ scenes = RUNGS + [LAIR_SHATTERED, RUSTYS_EXT] + [
           "the silhouette stands on the arena floor and the arch is about six times its height."),
 ]
 
+
+# Floor 1 top-10 survivors (p21-01 leaderboard). Owner 2026-12-16: the board needs the real faces. Each card's design
+# comes from one tile of the original board drawing; tiefling and siren also attach their banked 3D panel for continuity.
+BOARD = ["source/panels/p21-01-nolines.jpg", "source/panels/p21-01-text.jpg"]
+def survivor(cid, tile, desc, extra_refs=()):
+    f = face(cid, desc, [])
+    f["attach"] = list(extra_refs) + BOARD
+    f["prompt"] = f["prompt"].replace("of " + desc, f"of {desc} This is the character drawn in the {tile} card of the "
+                                      "attached leaderboard drawing; ignore every other card.")
+    return f
+SURVIVORS = [
+    survivor("surv-pale", "top-left", "an adult woman with pale ice-white skin, long wavy silver-white hair, cool pale "
+             "eyes and a cold, haughty expression. An original fantasy character."),
+    survivor("surv-sprite", "top-middle", "an adult woman with bright lime-green skin, a huge mane of curly copper-orange "
+             "hair and golden eyes, a sly playful smile. An original fantasy character."),
+    survivor("surv-tiefling", "top-right", "an adult tiefling woman with crimson-red skin, two curved red horns, pointed "
+             "ears, long straight black hair with teal-green inner streaks, a wide delighted laugh. An original "
+             "fantasy character.", ["renders/p19-03.jpg"]),
+    survivor("surv-viper", "middle-left", "an adult woman with deep green skin, straight glossy dark-blue hair with a "
+             "centre part, amber-yellow reptile eyes and faint dark scale markings on the cheeks, a cool confident look. "
+             "An original fantasy character."),
+    survivor("surv-twins", "centre", "two identical adult twin sisters side by side, cheek to cheek, both with pale "
+             "cyan-blue skin and long pale blue hair, the same calm half-smile. Original fantasy characters; exactly "
+             "two people."),
+    survivor("surv-siren", "middle-right", "an adult siren woman with pale aqua-lavender skin, long white hair, fin-like "
+             "ears, sea-green eyes, a proud distant look. An original fantasy character.", ["renders/p19-04.jpg"]),
+    survivor("surv-lounger", "bottom-left", "an adult woman with lightly tanned skin, a voluminous swept wave of golden "
+             "blonde hair covering one eye, red lips and a languid, bored half-smile. An original character."),
+    survivor("surv-helm", "bottom-right", "an adult woman with pale blue skin and violet eyes wearing a sleek white "
+             "sci-fi armour helmet with an open face and swept-back fins, a serious soldier's stare. An original "
+             "fantasy character."),
+]
+sheets += SURVIVORS
+
 json.dump({"_note": "TC01 3D sheet + scene specs. Written by tools/build_specs.py; read by qa/compose.py.",
            "sheets": sheets, "scenes": scenes},
           open("references/turnaround-specs.json", "w"), indent=1)

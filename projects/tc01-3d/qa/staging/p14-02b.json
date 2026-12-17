@@ -8,5 +8,5 @@
  "spatial_rules": [
   "Only Tess in frame; nobody else visible"
  ],
- "lighting": "pink burst backlight with canyon daylight"
+ "lighting": "canyon daylight, purple rock shade, cyan glow from the bonus panel"
 }

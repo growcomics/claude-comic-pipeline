@@ -1,77 +1,78 @@
 {
  "job": "page:p18-03",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "465bf92a",
- "winner_file": "_flow/page__p18-03__a9x16/465bf92a.jpg",
+ "judge": "sonnet-fresh-reground",
+ "winner": "7a72293d",
+ "winner_file": "_flow/page__p18-03__a9x16/7a72293d.jpg",
  "winner_aspect": "9:16",
- "verified_fullres": true,
  "ranked": [
   {
-   "flow_id": "465bf92a",
-   "file": "_flow/page__p18-03__a9x16/465bf92a.jpg",
+   "flow_id": "7a72293d",
+   "file": "_flow/page__p18-03__a9x16/7a72293d.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "WINNER; verified full-res. Tall frame suits the leap; Nyx high, Tess kneeling cleaver across thighs, grinning up."
+   "notes": "best: action literal, canyon, clear faces"
   },
   {
-   "flow_id": "72eff716",
-   "file": "_flow/page__p18-03/72eff716.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "bd840994",
-   "file": "_flow/page__p18-03/bd840994.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "d915c33f",
-   "file": "_flow/page__p18-03/d915c33f.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "ea7dff0f",
-   "file": "_flow/page__p18-03/ea7dff0f.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "bf806b51",
-   "file": "_flow/page__p18-03__a9x16/bf806b51.jpg",
+   "flow_id": "db63e34b",
+   "file": "_flow/page__p18-03__a9x16/db63e34b.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+   "notes": "strong alt, cleaver held down"
   },
   {
-   "flow_id": "caf5e1f2",
-   "file": "_flow/page__p18-03__a9x16/caf5e1f2.jpg",
+   "flow_id": "ca6bfefa",
+   "file": "_flow/page__p18-03__a9x16/ca6bfefa.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+   "notes": "Tess small"
   },
   {
-   "flow_id": "ccd51f62",
-   "file": "_flow/page__p18-03__a9x16/ccd51f62.jpg",
+   "flow_id": "3e5adcbb",
+   "file": "_flow/page__p18-03__a9x16/3e5adcbb.jpg",
    "aspect": "9:16",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+   "notes": "Tess low cropped, lacks arch"
+  },
+  {
+   "flow_id": "2c5c5f4c",
+   "file": "_flow/page__p18-03/2c5c5f4c.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "wide, figures tiny"
+  },
+  {
+   "flow_id": "4bbaab17",
+   "file": "_flow/page__p18-03/4bbaab17.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "cc3b2908",
+   "file": "_flow/page__p18-03/cc3b2908.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "ccc33e38",
+   "file": "_flow/page__p18-03/ccc33e38.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
   }
  ],
- "tags": [],
- "notes_main": "Tall frame suits the leap; Nyx high, Tess kneeling cleaver across thighs, grinning up. Nyx t1b leotard full coverage confirmed at full res (no bare hip/buttock, no thong, no split two-piece)."
+ "tags": [
+  "reground-ok"
+ ],
+ "notes_main": "Nyx leaps arms wide in upper frame; Tess seated on rock with cleaver across thighs, grinning up; canyon plate with arch and column."
 }

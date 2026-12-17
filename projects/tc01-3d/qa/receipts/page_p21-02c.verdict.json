@@ -1,79 +1,80 @@
 {
  "job": "page:p21-02c",
  "pass": true,
- "judge": "sonnet-fresh-closeup",
- "winner": "6dbc0116",
- "winner_file": "_flow/page__p21-02c/6dbc0116.jpg",
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "10261274",
+ "winner_file": "_flow/page__p21-02c/10261274.jpg",
  "winner_aspect": "16:9",
  "ranked": [
   {
-   "flow_id": "6dbc0116",
-   "file": "_flow/page__p21-02c/6dbc0116.jpg",
+   "flow_id": "10261274",
+   "file": "_flow/page__p21-02c/10261274.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "best: wary furrowed brows, mouth open mid-word, sunlit sky islands, torn tee matches parent"
+   "notes": "winner"
   },
   {
-   "flow_id": "450d9d19",
-   "file": "_flow/page__p21-02c/450d9d19.jpg",
+   "flow_id": "5006de47",
+   "file": "_flow/page__p21-02c/5006de47.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "grim, lips barely parted"
+   "notes": ""
   },
   {
-   "flow_id": "b17ebc94",
-   "file": "_flow/page__p21-02c/b17ebc94.jpg",
+   "flow_id": "b4a32966",
+   "file": "_flow/page__p21-02c/b4a32966.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, tighter"
+   "notes": ""
   },
   {
-   "flow_id": "c289c385",
-   "file": "_flow/page__p21-02c/c289c385.jpg",
+   "flow_id": "ecb1838e",
+   "file": "_flow/page__p21-02c/ecb1838e.jpg",
    "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "calm, mouth near closed"
+   "notes": ""
   },
   {
-   "flow_id": "0a6a6da6",
-   "file": "_flow/page__p21-02c__a4x5/0a6a6da6.jpg",
+   "flow_id": "0d27a3ce",
+   "file": "_flow/page__p21-02c__a4x5/0d27a3ce.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, tee holes dark"
+   "notes": ""
   },
   {
-   "flow_id": "3eb87e23",
-   "file": "_flow/page__p21-02c__a4x5/3eb87e23.jpg",
+   "flow_id": "577bf5a9",
+   "file": "_flow/page__p21-02c__a4x5/577bf5a9.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, mouth barely open"
+   "notes": ""
   },
   {
-   "flow_id": "61ae5934",
-   "file": "_flow/page__p21-02c__a4x5/61ae5934.jpg",
+   "flow_id": "93911d97",
+   "file": "_flow/page__p21-02c__a4x5/93911d97.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "good, face slightly off-model"
+   "notes": ""
   },
   {
-   "flow_id": "7f3afd86",
-   "file": "_flow/page__p21-02c__a4x5/7f3afd86.jpg",
+   "flow_id": "9e569faa",
+   "file": "_flow/page__p21-02c__a4x5/9e569faa.jpg",
    "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "face angular, tee holes near chest"
+   "notes": ""
   }
  ],
  "tags": [
+  "reground",
   "closeup",
-  "tess"
+  "real-location-ok"
  ],
- "notes_main": "Single speaker, torn tee matches parent, mouth open."
+ "notes_main": "Wary grim expression, shattered lair arch, torn tee covers chest. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

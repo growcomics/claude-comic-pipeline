@@ -1,77 +1,76 @@
 {
  "job": "page:p10-07",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "04e4972e",
- "winner_file": "_flow/page__p10-07__a3x2/04e4972e.jpg",
- "winner_aspect": "3:2",
+ "judge": "sonnet-fresh-reground",
+ "winner": "38077c19",
+ "winner_file": "_flow/page__p10-07__a3x2/38077c19.jpg",
+ "winner_aspect": "3x2",
  "ranked": [
   {
-   "flow_id": "04e4972e",
-   "file": "_flow/page__p10-07__a3x2/04e4972e.jpg",
-   "aspect": "3:2",
+   "flow_id": "0c2ae8e3",
+   "file": "_flow/page__p10-07/0c2ae8e3.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "WINNER: cleaver on shoulder, other arm flexed at hip like original, delighted grin, flat orange, arms near T1 build"
+   "notes": ""
   },
   {
-   "flow_id": "4b6165c7",
-   "file": "_flow/page__p10-07__a3x2/4b6165c7.jpg",
-   "aspect": "3:2",
+   "flow_id": "1faa614e",
+   "file": "_flow/page__p10-07/1faa614e.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "comic speed-line background, stylized"
+   "notes": ""
   },
   {
-   "flow_id": "54d17c73",
-   "file": "_flow/page__p10-07__a3x2/54d17c73.jpg",
-   "aspect": "3:2",
+   "flow_id": "679b4b6f",
+   "file": "_flow/page__p10-07/679b4b6f.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "arm size noticeably above T1 turnaround (risk)"
+   "notes": ""
   },
   {
-   "flow_id": "5e174506",
-   "file": "_flow/page__p10-07__a3x2/5e174506.jpg",
-   "aspect": "3:2",
+   "flow_id": "c3716929",
+   "file": "_flow/page__p10-07/c3716929.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "490292df",
-   "file": "_flow/page__p10-07/490292df.jpg",
-   "aspect": "16:9",
+   "flow_id": "0b310b5b",
+   "file": "_flow/page__p10-07__a3x2/0b310b5b.jpg",
+   "aspect": "3x2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "5ffbb20d",
-   "file": "_flow/page__p10-07/5ffbb20d.jpg",
-   "aspect": "16:9",
+   "flow_id": "38077c19",
+   "file": "_flow/page__p10-07__a3x2/38077c19.jpg",
+   "aspect": "3x2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": "WINNER: Delighted face, cleaver on shoulder, other arm flexed, torn tee, canyon/lake match prior."
   },
   {
-   "flow_id": "7885ca4b",
-   "file": "_flow/page__p10-07/7885ca4b.jpg",
-   "aspect": "16:9",
+   "flow_id": "8fa4df9d",
+   "file": "_flow/page__p10-07__a3x2/8fa4df9d.jpg",
+   "aspect": "3x2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "eca9de18",
-   "file": "_flow/page__p10-07/eca9de18.jpg",
-   "aspect": "16:9",
+   "flow_id": "eb52c13c",
+   "file": "_flow/page__p10-07__a3x2/eb52c13c.jpg",
+   "aspect": "3x2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   }
  ],
  "tags": [],
- "notes_main": "3:2 matches original pose (flexed arm at hip); biceps stay close to T1 turnaround. 16:9 takes use a double-bicep pose.",
- "verified_fullres": true
+ "notes_main": "Delighted face, cleaver on shoulder, other arm flexed, torn tee, canyon/lake match prior. B1 real place, B2 continuity, B3 anatomy pass."
 }

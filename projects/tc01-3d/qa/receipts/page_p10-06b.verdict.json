@@ -1,76 +1,80 @@
 {
  "job": "page:p10-06b",
  "pass": true,
- "judge": "sonnet-fresh-closeup",
- "winner": "614d3de8",
- "winner_file": "_flow/page__p10-06b__a4x5/614d3de8.jpg",
- "winner_aspect": "4x5",
+ "judge": "sonnet-fresh-reground-closeup",
+ "winner": "3d66ced3",
+ "winner_file": "_flow/page__p10-06b/3d66ced3.jpg",
+ "winner_aspect": "16:9",
  "ranked": [
   {
-   "flow_id": "2646d25b",
-   "file": "_flow/page__p10-06b/2646d25b.jpg",
-   "aspect": "16x9",
+   "flow_id": "3d66ced3",
+   "file": "_flow/page__p10-06b/3d66ced3.jpg",
+   "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, menu edge glow, looks right"
+   "notes": "winner"
   },
   {
-   "flow_id": "41c423a9",
-   "file": "_flow/page__p10-06b/41c423a9.jpg",
-   "aspect": "16x9",
+   "flow_id": "1502a1a8",
+   "file": "_flow/page__p10-06b/1502a1a8.jpg",
+   "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, face too flatly lit green, less decisive"
+   "notes": ""
   },
   {
-   "flow_id": "56ac2053",
-   "file": "_flow/page__p10-06b/56ac2053.jpg",
-   "aspect": "16x9",
+   "flow_id": "7229f2ac",
+   "file": "_flow/page__p10-06b/7229f2ac.jpg",
+   "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, bone hilt, worried not decisive"
+   "notes": ""
   },
   {
-   "flow_id": "6f22a54f",
-   "file": "_flow/page__p10-06b/6f22a54f.jpg",
-   "aspect": "16x9",
+   "flow_id": "c9daa237",
+   "file": "_flow/page__p10-06b/c9daa237.jpg",
+   "aspect": "16:9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, strong green rim, furrowed brow, 16:9"
+   "notes": ""
   },
   {
-   "flow_id": "614d3de8",
-   "file": "_flow/page__p10-06b__a4x5/614d3de8.jpg",
-   "aspect": "4x5",
+   "flow_id": "21520dec",
+   "file": "_flow/page__p10-06b__a4x5/21520dec.jpg",
+   "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "best: jaw set, narrowed eyes, green menu glow on face, mouth mid-word"
+   "notes": ""
   },
   {
-   "flow_id": "67bb9666",
-   "file": "_flow/page__p10-06b__a4x5/67bb9666.jpg",
-   "aspect": "4x5",
+   "flow_id": "a96d22b5",
+   "file": "_flow/page__p10-06b__a4x5/a96d22b5.jpg",
+   "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok but cyan, weaker expression"
+   "notes": ""
   },
   {
-   "flow_id": "bcf82c65",
-   "file": "_flow/page__p10-06b__a4x5/bcf82c65.jpg",
-   "aspect": "4x5",
+   "flow_id": "c0f5074b",
+   "file": "_flow/page__p10-06b__a4x5/c0f5074b.jpg",
+   "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, neon bar edge, calm gaze, less intense"
+   "notes": ""
   },
   {
-   "flow_id": "ea197a29",
-   "file": "_flow/page__p10-06b__a4x5/ea197a29.jpg",
-   "aspect": "4x5",
+   "flow_id": "dcdf9224",
+   "file": "_flow/page__p10-06b__a4x5/dcdf9224.jpg",
+   "aspect": "4:5",
    "pass": true,
    "blocking_defects": [],
-   "notes": "ok, faces menu side, concerned"
+   "notes": ""
   }
  ],
- "tags": [],
- "notes_main": "Tess T0 plain tee; green menu glow; passes C1-C5 and all story hard gates"
+ "tags": [
+  "reground",
+  "closeup",
+  "real-location-ok"
+ ],
+ "notes_main": "Real meadow ruins, red cliffs, floating island; mid-word, green HUD glow. Background verified as the parent's real location; one person; mouth open; chest covered; no text."
 }

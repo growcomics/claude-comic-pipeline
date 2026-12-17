@@ -1,0 +1,79 @@
+{
+ "job": "page:p10-07b",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "944f1e69",
+ "winner_file": "_flow/page__p10-07b__a16x9/944f1e69.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "944f1e69",
+   "file": "_flow/page__p10-07b__a16x9/944f1e69.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "65c6a09b",
+   "file": "_flow/page__p10-07b/65c6a09b.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "81d3dc23",
+   "file": "_flow/page__p10-07b/81d3dc23.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "a75f6f48",
+   "file": "_flow/page__p10-07b/a75f6f48.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "cdf11315",
+   "file": "_flow/page__p10-07b/cdf11315.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "69c20637",
+   "file": "_flow/page__p10-07b__a16x9/69c20637.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "953cd4cb",
+   "file": "_flow/page__p10-07b__a16x9/953cd4cb.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "ead37521",
+   "file": "_flow/page__p10-07b__a16x9/ead37521.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Meadow ruins + red cliffs match parent/plate; bicep peaks, hand presses it, torn sleeve.",
+ "pass": true
+}

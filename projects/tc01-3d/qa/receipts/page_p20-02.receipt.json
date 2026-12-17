@@ -1,13 +1,15 @@
 {
  "job": "page:p20-02",
  "kind": "page",
- "prompt_sha": "a5288c7881d7bf6742036b58fcf303c5f7ee20b9dc2ee4802386575f84eb288a",
+ "prompt_sha": "1781bd517bd4cf8effe1e205303c232e8611613cb8e607c5970664225d16342d",
  "attach": [
   "turnaround:tess:turnaround_t3",
+  "scene:lair-shattered:wide",
   "layout:source/panels/p20-02-nolines.jpg",
+  "prior:p19-05",
   "face:tess"
  ],
- "aspect": "5:4",
+ "aspect": "16:9",
  "flags": {
   "bootstrap": false,
   "tier_job": false,

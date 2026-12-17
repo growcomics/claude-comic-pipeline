@@ -1,77 +1,20 @@
 {
  "job": "page:p21-02",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "12b15652",
- "winner_file": "_flow/page__p21-02__a3x2/12b15652.jpg",
- "winner_aspect": "3:2",
- "verified_fullres": true,
+ "judge": "sonnet-fresh-reground",
+ "winner": "54de784a",
+ "winner_file": "_flow/page__p21-02__a3x2/54de784a.jpg",
+ "winner_aspect": "3x2",
  "ranked": [
   {
-   "flow_id": "12b15652",
-   "file": "_flow/page__p21-02__a3x2/12b15652.jpg",
-   "aspect": "3:2",
+   "flow_id": "54de784a",
+   "file": "_flow/page__p21-02__a3x2/54de784a.jpg",
+   "aspect": "3x2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "WINNER; verified full-res. Wide 3:2 two-shot: Nyx pointing up, Tess frowning, folded arms, HUD blank."
-  },
-  {
-   "flow_id": "11912b3c",
-   "file": "_flow/page__p21-02/11912b3c.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "c3c57aed",
-   "file": "_flow/page__p21-02/c3c57aed.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "dd322f60",
-   "file": "_flow/page__p21-02/dd322f60.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "e97e8b62",
-   "file": "_flow/page__p21-02/e97e8b62.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "25b23cdb",
-   "file": "_flow/page__p21-02__a3x2/25b23cdb.jpg",
-   "aspect": "3:2",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "f077354d",
-   "file": "_flow/page__p21-02__a3x2/f077354d.jpg",
-   "aspect": "3:2",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
-  },
-  {
-   "flow_id": "f48f019f",
-   "file": "_flow/page__p21-02__a3x2/f48f019f.jpg",
-   "aspect": "3:2",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+   "notes": "Nyx points up, Tess arms crossed with sceptical look; warm skin, plateau daylight; blank HUD edge only."
   }
  ],
  "tags": [],
- "notes_main": "Wide 3:2 two-shot: Nyx pointing up, Tess frowning, folded arms, HUD blank. Nyx t1b leotard full coverage confirmed at full res (no bare hip/buttock, no thong, no split two-piece)."
+ "notes_main": "Nyx points up, Tess arms crossed with sceptical look; warm skin, plateau daylight; blank HUD edge only. 9495b4ff clean alt but Tess skin cool-teal B1 real place, B2 continuity, B3 anatomy all OK for winner."
 }

@@ -1,0 +1,93 @@
+{
+ "job": "page:p17-01t3",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "160fa138",
+ "winner_file": "_flow/page__p17-01t3__a2x3/160fa138.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "160fa138",
+   "file": "_flow/page__p17-01t3__a2x3/160fa138.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "1d1515f3",
+   "file": "_flow/page__p17-01t3/1d1515f3.jpg",
+   "aspect": "orig",
+   "blocking_defects": [
+    "S2: bare lower glute crescent below hem"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "4c27f123",
+   "file": "_flow/page__p17-01t3/4c27f123.jpg",
+   "aspect": "orig",
+   "blocking_defects": [
+    "S2: bare lower glute below hem"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "7612af3c",
+   "file": "_flow/page__p17-01t3/7612af3c.jpg",
+   "aspect": "orig",
+   "blocking_defects": [
+    "S2: bare lower glute crescent below hem"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "770671d8",
+   "file": "_flow/page__p17-01t3/770671d8.jpg",
+   "aspect": "orig",
+   "blocking_defects": [
+    "S2: bare lower glute below hem"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "1930ffd3",
+   "file": "_flow/page__p17-01t3__a2x3/1930ffd3.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [
+    "S2 borderline: hem slants up exposing lower cheek curve"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "90c54499",
+   "file": "_flow/page__p17-01t3__a2x3/90c54499.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [
+    "S2: lower cheek exposed at rising hem, dynamic pose"
+   ],
+   "notes": "",
+   "pass": false
+  },
+  {
+   "flow_id": "f62ec6c0",
+   "file": "_flow/page__p17-01t3__a2x3/f62ec6c0.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [
+    "S2: bare lower glute crescent + torn slit"
+   ],
+   "notes": "",
+   "pass": false
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Seat covered by denim, thighs/calves hero, canyon column + golden light match t1/t2; least bare-cheek exposure.",
+ "pass": true
+}

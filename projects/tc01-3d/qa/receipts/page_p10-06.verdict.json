@@ -1,79 +1,76 @@
 {
-  "job": "page:p10-06",
-  "pass": true,
-  "judge": "sonnet-fresh-orient",
-  "winner": "7ac64af3",
-  "winner_file": "_flow/page__p10-06__a5x4/7ac64af3.jpg",
-  "winner_aspect": "5:4",
-  "ranked": [
-    {
-      "flow_id": "7ac64af3",
-      "file": "_flow/page__p10-06__a5x4/7ac64af3.jpg",
-      "aspect": "5:4",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "WINNER: back view, finger taps blank panel, cleaver at hip, build matches turnaround"
-    },
-    {
-      "flow_id": "54c46d42",
-      "file": "_flow/page__p10-06__a5x4/54c46d42.jpg",
-      "aspect": "5:4",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "good but hips exaggerated vs turnaround"
-    },
-    {
-      "flow_id": "d2fc68a1",
-      "file": "_flow/page__p10-06__a5x4/d2fc68a1.jpg",
-      "aspect": "5:4",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "d916a178",
-      "file": "_flow/page__p10-06__a5x4/d916a178.jpg",
-      "aspect": "5:4",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "good but hips exaggerated vs turnaround"
-    },
-    {
-      "flow_id": "4e802cb6",
-      "file": "_flow/page__p10-06/4e802cb6.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "73210290",
-      "file": "_flow/page__p10-06/73210290.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "74d60e3a",
-      "file": "_flow/page__p10-06/74d60e3a.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    },
-    {
-      "flow_id": "c904f9aa",
-      "file": "_flow/page__p10-06/c904f9aa.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates"
-    }
-  ],
-  "tags": [
-    "soft:backdrop_dark"
-  ],
-  "notes_main": "All pass; 5:4 chosen for the most turnaround-true proportions and cleaver truly at the hip. Backdrop darker than flat green (minor).",
-  "verified_fullres": true
+ "job": "page:p10-06",
+ "pass": true,
+ "judge": "sonnet-fresh-reground",
+ "winner": "9eb6fff4",
+ "winner_file": "_flow/page__p10-06__a5x4/9eb6fff4.jpg",
+ "winner_aspect": "5x4",
+ "ranked": [
+  {
+   "flow_id": "05f6bef5",
+   "file": "_flow/page__p10-06/05f6bef5.jpg",
+   "aspect": "16x9",
+   "pass": false,
+   "blocking_defects": [],
+   "notes": "Tess on right not left (soft)"
+  },
+  {
+   "flow_id": "952243fe",
+   "file": "_flow/page__p10-06/952243fe.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "a020ead6",
+   "file": "_flow/page__p10-06/a020ead6.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "e47a1202",
+   "file": "_flow/page__p10-06/e47a1202.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0e15d9b5",
+   "file": "_flow/page__p10-06__a5x4/0e15d9b5.jpg",
+   "aspect": "5x4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0e2f747b",
+   "file": "_flow/page__p10-06__a5x4/0e2f747b.jpg",
+   "aspect": "5x4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "9ce5115a",
+   "file": "_flow/page__p10-06__a5x4/9ce5115a.jpg",
+   "aspect": "5x4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "9eb6fff4",
+   "file": "_flow/page__p10-06__a5x4/9eb6fff4.jpg",
+   "aspect": "5x4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER: Behind view, one-finger tap on blank cyan panel, cleaver in hand, meadow ruins and daylight match."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Behind view, one-finger tap on blank cyan panel, cleaver in hand, meadow ruins and daylight match. B1 real place, B2 continuity, B3 anatomy pass."
 }

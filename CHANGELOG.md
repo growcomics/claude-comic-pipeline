@@ -12,6 +12,17 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ---
 
+## 2026-12-17
+
+### Changed
+
+- **TC01 3D remake (`projects/tc01-3d`), round 3 — backgrounds, muscle showcase, pop-ups, survivors board.**
+  - Re-grounded 16 beats that inherited 2D backdrops or location jumps from the source comic (`tools/reground.py`): meadow for Tess's menu/first flex, purple canyon for the p17–p18 growth, shattered plateau for p20–p21; p20-02/03 starfield and p20-04 teal sky removed; p18-02 arms fixed. Two-wave render so the 19 close-ups/triptych parts re-rendered with their new parent as prior (`tools/winner.py` `fresh_only`).
+  - Muscle showcase (`tools/showcase.py`): 4 single close-ups plus Tess and Nyx growth triptychs (three renders each, joined by `subtitle.py`).
+  - Game pop-ups (`tools/popups.py`): LEVEL UP / POWER UP / stat toasts on 17 growth beats, drawn in the lettering layer.
+  - Top 10 survivors board (`tools/leaderboard.py`): 8 new survivor face cards (`build_specs.py`), Sloane scrambled at #9, orc at #10, over the canyon plate.
+  - Every beat over-generated (8 takes) and picked by a fresh Sonnet judge; two glute-panel picks overridden to the fully covered take (receipt notes record it). `verify_chain.py` clean; plan stable on recompose.
+
 ## 2026-12-16
 
 ### Added

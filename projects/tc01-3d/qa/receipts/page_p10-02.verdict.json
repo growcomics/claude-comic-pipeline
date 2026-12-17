@@ -1,77 +1,76 @@
 {
  "job": "page:p10-02",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "913b536e",
- "winner_file": "_flow/page__p10-02/913b536e.jpg",
- "winner_aspect": "16:9",
+ "judge": "sonnet-fresh-reground",
+ "winner": "010f4a6d",
+ "winner_file": "_flow/page__p10-02__a1x1/010f4a6d.jpg",
+ "winner_aspect": "1x1",
  "ranked": [
   {
-   "flow_id": "913b536e",
-   "file": "_flow/page__p10-02/913b536e.jpg",
-   "aspect": "16:9",
+   "flow_id": "21e9f6cc",
+   "file": "_flow/page__p10-02/21e9f6cc.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "WINNER: furrowed brow, narrowed eyes, gaze off into distance, flat green backdrop, face off-centre leaves room"
+   "notes": ""
   },
   {
-   "flow_id": "1b103412",
-   "file": "_flow/page__p10-02__a1x1/1b103412.jpg",
-   "aspect": "1:1",
+   "flow_id": "3118d0a2",
+   "file": "_flow/page__p10-02/3118d0a2.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "71e13638",
-   "file": "_flow/page__p10-02__a1x1/71e13638.jpg",
-   "aspect": "1:1",
+   "flow_id": "60b79e0b",
+   "file": "_flow/page__p10-02/60b79e0b.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "a42fd75e",
-   "file": "_flow/page__p10-02__a1x1/a42fd75e.jpg",
-   "aspect": "1:1",
+   "flow_id": "68de37b2",
+   "file": "_flow/page__p10-02/68de37b2.jpg",
+   "aspect": "16x9",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "ec9c148e",
-   "file": "_flow/page__p10-02__a1x1/ec9c148e.jpg",
-   "aspect": "1:1",
+   "flow_id": "010f4a6d",
+   "file": "_flow/page__p10-02__a1x1/010f4a6d.jpg",
+   "aspect": "1x1",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": "WINNER: Furrowed focused gaze toward lake valley, noon twin suns match prior; shirt untorn (soft)."
   },
   {
-   "flow_id": "3e38aba0",
-   "file": "_flow/page__p10-02/3e38aba0.jpg",
-   "aspect": "16:9",
+   "flow_id": "4c875873",
+   "file": "_flow/page__p10-02__a1x1/4c875873.jpg",
+   "aspect": "1x1",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "54dc70f0",
-   "file": "_flow/page__p10-02/54dc70f0.jpg",
-   "aspect": "16:9",
+   "flow_id": "906a3360",
+   "file": "_flow/page__p10-02__a1x1/906a3360.jpg",
+   "aspect": "1x1",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   },
   {
-   "flow_id": "f3217b22",
-   "file": "_flow/page__p10-02/f3217b22.jpg",
-   "aspect": "16:9",
+   "flow_id": "dcd85f9e",
+   "file": "_flow/page__p10-02__a1x1/dcd85f9e.jpg",
+   "aspect": "1x1",
    "pass": true,
    "blocking_defects": [],
-   "notes": "passes hard gates"
+   "notes": ""
   }
  ],
  "tags": [],
- "notes_main": "All pass. 16:9 chosen for the narrowed far-gaze acting and clean flat green; 1:1 takes were close but gaze less distant/lens-leaning.",
- "verified_fullres": true
+ "notes_main": "Furrowed focused gaze toward lake valley, noon twin suns match prior; shirt untorn (soft). B1 real place, B2 continuity, B3 anatomy pass."
 }

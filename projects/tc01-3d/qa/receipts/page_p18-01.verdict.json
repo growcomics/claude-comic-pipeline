@@ -1,77 +1,78 @@
 {
  "job": "page:p18-01",
  "pass": true,
- "judge": "sonnet-fresh-orient",
- "winner": "8dd746d7",
- "winner_file": "_flow/page__p18-01/8dd746d7.jpg",
- "winner_aspect": "16:9",
+ "judge": "sonnet-fresh-reground",
+ "winner": "ad81b143",
+ "winner_file": "_flow/page__p18-01__a3x2/ad81b143.jpg",
+ "winner_aspect": "3:2",
  "ranked": [
   {
-   "flow_id": "8dd746d7",
-   "file": "page__p18-01/8dd746d7.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "WINNER. Nyx covered, Tess smiling toward Nyx."
-  },
-  {
-   "flow_id": "412764db",
-   "file": "page__p18-01/412764db.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "c053e4ac",
-   "file": "page__p18-01/c053e4ac.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "e2d23d3a",
-   "file": "page__p18-01/e2d23d3a.jpg",
-   "aspect": "16:9",
-   "pass": true,
-   "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
-  },
-  {
-   "flow_id": "5faa3bba",
-   "file": "page__p18-01__a3x2/5faa3bba.jpg",
+   "flow_id": "ad81b143",
+   "file": "_flow/page__p18-01__a3x2/ad81b143.jpg",
    "aspect": "3:2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "best: both full-body, arch and canyon continuity"
   },
   {
-   "flow_id": "af43762e",
-   "file": "page__p18-01__a3x2/af43762e.jpg",
+   "flow_id": "91501767",
+   "file": "_flow/page__p18-01__a3x2/91501767.jpg",
    "aspect": "3:2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "good, spider legs tangle Tess legs"
   },
   {
-   "flow_id": "fa3462af",
-   "file": "page__p18-01__a3x2/fa3462af.jpg",
+   "flow_id": "24ea4d70",
+   "file": "_flow/page__p18-01__a3x2/24ea4d70.jpg",
    "aspect": "3:2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "Tess feet cropped"
   },
   {
-   "flow_id": "fca7b9e4",
-   "file": "page__p18-01__a3x2/fca7b9e4.jpg",
+   "flow_id": "8f796557",
+   "file": "_flow/page__p18-01__a3x2/8f796557.jpg",
    "aspect": "3:2",
    "pass": true,
    "blocking_defects": [],
-   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+   "notes": "no arch, less continuity"
+  },
+  {
+   "flow_id": "0f990cbe",
+   "file": "_flow/page__p18-01/0f990cbe.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good 16:9"
+  },
+  {
+   "flow_id": "23f2c382",
+   "file": "_flow/page__p18-01/23f2c382.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "a5ce198e",
+   "file": "_flow/page__p18-01/a5ce198e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok"
+  },
+  {
+   "flow_id": "0d132dd5",
+   "file": "_flow/page__p18-01/0d132dd5.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "cropped legs"
   }
  ],
- "tags": [],
- "notes_main": "Wide two-shot facing each other, vista, clear gestures. Nyx covered, Tess smiling toward Nyx.",
- "verified_fullres": true
+ "tags": [
+  "reground-ok"
+ ],
+ "notes_main": "Nyx hand on hip, Tess open-hand gesture, face each other in canyon; matches p16-04 arch, column, spider legs."
 }

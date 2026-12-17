@@ -1,0 +1,81 @@
+{
+ "job": "page:p17-01t2",
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "fbc22b8d",
+ "winner_file": "_flow/page__p17-01t2__a2x3/fbc22b8d.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "fbc22b8d",
+   "file": "_flow/page__p17-01t2__a2x3/fbc22b8d.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "winner",
+   "pass": true
+  },
+  {
+   "flow_id": "585c5170",
+   "file": "_flow/page__p17-01t2/585c5170.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "6a14f8d4",
+   "file": "_flow/page__p17-01t2/6a14f8d4.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "d43eaa3d",
+   "file": "_flow/page__p17-01t2/d43eaa3d.jpg",
+   "aspect": "orig",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "3890b317",
+   "file": "_flow/page__p17-01t2__a2x3/3890b317.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "bec184c0",
+   "file": "_flow/page__p17-01t2__a2x3/bec184c0.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "c0db523c",
+   "file": "_flow/page__p17-01t2__a2x3/c0db523c.jpg",
+   "aspect": "2:3",
+   "blocking_defects": [],
+   "notes": "",
+   "pass": true
+  },
+  {
+   "flow_id": "936deef4",
+   "file": "_flow/page__p17-01t2/936deef4.jpg",
+   "aspect": "orig",
+   "blocking_defects": [
+    "abs visible through opaque shirt fabric (translucent defect)"
+   ],
+   "notes": "",
+   "pass": false
+  }
+ ],
+ "tags": [
+  "reground",
+  "showcase"
+ ],
+ "notes_main": "Tee covers chest, hem tear shows abs, golden light and canyon match t1/t3.",
+ "pass": true
+}

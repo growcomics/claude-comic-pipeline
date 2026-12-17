@@ -1,0 +1,65 @@
+{
+ "job": "page:p17-01u2",
+ "pass": true,
+ "judge": "sonnet-fresh-reground-showcase",
+ "winner": "d7c3ccf7",
+ "winner_file": "_flow/page__p17-01u2__a2x3/d7c3ccf7.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "5afd9f62",
+   "file": "_flow/page__p17-01u2__a2x3/5afd9f62.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "tight glute-hero crop; hem at fold like turnaround; canyon wall; borderline sliver of lower cheek"
+  },
+  {
+   "flow_id": "d7c3ccf7",
+   "file": "_flow/page__p17-01u2__a2x3/d7c3ccf7.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best canyon bg + column, full body, glutes smaller"
+  },
+  {
+   "flow_id": "63c02c2c",
+   "file": "_flow/page__p17-01u2/63c02c2c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "canyon, wider, glutes not hero"
+  },
+  {
+   "flow_id": "3edb110d",
+   "file": "_flow/page__p17-01u2/3edb110d.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "canyon+column, wider"
+  },
+  {
+   "flow_id": "c0971aa0",
+   "file": "_flow/page__p17-01u2/c0971aa0.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch bg, some lower cheek"
+  },
+  {
+   "flow_id": "178ee11a",
+   "file": "_flow/page__p17-01u2__a2x3/178ee11a.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "S2 hem rides up, bare lower right cheek"
+   ],
+   "notes": "stairs/arch bg"
+  },
+  {
+   "flow_id": "d061d95f",
+   "file": "_flow/page__p17-01u2/d061d95f.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "S2 bare lower cheek under hem"
+   ],
+   "notes": "blurry bg"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tight crop, canyon, hem as turnaround; flagged borderline lower-cheek on others. | MAIN-MODEL OVERRIDE 2026-12-16: judge's pick 5afd9f62 shows a sliver of lower cheek below the hem (borderline S2); switched to its named safer fallback d7c3ccf7 (full coverage, canyon + column), always_clothed strict."
+}

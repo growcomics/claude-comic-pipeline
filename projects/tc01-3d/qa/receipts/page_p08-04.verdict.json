@@ -1,89 +1,76 @@
 {
-  "job": "page:p08-04",
-  "pass": true,
-  "judge": "sonnet-fresh-orient",
-  "winner": "b75e0009",
-  "winner_file": "_flow/page__p08-04__a1x1/b75e0009.jpg",
-  "winner_aspect": "1:1",
-  "ranked": [
-    {
-      "flow_id": "b75e0009",
-      "file": "page__p08-04__a1x1/b75e0009.jpg",
-      "aspect": "1:1",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "winner: square close crop; blank HUD, shoulder-glance read"
-    },
-    {
-      "flow_id": "5b5890bb",
-      "file": "page__p08-04/5b5890bb.jpg",
-      "aspect": "16:9",
-      "pass": true,
-      "blocking_defects": [],
-      "notes": "passes hard gates; not selected"
-    },
-    {
-      "flow_id": "316b60cc",
-      "file": "page__p08-04/316b60cc.jpg",
-      "aspect": "16:9",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    },
-    {
-      "flow_id": "8b89f557",
-      "file": "page__p08-04/8b89f557.jpg",
-      "aspect": "16:9",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    },
-    {
-      "flow_id": "ccbc4c1d",
-      "file": "page__p08-04/ccbc4c1d.jpg",
-      "aspect": "16:9",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    },
-    {
-      "flow_id": "0e63f003",
-      "file": "page__p08-04__a1x1/0e63f003.jpg",
-      "aspect": "1:1",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    },
-    {
-      "flow_id": "5f324cb4",
-      "file": "page__p08-04__a1x1/5f324cb4.jpg",
-      "aspect": "1:1",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    },
-    {
-      "flow_id": "a52516a5",
-      "file": "page__p08-04__a1x1/a52516a5.jpg",
-      "aspect": "1:1",
-      "pass": false,
-      "blocking_defects": [
-        "HUD has warning triangle/exclamation glyph (TEXT)"
-      ],
-      "notes": "fails hard gate"
-    }
-  ],
-  "tags": [],
-  "notes_main": "Blank red HUD plate, Tess three-quarter back glancing over shoulder, green tint, bottom sixth is shirt.",
-  "verified_fullres": true
+ "job": "page:p08-04",
+ "pass": true,
+ "judge": "sonnet-fresh-reground",
+ "winner": "8c3dc24d",
+ "winner_file": "_flow/page__p08-04/8c3dc24d.jpg",
+ "winner_aspect": "16x9",
+ "ranked": [
+  {
+   "flow_id": "5653a3dd",
+   "file": "_flow/page__p08-04/5653a3dd.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "8c3dc24d",
+   "file": "_flow/page__p08-04/8c3dc24d.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER: Three-quarter back glance, alarmed face, dusk canyon matches plate/prior; only tiny HUD icon."
+  },
+  {
+   "flow_id": "d3e9c3cc",
+   "file": "_flow/page__p08-04/d3e9c3cc.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "d5918b6b",
+   "file": "_flow/page__p08-04/d5918b6b.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0fe147eb",
+   "file": "_flow/page__p08-04__a1x1/0fe147eb.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "adbb136a",
+   "file": "_flow/page__p08-04__a1x1/adbb136a.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "ce10fa07",
+   "file": "_flow/page__p08-04__a1x1/ce10fa07.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "d512fc6b",
+   "file": "_flow/page__p08-04__a1x1/d512fc6b.jpg",
+   "aspect": "1x1",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  }
+ ],
+ "tags": [],
+ "notes_main": "Three-quarter back glance, alarmed face, dusk canyon matches plate/prior; only tiny HUD icon. B1 real place, B2 continuity, B3 anatomy pass."
 }
