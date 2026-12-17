@@ -1,0 +1,22 @@
+{
+ "staging_type": "depth-staged",
+ "brood-mother": {
+  "position": "left, under the ruined arch",
+  "pose": "seated among the eggs, cradling one",
+  "expression": "calm, oblivious"
+ },
+ "tess": {
+  "position": "right midground, on a ledge",
+  "pose": "crouched, one arm pointing at the column",
+  "expression": "excited"
+ },
+ "nyx": {
+  "position": "foreground, small, kneeling",
+  "pose": "kneeling low, watching Tess",
+  "expression": "uneasy"
+ },
+ "spatial_rules": [
+  "Tess: 1 hand pointing, 1 on the ledge; Nyx: 2 hands on the ground; Brood Mother: 2 hands cradling the egg; total 7 hands"
+ ],
+ "lighting": "canyon daylight, purple rock shade"
+}

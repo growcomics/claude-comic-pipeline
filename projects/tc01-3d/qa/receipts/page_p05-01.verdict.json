@@ -1,0 +1,77 @@
+{
+  "job": "page:p05-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "c4239670",
+  "winner_file": "_flow/page__p05-01__a2x3/c4239670.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "c4239670",
+      "file": "_flow/page__p05-01__a2x3/c4239670.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "head-down, clear scream, sea vista"
+    },
+    {
+      "flow_id": "053d81cf",
+      "file": "_flow/page__p05-01/053d81cf.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "9910e192",
+      "file": "_flow/page__p05-01/9910e192.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "a151d37c",
+      "file": "_flow/page__p05-01/a151d37c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "ed9d4521",
+      "file": "_flow/page__p05-01/ed9d4521.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok, small figure"
+    },
+    {
+      "flow_id": "62e6ea34",
+      "file": "_flow/page__p05-01__a2x3/62e6ea34.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "less head-down, small ice island"
+    },
+    {
+      "flow_id": "8a1d9657",
+      "file": "_flow/page__p05-01__a2x3/8a1d9657.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good, ice overlaps foot"
+    },
+    {
+      "flow_id": "b8bf9bd9",
+      "file": "_flow/page__p05-01__a2x3/b8bf9bd9.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good"
+    }
+  ],
+  "tags": [],
+  "notes_main": "tall frame sells the plunge and depth below",
+  "verified_fullres": true
+}

@@ -1,0 +1,18 @@
+{
+ "job": "page:p12-03",
+ "kind": "page",
+ "prompt_sha": "3228eb8881ed7ea2ad0e7fb7778aeaaa322a228102065966a750815ccf874997",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "turnaround:warriors:turnaround",
+  "scene:lair:medium",
+  "layout:source/panels/p12-03-nolines.jpg"
+ ],
+ "aspect": "3:2",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

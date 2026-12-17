@@ -1,0 +1,7 @@
+{
+ "staging_type": "single-subject",
+ "spatial_rules": [
+  "No characters in frame; blank glowing interface panels only"
+ ],
+ "lighting": "Soft sky light with the golden glow of the cards."
+}

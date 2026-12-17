@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "jaw set, eyes narrowed in decision, green menu glow on her face"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible"
+ ],
+ "lighting": "green interface glow, soft cool fill"
+}

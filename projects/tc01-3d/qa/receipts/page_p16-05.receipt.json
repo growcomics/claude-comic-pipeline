@@ -1,0 +1,17 @@
+{
+ "job": "page:p16-05",
+ "kind": "page",
+ "prompt_sha": "c039b029bc8e53642fc49cc9d80018b4d5a6e890ecc90435cd59eec9d008a9cb",
+ "attach": [
+  "scene:lair:medium",
+  "layout:source/panels/p16-05-nolines.jpg",
+  "prior:p16-04"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

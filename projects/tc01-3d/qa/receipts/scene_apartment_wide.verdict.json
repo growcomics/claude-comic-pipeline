@@ -1,0 +1,41 @@
+{
+  "job": "scene:apartment:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "2432d435",
+  "winner_file": "_flow/scene__apartment__wide/2432d435.jpg",
+  "ranked": [
+    {
+      "flow_id": "2432d435",
+      "file": "_flow/scene__apartment__wide/2432d435.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, red couch, TV, console, door, shelf+framed photo, lamp; clean and centred."
+    },
+    {
+      "flow_id": "3b3a38e5",
+      "file": "_flow/scene__apartment__wide/3b3a38e5.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, all landmarks; TV blown-out white; door dominates left."
+    },
+    {
+      "flow_id": "608877c9",
+      "file": "_flow/scene__apartment__wide/608877c9.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin; TV blurry image, book spines unreadable; clutter."
+    },
+    {
+      "flow_id": "77df68a7",
+      "file": "_flow/scene__apartment__wide/77df68a7.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, busy clutter, many framed pictures; mannequin has faint chest contour but covered-neutral."
+    }
+  ],
+  "tags": [
+    "apartment"
+  ],
+  "notes_main": "All four pass hard gates; 2432d435 cleanest."
+}

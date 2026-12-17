@@ -1,0 +1,77 @@
+{
+  "job": "page:p07-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "2a2dc32c",
+  "winner_file": "_flow/page__p07-03__a2x3/2a2dc32c.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "2a2dc32c",
+      "file": "page__p07-03__a2x3/2a2dc32c.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: tall frame favours crouched figure, burst light and stunned face"
+    },
+    {
+      "flow_id": "1ef327b7",
+      "file": "page__p07-03/1ef327b7.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "707410a2",
+      "file": "page__p07-03/707410a2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "cddcf948",
+      "file": "page__p07-03/cddcf948.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "e369a5d5",
+      "file": "page__p07-03/e369a5d5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "164550ae",
+      "file": "page__p07-03__a2x3/164550ae.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "6ab49968",
+      "file": "page__p07-03__a2x3/6ab49968.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "b842bb62",
+      "file": "page__p07-03__a2x3/b842bb62.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tess crouched, wide-eyed, off-frame burst glow at left; bottom sixth is grass only.",
+  "verified_fullres": true
+}

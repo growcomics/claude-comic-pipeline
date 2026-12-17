@@ -1,0 +1,21 @@
+{
+ "job": "page:p13-02",
+ "kind": "page",
+ "prompt_sha": "0dcc11c06b80c9b5e76bec1534d33f7429ab3f9e4e45c6b06df2f5d2cd94e4a0",
+ "attach": [
+  "turnaround:nyx:turnaround_t0b",
+  "turnaround:tess:turnaround_t1",
+  "scene:plateau:medium",
+  "layout:references/locations/plateau/cams/p13-02.png",
+  "face:nyx"
+ ],
+ "aspect": "3:2",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,21 @@
+{
+ "job": "page:p15-02",
+ "kind": "page",
+ "prompt_sha": "1c7da52fddbb820609ad99d0102abcdffb7574971bc5a6e89b472291f9a11407",
+ "attach": [
+  "turnaround:tess:turnaround_t2",
+  "turnaround:nyx:turnaround_t0b",
+  "scene:lair:medium",
+  "layout:references/locations/lair/cams/p15-02.png",
+  "face:tess"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:nyx"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

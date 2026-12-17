@@ -1,0 +1,31 @@
+{
+ "job": "page:p09-01",
+ "judge": "sonnet-fresh-orient",
+ "winner": "959594ad",
+ "winner_file": "_flow/page__p09-01/959594ad.jpg",
+ "winner_aspect": "16:9",
+ "verified_fullres": true,
+ "ranked": [
+  {
+   "flow_id": "959594ad",
+   "file": "page__p09-01/959594ad.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "Tess snarling, two arms/two hands visible (one raised, one gripping creature arm), creature claws her chest; HUD panel has abstract bars/ring icon but no letters or digits; bottom sixth clear of faces",
+   "pass": true
+  },
+  {
+   "flow_id": "7bb27ecd",
+   "file": "page__p09-01__a9x16/7bb27ecd.jpg",
+   "aspect": "9:16",
+   "blocking_defects": [],
+   "notes": "Two arms, HUD just a blank bar, but Tess grins and looks near-lens, wrong panicked/defiant emotion; weaker action read",
+   "pass": true
+  }
+ ],
+ "tags": [
+  "hud-abstract-icons-no-text"
+ ],
+ "notes_main": "16:9 wins on expression/action fidelity (snarl, pushing). HUD is not literally empty: translucent panel with bars and a ring icon, no glyphs. 9:16 has cleaner HUD but wrong grinning expression.",
+ "pass": true
+}

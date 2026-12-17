@@ -1,0 +1,18 @@
+{
+ "job": "page:p19-06b",
+ "kind": "page",
+ "prompt_sha": "f02c5da447cbdd6d418a0668d2276dc65859fec3cd5f189bc0e42082dce414ba",
+ "attach": [
+  "turnaround:tess:turnaround_t3",
+  "scene:lair-shattered:wide",
+  "prior:p19-05",
+  "face:tess"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

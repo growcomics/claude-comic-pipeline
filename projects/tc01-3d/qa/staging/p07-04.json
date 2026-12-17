@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "lower left foreground, tiny against the valley",
+  "pose": "standing, arms thrown out to the sides, head back",
+  "expression": "exasperated, shouting"
+ },
+ "spatial_rules": [],
+ "lighting": "stormy overcast sky with shafts of daylight on the lake, dark clouds"
+}

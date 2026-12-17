@@ -1,0 +1,17 @@
+{
+ "staging_type": "triangular",
+ "nyx": {
+  "position": "left, a step back from Tess",
+  "pose": "both hands behind her head, elbows out, weight on one leg",
+  "expression": "smirking, delighted"
+ },
+ "tess": {
+  "position": "right, a step forward, angled toward Nyx",
+  "pose": "one fist flexed upward, other hand holding the cleaver down at her side",
+  "expression": "laughing, triumphant"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands, one fist raised, one gripping the cleaver; Nyx: 2 hands behind her head; total 4 hands"
+ ],
+ "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+}

@@ -1,0 +1,47 @@
+{
+ "job": "scene:lair-shattered:wide",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "9e667f24",
+ "winner_file": "_flow/scene__lair-shattered__wide/9e667f24.jpg",
+ "ranked": [
+  {
+   "flow_id": "9e667f24",
+   "file": "_flow/scene__lair-shattered__wide/9e667f24.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Same lair; column fallen and broken in pieces, arch left pier cracked and broken with chunks, rubble/dust, sky visible, one mannequin. Egg nests still look intact (minor)."
+  },
+  {
+   "flow_id": "6941c1f2",
+   "file": "_flow/scene__lair-shattered__wide/6941c1f2.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "column only half-broken, still partly standing; weaker destruction"
+   ],
+   "notes": "Arch broken, bottom-left nests smashed."
+  },
+  {
+   "flow_id": "807d23fd",
+   "file": "_flow/scene__lair-shattered__wide/807d23fd.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "column still leaning/standing, nests intact"
+   ],
+   "notes": "Arch broken."
+  },
+  {
+   "flow_id": "3b36f34b",
+   "file": "_flow/scene__lair-shattered__wide/3b36f34b.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "column still standing, arch intact; barely wrecked, nests intact"
+   ],
+   "notes": ""
+  }
+ ],
+ "tags": [
+  "pass"
+ ],
+ "notes_main": "Only a minor nests-not-smashed gap on winner."
+}

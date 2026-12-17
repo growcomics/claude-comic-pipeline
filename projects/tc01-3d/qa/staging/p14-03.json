@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "left, ahead on the ledge, turned back",
+  "pose": "one hand on the rock wall, other pointing at the footing",
+  "expression": "cautious"
+ },
+ "nyx": {
+  "position": "right, behind Tess on the ledge",
+  "pose": "edging forward, one hand on the wall",
+  "expression": "reluctant, wary"
+ },
+ "spatial_rules": [
+  "Tess: 1 hand on the wall, 1 pointing; Nyx: 1 hand on the wall, 1 hand balancing; total 4 hands"
+ ],
+ "lighting": "canyon daylight, red rock bounce light"
+}

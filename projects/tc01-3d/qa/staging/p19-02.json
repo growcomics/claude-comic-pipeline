@@ -1,0 +1,7 @@
+{
+ "staging_type": "single-subject",
+ "spatial_rules": [
+  "Orc survivor is not a ledger character; no hands in frame"
+ ],
+ "lighting": "Warm canyon daylight from above, soft shadow under the brow."
+}

@@ -1,0 +1,77 @@
+{
+  "job": "page:p07-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "37499580",
+  "winner_file": "_flow/page__p07-04/37499580.jpg",
+  "winner_aspect": "16:9",
+  "ranked": [
+    {
+      "flow_id": "37499580",
+      "file": "page__p07-04/37499580.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: wide vista with Tess small, blank HUD, clear robot"
+    },
+    {
+      "flow_id": "3134c196",
+      "file": "page__p07-04/3134c196.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "404b65a9",
+      "file": "page__p07-04/404b65a9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "abbbed6f",
+      "file": "page__p07-04/abbbed6f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "499c5b1c",
+      "file": "page__p07-04__a21x9/499c5b1c.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "7b860672",
+      "file": "page__p07-04__a21x9/7b860672.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "8124d8c7",
+      "file": "page__p07-04__a21x9/8124d8c7.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "dc2505db",
+      "file": "page__p07-04__a21x9/dc2505db.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Blank HUD panel (others show bar/glyph-like UI lines); robot, lake, floating islands readable; subtitle zone clear.",
+  "verified_fullres": true
+}

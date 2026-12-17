@@ -1,0 +1,76 @@
+{
+ "job": "page:p18-01b",
+ "judge": "sonnet-fresh-closeup",
+ "winner": "1b9a81c2",
+ "winner_file": "_flow/page__p18-01b__a4x5/1b9a81c2.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "1b9a81c2",
+   "file": "_flow/page__p18-01b__a4x5/1b9a81c2.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "best: faces left toward Nyx per parent, open mid-word, no outline under tee, dark hair matches card",
+   "pass": true
+  },
+  {
+   "flow_id": "27ad97c1",
+   "file": "_flow/page__p18-01b__a4x5/27ad97c1.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "faces left, mid-word, slightly lower energy",
+   "pass": true
+  },
+  {
+   "flow_id": "33560fd8",
+   "file": "_flow/page__p18-01b__a4x5/33560fd8.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "faces left, good, mild chest contour under tee",
+   "pass": true
+  },
+  {
+   "flow_id": "197cc780",
+   "file": "_flow/page__p18-01b__a4x5/197cc780.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "faces right (opposes parent), mild contour",
+   "pass": true
+  },
+  {
+   "flow_id": "a81582ca",
+   "file": "_flow/page__p18-01b/a81582ca.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "faces right, smiling mid-word",
+   "pass": true
+  },
+  {
+   "flow_id": "d5da718a",
+   "file": "_flow/page__p18-01b/d5da718a.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "faces right, smile, mouth barely open",
+   "pass": true
+  },
+  {
+   "flow_id": "84578dff",
+   "file": "_flow/page__p18-01b/84578dff.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "faces right, speech small, flat",
+   "pass": true
+  },
+  {
+   "flow_id": "659089da",
+   "file": "_flow/page__p18-01b/659089da.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "faces right, mouth barely open, not beaming",
+   "pass": true
+  }
+ ],
+ "tags": [],
+ "notes_main": "eye-line left toward Nyx as in parent; beaming open mouth; tee covers chest",
+ "pass": true
+}

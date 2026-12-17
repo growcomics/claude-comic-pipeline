@@ -1,0 +1,17 @@
+{
+ "staging_type": "tension-block",
+ "tess": {
+  "position": "left foreground, in profile",
+  "pose": "head turned toward Nyx",
+  "expression": "startled, whispering"
+ },
+ "nyx": {
+  "position": "right, close",
+  "pose": "one finger raised to her lips",
+  "expression": "urgent, shushing"
+ },
+ "spatial_rules": [
+  "Nyx: 1 hand to her lips, 1 hand on the grass; Tess: 2 hands on the grass; total 4 hands"
+ ],
+ "lighting": "daylight, soft"
+}

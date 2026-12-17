@@ -1,0 +1,77 @@
+{
+  "job": "page:p15-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "9506cfd6",
+  "winner_file": "_flow/page__p15-01__a21x9/9506cfd6.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "9506cfd6",
+      "file": "page__p15-01__a21x9/9506cfd6.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER. Head large in profile, jaws wide roar, thick acid stream across frame."
+    },
+    {
+      "flow_id": "fdb638f7",
+      "file": "page__p15-01__a21x9/fdb638f7.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Runner-up. Full body, head smaller."
+    },
+    {
+      "flow_id": "83e5d46e",
+      "file": "page__p15-01__a21x9/83e5d46e.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Good, stream clipped, head partly cropped."
+    },
+    {
+      "flow_id": "668854f9",
+      "file": "page__p15-01__a21x9/668854f9.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Head small, thin stream."
+    },
+    {
+      "flow_id": "9a4fe685",
+      "file": "page__p15-01/9a4fe685.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, strong but stream narrower."
+    },
+    {
+      "flow_id": "ae2c731f",
+      "file": "page__p15-01/ae2c731f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good but head smaller."
+    },
+    {
+      "flow_id": "20de85fd",
+      "file": "page__p15-01/20de85fd.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, thin stream."
+    },
+    {
+      "flow_id": "fd68f7e5",
+      "file": "page__p15-01/fd68f7e5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, face glow green, fine."
+    }
+  ],
+  "tags": [],
+  "notes_main": "Ultra-wide gives head big at right and acid streaming across to left.",
+  "verified_fullres": true
+}

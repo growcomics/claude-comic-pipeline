@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "crystalback-drifter": {
+  "position": "Crystalback left foreground striking toward Drifter right midground",
+  "pose": "Crystalback's right fist driving into Drifter's chest, Drifter reeling backward off his feet",
+  "expression": "Crystalback roaring with contempt, Drifter grimacing in pain"
+ },
+ "spatial_rules": [],
+ "lighting": "hard sunlight, dust burst backlit, sharp rim light on the crystal"
+}

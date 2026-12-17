@@ -1,0 +1,39 @@
+{
+  "job": "scene:floor1-hills:medium",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "47e89c53",
+  "winner_file": "_flow/scene__floor1-hills__medium/47e89c53.jpg",
+  "ranked": [
+    {
+      "flow_id": "47e89c53",
+      "file": "_flow/scene__floor1-hills__medium/47e89c53.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Genuine closer view inside mossy ruins, red cliffs, floating islands, lake, one mannequin."
+    },
+    {
+      "flow_id": "95efc1fe",
+      "file": "_flow/scene__floor1-hills__medium/95efc1fe.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; near-copy of wide, camera barely moved."
+    },
+    {
+      "flow_id": "cf54cc09",
+      "file": "_flow/scene__floor1-hills__medium/cf54cc09.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; near-copy of wide."
+    },
+    {
+      "flow_id": "f4b4e346",
+      "file": "_flow/scene__floor1-hills__medium/f4b4e346.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; near-copy of wide."
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

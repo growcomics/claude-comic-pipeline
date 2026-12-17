@@ -1,0 +1,80 @@
+{
+  "job": "page:p13-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "c9e3f27a",
+  "winner_file": "_flow/page__p13-03__a4x5/c9e3f27a.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "c9e3f27a",
+      "file": "_flow/page__p13-03__a4x5/c9e3f27a.jpg",
+      "aspect": "4:5",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "42e1f6a5",
+      "file": "_flow/page__p13-03/42e1f6a5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good wide two-shot; Nyx knee/hip lower right covered; less intimate"
+    },
+    {
+      "flow_id": "6cbe9db2",
+      "file": "_flow/page__p13-03/6cbe9db2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: fine, Nyx on all fours"
+    },
+    {
+      "flow_id": "fd76f71a",
+      "file": "_flow/page__p13-03__a4x5/fd76f71a.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: tall, Tess small"
+    },
+    {
+      "flow_id": "4414ddff",
+      "file": "_flow/page__p13-03__a4x5/4414ddff.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: tall, Tess low in frame"
+    },
+    {
+      "flow_id": "7e1a9347",
+      "file": "_flow/page__p13-03__a4x5/7e1a9347.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "09a65a32",
+      "file": "_flow/page__p13-03/09a65a32.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Nyx crop heavy"
+    },
+    {
+      "flow_id": "f150b81d",
+      "file": "_flow/page__p13-03/f150b81d.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Nyx squatting, thigh band visible"
+    }
+  ],
+  "tags": [
+    "close-up",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Tall close two-shot, Tess profile left, Nyx shushing right; matches original 4:5 intimacy; subtitle zone clear.",
+  "verified_fullres": true
+}

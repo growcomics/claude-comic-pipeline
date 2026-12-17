@@ -1,0 +1,77 @@
+{
+  "job": "page:p10-05",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "46f1b622",
+  "winner_file": "_flow/page__p10-05__a9x16/46f1b622.jpg",
+  "winner_aspect": "9:16",
+  "ranked": [
+    {
+      "flow_id": "46f1b622",
+      "file": "_flow/page__p10-05__a9x16/46f1b622.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: tall low angle, cleaver planted in beam with debris, Tess small and awestruck beside it, blank HUD, feet clear of subtitle zone"
+    },
+    {
+      "flow_id": "2c0d84e7",
+      "file": "_flow/page__p10-05__a9x16/2c0d84e7.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "300bbc4f",
+      "file": "_flow/page__p10-05__a9x16/300bbc4f.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "6c6b48ca",
+      "file": "_flow/page__p10-05__a9x16/6c6b48ca.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "53d14532",
+      "file": "_flow/page__p10-05/53d14532.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "84506ad2",
+      "file": "_flow/page__p10-05/84506ad2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "a9b6e8f0",
+      "file": "_flow/page__p10-05/a9b6e8f0.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "f0b18676",
+      "file": "_flow/page__p10-05/f0b18676.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [],
+  "notes_main": "All pass (HUD blank). Tall frame sells the towering cleaver. Minor: blade reads stone-dark rather than obsidian.",
+  "verified_fullres": true
+}

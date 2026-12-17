@@ -1,0 +1,17 @@
+{
+ "job": "scene:floor1-hills:wide",
+ "kind": "scene",
+ "prompt_sha": "d42fe2cbbd1202b8ff85efb2e17443c148e0f8b6ca4d374600c4b0bf664d05bc",
+ "attach": [
+  "source/panels/p06-01-nolines.jpg",
+  "source/panels/p07-01-nolines.jpg",
+  "source/panels/p07-04-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

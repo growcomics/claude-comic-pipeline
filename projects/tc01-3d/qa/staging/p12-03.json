@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "brood-mother": {
+  "position": "foreground centre, seen from behind",
+  "pose": "rearing up, head thrown back, spitting",
+  "expression": "aggressive"
+ },
+ "warriors": {
+  "position": "beyond her, scattered",
+  "pose": "thrown back, weapons flying, one recoiling from acid",
+  "expression": "screaming"
+ },
+ "spatial_rules": [
+  "Brood Mother: 2 hands raised; warriors: 6 hands flailing; total 8 hands"
+ ],
+ "lighting": "canyon daylight, acid glow in vivid green"
+}

@@ -1,0 +1,39 @@
+{
+ "job": "sheet:cleaver-prop",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "ff9a0d89",
+ "winner_file": "_flow/sheet__cleaver-prop/ff9a0d89.jpg",
+ "ranked": [
+  {
+   "flow_id": "ff9a0d89",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Best match to 2D: vertebra-like spine column with fang spikes, bone guard, leather grip, fang/bone pommel; photoreal; mannequin scale ok; minor: one detail inset, rear views duplicated",
+   "file": "_flow/sheet__cleaver-prop/ff9a0d89.jpg"
+  },
+  {
+   "flow_id": "91fb9ff4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Clean photoreal; spikes read well but lacks vertebra spine detail; blade lumpy",
+   "file": "_flow/sheet__cleaver-prop/91fb9ff4.jpg"
+  },
+  {
+   "flow_id": "8aeb5c80",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Spikes placed on both outer edges in front/back views, inconsistent spine; otherwise photoreal",
+   "file": "_flow/sheet__cleaver-prop/8aeb5c80.jpg"
+  },
+  {
+   "flow_id": "196044cd",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Photoreal; spike side consistent but blade looks flat-slab, two insets",
+   "file": "_flow/sheet__cleaver-prop/196044cd.jpg"
+  }
+ ],
+ "tags": [],
+ "notes_main": "All four pass hard gates; no text, no 2D. Ranked on fidelity to 2D spine of vertebrae with fangs."
+}

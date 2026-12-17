@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "focused confident smirk, whispering, eyes on the ledge ahead"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible"
+ ],
+ "lighting": "canyon daylight, red rock bounce light"
+}

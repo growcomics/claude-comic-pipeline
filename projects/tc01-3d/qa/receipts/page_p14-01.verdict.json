@@ -1,0 +1,80 @@
+{
+  "job": "page:p14-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "1487711b",
+  "winner_file": "_flow/page__p14-01__a21x9/1487711b.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "1487711b",
+      "file": "_flow/page__p14-01__a21x9/1487711b.jpg",
+      "aspect": "21:9",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "6bc325d1",
+      "file": "_flow/page__p14-01__a21x9/6bc325d1.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good but arch moved right, boss not under arch"
+    },
+    {
+      "flow_id": "a489e5aa",
+      "file": "_flow/page__p14-01/a489e5aa.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good 16:9; boss midriff bare but chest covered; less cavernous"
+    },
+    {
+      "flow_id": "47503436",
+      "file": "_flow/page__p14-01/47503436.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Nyx kneeling, ok"
+    },
+    {
+      "flow_id": "b7110df9",
+      "file": "_flow/page__p14-01/b7110df9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "b431420b",
+      "file": "_flow/page__p14-01/b431420b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "3b0a15a8",
+      "file": "_flow/page__p14-01__a21x9/3b0a15a8.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "f27f635d",
+      "file": "_flow/page__p14-01__a21x9/f27f635d.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Nyx large foreground, crop"
+    }
+  ],
+  "tags": [
+    "wide-vista",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Boss under arch, Tess pointing at fallen column, Nyx small kneeling foreground; 21:9 vista serves establishing beat; boss chest in bodice.",
+  "verified_fullres": true
+}

@@ -1,0 +1,80 @@
+{
+  "job": "page:p14-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "529dbdd9",
+  "winner_file": "_flow/page__p14-03__a1x1/529dbdd9.jpg",
+  "winner_aspect": "1:1",
+  "ranked": [
+    {
+      "flow_id": "529dbdd9",
+      "file": "_flow/page__p14-03__a1x1/529dbdd9.jpg",
+      "aspect": "1:1",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "ef397357",
+      "file": "_flow/page__p14-03/ef397357.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Tess hair reads near-black, not medium brown; slight identity drift"
+    },
+    {
+      "flow_id": "f8e9535a",
+      "file": "_flow/page__p14-03/f8e9535a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess hair dark"
+    },
+    {
+      "flow_id": "52281464",
+      "file": "_flow/page__p14-03/52281464.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "71a94569",
+      "file": "_flow/page__p14-03/71a94569.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Nyx crouched small"
+    },
+    {
+      "flow_id": "c07ee161",
+      "file": "_flow/page__p14-03__a1x1/c07ee161.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "98584bea",
+      "file": "_flow/page__p14-03__a1x1/98584bea.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    },
+    {
+      "flow_id": "0073f035",
+      "file": "_flow/page__p14-03__a1x1/0073f035.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok"
+    }
+  ],
+  "tags": [
+    "ledge",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Ledge by red wall, Tess brown bun turned toward Nyx, pebbles skitter, ruined arch/column plate behind; Nyx one-piece covered.",
+  "verified_fullres": true
+}

@@ -1,0 +1,17 @@
+{
+ "job": "page:p19-02",
+ "kind": "page",
+ "prompt_sha": "7cf56faa3f503a5bb9658cdecab6bf2aaac0226777ee4e1a354d153a5c52a531",
+ "attach": [
+  "scene:lair-shattered:wide",
+  "layout:source/panels/p19-02-nolines.jpg",
+  "prior:p19-01"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

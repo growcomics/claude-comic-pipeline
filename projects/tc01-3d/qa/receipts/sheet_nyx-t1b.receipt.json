@@ -1,0 +1,19 @@
+{
+ "job": "sheet:nyx-t1b",
+ "kind": "sheet",
+ "prompt_sha": "21447b3e135a337d89658fdb94410b9d73dc63a17b800efbc840009f14fc49c3",
+ "attach": [
+  "references/characters/nyx/face-card.jpg",
+  "references/characters/nyx/turnaround-t0b.jpg",
+  "source/panels/p18-01-nolines.jpg",
+  "source/panels/p20-04-nolines.jpg",
+  "source/panels/p18-03-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "turnaround",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

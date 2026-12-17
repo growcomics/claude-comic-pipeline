@@ -1,0 +1,15 @@
+{
+ "job": "scene:lair:medium",
+ "kind": "scene",
+ "prompt_sha": "dc142e12389c166e5f59d08ed1e3e7ef0d7a86ec148d00abc5b2a94c9d9205af",
+ "attach": [
+  "PARENT PLATE lair:wide (references/locations/lair/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

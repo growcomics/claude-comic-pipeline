@@ -1,0 +1,17 @@
+{
+ "job": "scene:lair-shattered:wide",
+ "kind": "scene",
+ "prompt_sha": "6037669637c29d78ba0ba0c8db349dcbd5fed57ce54f1ad90a12ba3264cdadaa",
+ "attach": [
+  "references/locations/lair/wide.jpg",
+  "source/panels/p19-01-nolines.jpg",
+  "source/panels/p20-04-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

@@ -1,0 +1,77 @@
+{
+  "job": "page:p15-05",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "b2d841b1",
+  "winner_file": "_flow/page__p15-05__a21x9/b2d841b1.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "b2d841b1",
+      "file": "page__p15-05__a21x9/b2d841b1.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER. Arms raised, snarl, 8 legs braced on rocks, webs, dust; bodice covers chest."
+    },
+    {
+      "flow_id": "74177227",
+      "file": "page__p15-05__a21x9/74177227.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Runner-up. Similar, boss face smaller."
+    },
+    {
+      "flow_id": "8aee80ff",
+      "file": "page__p15-05/8aee80ff.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good scream, boss smaller, boulder at side."
+    },
+    {
+      "flow_id": "6ea74a6c",
+      "file": "page__p15-05/6ea74a6c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, boss tiny."
+    },
+    {
+      "flow_id": "8b80fcf7",
+      "file": "page__p15-05/8b80fcf7.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, boss small."
+    },
+    {
+      "flow_id": "b8e2b68e",
+      "file": "page__p15-05/b8e2b68e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, boss small."
+    },
+    {
+      "flow_id": "71b7d02d",
+      "file": "page__p15-05__a21x9/71b7d02d.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, boss small."
+    },
+    {
+      "flow_id": "85807548",
+      "file": "page__p15-05__a21x9/85807548.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, boss small, shows rocks."
+    }
+  ],
+  "tags": [],
+  "notes_main": "Ultra-wide shows snarling boss rearing amid boulders, webs and dust.",
+  "verified_fullres": true
+}

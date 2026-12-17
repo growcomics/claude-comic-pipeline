@@ -1,0 +1,82 @@
+{
+ "job": "page:p02-03b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "4c4ff3f4",
+ "winner_file": "_flow/page__p02-03b__a4x5/4c4ff3f4.jpg",
+ "winner_aspect": "4x5",
+ "ranked": [
+  {
+   "flow_id": "36bcbff5",
+   "file": "_flow/page__p02-03b/36bcbff5.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok but pre-flop, eyes away; slightly wide shot"
+  },
+  {
+   "flow_id": "c014f561",
+   "file": "_flow/page__p02-03b/c014f561.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, warm rim light, wistful"
+  },
+  {
+   "flow_id": "c3be1325",
+   "file": "_flow/page__p02-03b/c3be1325.jpg",
+   "aspect": "16x9",
+   "pass": false,
+   "blocking_defects": [
+    "FAIL wardrobe: bib apron straps, parent has waist apron"
+   ],
+   "notes": "FAIL wardrobe: bib apron straps, parent has waist apron"
+  },
+  {
+   "flow_id": "d7171fa3",
+   "file": "_flow/page__p02-03b/d7171fa3.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, clean, eyes off-frame"
+  },
+  {
+   "flow_id": "2cf06822",
+   "file": "_flow/page__p02-03b__a4x5/2cf06822.jpg",
+   "aspect": "4x5",
+   "pass": false,
+   "blocking_defects": [
+    "FAIL C1: foreground blob partial figure"
+   ],
+   "notes": "FAIL C1: foreground blob partial figure"
+  },
+  {
+   "flow_id": "48c0b456",
+   "file": "_flow/page__p02-03b__a4x5/48c0b456.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, intense, strong likeness"
+  },
+  {
+   "flow_id": "4c4ff3f4",
+   "file": "_flow/page__p02-03b__a4x5/4c4ff3f4.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: wistful half-smile, eyes slide away, matches parent lighting, TV in bg"
+  },
+  {
+   "flow_id": "a00928f7",
+   "file": "_flow/page__p02-03b__a4x5/a00928f7.jpg",
+   "aspect": "4x5",
+   "pass": false,
+   "blocking_defects": [
+    "FAIL C1/wardrobe: bib apron straps and foreground grey blob"
+   ],
+   "notes": "FAIL C1/wardrobe: bib apron straps and foreground grey blob"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tess T0 black tee; eyes sliding away; passes C1-C5 and all story hard gates"
+}

@@ -1,0 +1,42 @@
+{
+ "job": "sheet:tess-face",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "f9e3f02c",
+ "winner_file": "_flow/sheet__tess-face/f9e3f02c.jpg",
+ "ranked": [
+  {
+   "flow_id": "f9e3f02c",
+   "file": "_flow/sheet__tess-face/f9e3f02c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "tan olive skin, brown eyes, messy bun with strands, black tee matches 2D; bun slightly cropped at top"
+  },
+  {
+   "flow_id": "1fd47d85",
+   "file": "_flow/sheet__tess-face/1fd47d85.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, full bun visible, dark grey tee, slightly lighter skin"
+  },
+  {
+   "flow_id": "92cf45cb",
+   "file": "_flow/sheet__tess-face/92cf45cb.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, head slightly turned, bun cropped"
+  },
+  {
+   "flow_id": "e94052d2",
+   "file": "_flow/sheet__tess-face/e94052d2.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, bun cropped at top"
+  }
+ ],
+ "tags": [
+  "face",
+  "photoreal"
+ ],
+ "notes_main": "All 4 pass hard gates; single person, grey bg, no text."
+}

@@ -1,0 +1,80 @@
+{
+ "job": "page:p13-04c",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "58ae9341",
+ "winner_file": "_flow/page__p13-04c__a4x5/58ae9341.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "1e366b49",
+   "file": "_flow/page__p13-04c/1e366b49.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "C1 partial second person at right edge"
+   ],
+   "notes": "C1 partial second person at right edge"
+  },
+  {
+   "flow_id": "53dae05d",
+   "file": "_flow/page__p13-04c/53dae05d.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "C1 second person's head at right edge"
+   ],
+   "notes": "C1 second person's head at right edge"
+  },
+  {
+   "flow_id": "817b4fc7",
+   "file": "_flow/page__p13-04c/817b4fc7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "hand on chest, near-lens gaze, mouth open"
+  },
+  {
+   "flow_id": "9de76bd4",
+   "file": "_flow/page__p13-04c/9de76bd4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good grin, eyeline off, fine"
+  },
+  {
+   "flow_id": "58ae9341",
+   "file": "_flow/page__p13-04c__a4x5/58ae9341.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best grin/eyeline, strapless top, ears correct"
+  },
+  {
+   "flow_id": "5d4c269f",
+   "file": "_flow/page__p13-04c__a4x5/5d4c269f.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ears glow orange, gaze near lens"
+  },
+  {
+   "flow_id": "6cc5c07b",
+   "file": "_flow/page__p13-04c__a4x5/6cc5c07b.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "okay, gaze near camera"
+  },
+  {
+   "flow_id": "f0cd304c",
+   "file": "_flow/page__p13-04c__a4x5/f0cd304c.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "strong runner-up"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Teasing open-mouth grin, eyeline off, clean single subject, parent-matching sunlit cliff."
+}

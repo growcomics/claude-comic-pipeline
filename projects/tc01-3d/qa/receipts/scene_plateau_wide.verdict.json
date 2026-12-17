@@ -1,0 +1,41 @@
+{
+  "job": "scene:plateau:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "13e5ebfc",
+  "winner_file": "_flow/scene__plateau__wide/13e5ebfc.jpg",
+  "ranked": [
+    {
+      "flow_id": "13e5ebfc",
+      "file": "_flow/scene__plateau__wide/13e5ebfc.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin on grass near chalk edge, purple canyon, clear and large."
+    },
+    {
+      "flow_id": "2d97cc1f",
+      "file": "_flow/scene__plateau__wide/2d97cc1f.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin near edge, strong purple canyon; mannequin small."
+    },
+    {
+      "flow_id": "52573f44",
+      "file": "_flow/scene__plateau__wide/52573f44.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin at cliff edge, chalk cliff, red/purple canyon."
+    },
+    {
+      "flow_id": "13b0daad",
+      "file": "_flow/scene__plateau__wide/13b0daad.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin far from edge, small; chalk edge, canyon."
+    }
+  ],
+  "tags": [
+    "plateau"
+  ],
+  "notes_main": "All pass."
+}

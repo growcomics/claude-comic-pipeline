@@ -1,0 +1,39 @@
+{
+  "job": "sheet:nyx-t0",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "06a9e1b6",
+  "winner_file": "_flow/sheet__nyx-t0/06a9e1b6.jpg",
+  "ranked": [
+    {
+      "flow_id": "06a9e1b6",
+      "file": "_flow/sheet__nyx-t0/06a9e1b6.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Face/ears/white bob match card, straight strapless leotard, boots, white wrist gloves, one solid mannequin; Nyx ~equal height to mannequin."
+    },
+    {
+      "flow_id": "ac2e5abe",
+      "file": "_flow/sheet__nyx-t0/ac2e5abe.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; longer gloves, sweetheart neckline."
+    },
+    {
+      "flow_id": "5df77799",
+      "file": "_flow/sheet__nyx-t0/5df77799.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; sweetheart neckline, outline mannequin."
+    },
+    {
+      "flow_id": "473f6abe",
+      "file": "_flow/sheet__nyx-t0/473f6abe.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; outline-only mannequin, sweetheart neckline, face small."
+    }
+  ],
+  "tags": [],
+  "notes_main": "Coverage OK in all; face small in full-body views but consistent."
+}

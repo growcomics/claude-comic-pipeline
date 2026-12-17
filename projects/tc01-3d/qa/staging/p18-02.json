@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "center, upper body filling frame",
+  "pose": "one arm curled in a bicep flex toward camera, other fist at hip",
+  "expression": "cocky grin"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands, one in a flex, one on hip"
+ ],
+ "lighting": "Graphic cyan rim light on black, strong key from the front-left."
+}

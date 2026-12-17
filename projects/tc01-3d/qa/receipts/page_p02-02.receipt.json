@@ -1,0 +1,22 @@
+{
+ "job": "page:p02-02",
+ "kind": "page",
+ "prompt_sha": "aeb1cc6309271809071aea0e141d1f8e1a41efe32b617df3715b1e779848b218",
+ "attach": [
+  "turnaround:tess:turnaround_t0_bar",
+  "turnaround:hank:face",
+  "turnaround:sloane:face",
+  "turnaround:regular:face",
+  "scene:rustys-int:medium"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "layout:source/panels/p02-02-nolines.jpg",
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

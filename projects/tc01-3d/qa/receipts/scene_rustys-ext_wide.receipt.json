@@ -1,0 +1,15 @@
+{
+ "job": "scene:rustys-ext:wide",
+ "kind": "scene",
+ "prompt_sha": "a760a9466367dc1e121a745b4419b93d81ab71a4faac1ad7df8cdee567d6644c",
+ "attach": [
+  "source/panels/p02-01-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,17 @@
+{
+ "job": "sheet:brood-mother-sheet",
+ "kind": "sheet",
+ "prompt_sha": "f139efaa5142fb8bd8e37f98e0efa1aa8d0f782c274b82913566354722b3c977",
+ "attach": [
+  "source/panels/p15-01-nolines.jpg",
+  "source/panels/p12-03-nolines.jpg",
+  "source/panels/p16-04-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "creature",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

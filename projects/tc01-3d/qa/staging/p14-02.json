@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "nyx": {
+  "position": "centre right, facing camera-left",
+  "pose": "both hands tugging her top straight",
+  "expression": "exasperated, protesting"
+ },
+ "tess": {
+  "position": "left foreground, shoulder and hand only, turned toward Nyx",
+  "pose": "one hand gesturing at the panel",
+  "expression": "eager"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands tugging her top; Tess: 1 hand gesturing; total 3 hands"
+ ],
+ "lighting": "pink burst backlight with canyon daylight"
+}

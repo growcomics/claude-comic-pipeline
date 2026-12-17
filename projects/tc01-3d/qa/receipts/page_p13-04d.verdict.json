@@ -1,0 +1,82 @@
+{
+ "job": "page:p13-04d",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "0239bf5b",
+ "winner_file": "_flow/page__p13-04d__a4x5/0239bf5b.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "09868d95",
+   "file": "_flow/page__p13-04d/09868d95.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, but calm; lit from side"
+  },
+  {
+   "flow_id": "3faacee0",
+   "file": "_flow/page__p13-04d/3faacee0.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "C1 grey figure partial at right edge"
+   ],
+   "notes": "C1 grey figure partial at right edge"
+  },
+  {
+   "flow_id": "9f837a1f",
+   "file": "_flow/page__p13-04d/9f837a1f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "fine, less indignant"
+  },
+  {
+   "flow_id": "ad01eff9",
+   "file": "_flow/page__p13-04d/ad01eff9.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "fine, solid runner-up"
+  },
+  {
+   "flow_id": "0239bf5b",
+   "file": "_flow/page__p13-04d__a4x5/0239bf5b.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best expression, prone on grass like parent"
+  },
+  {
+   "flow_id": "1a5fba08",
+   "file": "_flow/page__p13-04d__a4x5/1a5fba08.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, calmer"
+  },
+  {
+   "flow_id": "cbfc1d52",
+   "file": "_flow/page__p13-04d__a4x5/cbfc1d52.jpg",
+   "aspect": "4:5",
+   "pass": false,
+   "blocking_defects": [
+    "C1 dark partial figure at lower right"
+   ],
+   "notes": "C1 dark partial figure at lower right"
+  },
+  {
+   "flow_id": "d114326e",
+   "file": "_flow/page__p13-04d__a4x5/d114326e.jpg",
+   "aspect": "4:5",
+   "pass": false,
+   "blocking_defects": [
+    "C1 grey partial figure at lower right"
+   ],
+   "notes": "C1 grey partial figure at lower right"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Mock-indignant 'Hey!' mouth open, prone pose matches parent, no extras."
+}

@@ -1,0 +1,79 @@
+{
+ "job": "page:p19-06c",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "17bfc425",
+ "winner_file": "_flow/page__p19-06c__a4x5/17bfc425.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "17bfc425",
+   "file": "_flow/page__p19-06c__a4x5/17bfc425.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: mouth open, glistening eyes, looking up, strapless top visible, sky behind"
+  },
+  {
+   "flow_id": "22f1adfa",
+   "file": "_flow/page__p19-06c__a4x5/22f1adfa.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, arch background, mouth open"
+  },
+  {
+   "flow_id": "894d0d21",
+   "file": "_flow/page__p19-06c__a4x5/894d0d21.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, strapless barely at frame edge"
+  },
+  {
+   "flow_id": "cd6f8fda",
+   "file": "_flow/page__p19-06c__a4x5/cd6f8fda.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "tears but mouth barely open; top barely visible"
+  },
+  {
+   "flow_id": "3e92f07d",
+   "file": "_flow/page__p19-06c/3e92f07d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "hand on chest, tear, mouth open; hand breaks pure close-up"
+  },
+  {
+   "flow_id": "7cb51eb1",
+   "file": "_flow/page__p19-06c/7cb51eb1.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good"
+  },
+  {
+   "flow_id": "c2fa190e",
+   "file": "_flow/page__p19-06c/c2fa190e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "looks off-axis, less emotive"
+  },
+  {
+   "flow_id": "d7e3cb27",
+   "file": "_flow/page__p19-06c/d7e3cb27.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "top only a sliver at bottom edge; mouth slight"
+  }
+ ],
+ "tags": [
+  "closeup",
+  "nyx"
+ ],
+ "notes_main": "Single speaker, matches face card, mouth open, eyes glistening, covered."
+}

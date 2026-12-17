@@ -1,0 +1,84 @@
+{
+ "job": "page:p20-04b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "20378859",
+ "winner_file": "_flow/page__p20-04b__a4x5/20378859.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "20378859",
+   "file": "_flow/page__p20-04b__a4x5/20378859.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: steely, hard eyes, mouth open mid-word, only Tess"
+  },
+  {
+   "flow_id": "5567496e",
+   "file": "_flow/page__p20-04b/5567496e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good but expression neutral"
+  },
+  {
+   "flow_id": "321dd618",
+   "file": "_flow/page__p20-04b/321dd618.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, eyes off-axis"
+  },
+  {
+   "flow_id": "75f88e5b",
+   "file": "_flow/page__p20-04b/75f88e5b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, purple rim light heavy"
+  },
+  {
+   "flow_id": "d2136ab7",
+   "file": "_flow/page__p20-04b/d2136ab7.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "C1: partial second figure (white hair/purple) at right edge"
+   ],
+   "notes": "fails one-person"
+  },
+  {
+   "flow_id": "18b4a453",
+   "file": "_flow/page__p20-04b__a4x5/18b4a453.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, speech readable"
+  },
+  {
+   "flow_id": "a4307909",
+   "file": "_flow/page__p20-04b__a4x5/a4307909.jpg",
+   "aspect": "4:5",
+   "pass": false,
+   "blocking_defects": [
+    "C1: partial figure at right edge and lower right"
+   ],
+   "notes": "fails one-person"
+  },
+  {
+   "flow_id": "bc668431",
+   "file": "_flow/page__p20-04b__a4x5/bc668431.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, looking off-axis left"
+  }
+ ],
+ "tags": [
+  "closeup",
+  "tess",
+  "note:tee torn vs parent clean (all takes)"
+ ],
+ "notes_main": "All takes show torn tee though parent is clean; equal across takes. Winner has hard forward gaze and open mouth."
+}

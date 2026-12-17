@@ -1,0 +1,90 @@
+{
+  "job": "page:p14-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "51b2aa50",
+  "winner_file": "_flow/page__p14-02__a3x4/51b2aa50.jpg",
+  "winner_aspect": "3:4",
+  "ranked": [
+    {
+      "flow_id": "51b2aa50",
+      "file": "_flow/page__p14-02__a3x4/51b2aa50.jpg",
+      "aspect": "3:4",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "8c01e814",
+      "file": "_flow/page__p14-02/8c01e814.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "blank HUD; pink burst weak; Nyx hips covered"
+    },
+    {
+      "flow_id": "baf6b622",
+      "file": "_flow/page__p14-02/baf6b622.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "hud-glyphs"
+      ],
+      "notes": "HUD shows ring glyph/icon"
+    },
+    {
+      "flow_id": "b55db2c9",
+      "file": "_flow/page__p14-02/b55db2c9.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "hud-glyphs"
+      ],
+      "notes": "HUD shows text-like bars/icons"
+    },
+    {
+      "flow_id": "c9dfb138",
+      "file": "_flow/page__p14-02/c9dfb138.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "hud-glyphs"
+      ],
+      "notes": "HUD shows greeked text/icons"
+    },
+    {
+      "flow_id": "9a086503",
+      "file": "_flow/page__p14-02__a3x4/9a086503.jpg",
+      "aspect": "3:4",
+      "pass": false,
+      "blocking_defects": [
+        "hud-glyphs"
+      ],
+      "notes": "sheet-level: HUD lines of text-like bars"
+    },
+    {
+      "flow_id": "d7fc1547",
+      "file": "_flow/page__p14-02__a3x4/d7fc1547.jpg",
+      "aspect": "3:4",
+      "pass": false,
+      "blocking_defects": [
+        "hud-glyphs"
+      ],
+      "notes": "sheet-level: HUD overlaps Nyx body, text bars"
+    },
+    {
+      "flow_id": "e9a908b8",
+      "file": "_flow/page__p14-02__a3x4/e9a908b8.jpg",
+      "aspect": "3:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: HUD solid cyan over Nyx hips; weaker"
+    }
+  ],
+  "tags": [
+    "hud-blank",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Tall frame with pink radial burst, Nyx tugging top, Tess hand gesturing at blank HUD; HUD blank; Nyx full coverage.",
+  "verified_fullres": true
+}

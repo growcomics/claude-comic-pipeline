@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "stunned and hollow, staring up at the sky, speaking quietly"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible"
+ ],
+ "lighting": "Canyon daylight with dust haze and cool shadows."
+}

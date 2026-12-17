@@ -1,0 +1,77 @@
+{
+  "job": "page:p06-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "fcf2c637",
+  "winner_file": "_flow/page__p06-01__a3x2/fcf2c637.jpg",
+  "winner_aspect": "3:2",
+  "ranked": [
+    {
+      "flow_id": "fcf2c637",
+      "file": "_flow/page__p06-01__a3x2/fcf2c637.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "face-first, legs up, dust, nose clutch"
+    },
+    {
+      "flow_id": "261ba2c2",
+      "file": "_flow/page__p06-01/261ba2c2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "legs up, face partly hidden"
+    },
+    {
+      "flow_id": "3679aaad",
+      "file": "_flow/page__p06-01/3679aaad.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "legs low, less crash"
+    },
+    {
+      "flow_id": "5036a525",
+      "file": "_flow/page__p06-01/5036a525.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "close to original, face hidden"
+    },
+    {
+      "flow_id": "55ec9fbe",
+      "file": "_flow/page__p06-01/55ec9fbe.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "0bc0b179",
+      "file": "_flow/page__p06-01__a3x2/0bc0b179.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good"
+    },
+    {
+      "flow_id": "0d5b8d6a",
+      "file": "_flow/page__p06-01__a3x2/0d5b8d6a.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good, legs mid"
+    },
+    {
+      "flow_id": "8cb38092",
+      "file": "_flow/page__p06-01__a3x2/8cb38092.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "clear wince"
+    }
+  ],
+  "tags": [],
+  "notes_main": "wider frame frames sprawl and hillside better",
+  "verified_fullres": true
+}

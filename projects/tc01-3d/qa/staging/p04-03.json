@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "right of frame in profile, TV at left",
+  "pose": "holding a beer can at chest height, leaning slightly forward",
+  "expression": "confused, wide-eyed"
+ },
+ "spatial_rules": [],
+ "lighting": "cold blue-white TV glow on her face, dark room"
+}

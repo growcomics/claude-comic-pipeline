@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "nyx": {
+  "position": "left, seen from behind on the cliff edge",
+  "pose": "head tilted up, arms crossed loosely",
+  "expression": "curious, tense"
+ },
+ "tess": {
+  "position": "right, seen from behind, a step closer to the edge",
+  "pose": "shoulders squared, one hand raised toward the panel",
+  "expression": "stunned"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands crossed at her waist; Tess: 1 hand raised, 1 at her side; total 4 hands"
+ ],
+ "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures. Blank glowing cyan interface panel adds a cool light."
+}

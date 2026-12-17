@@ -1,0 +1,77 @@
+{
+ "job": "page:p06-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "452e08b3",
+ "winner_file": "_flow/page__p06-02__a9x16/452e08b3.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "452e08b3",
+   "file": "_flow/page__p06-02__a9x16/452e08b3.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "clear over-shoulder, panel, shoes"
+  },
+  {
+   "flow_id": "0087cfcf",
+   "file": "_flow/page__p06-02/0087cfcf.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "ok"
+  },
+  {
+   "flow_id": "420599c7",
+   "file": "_flow/page__p06-02/420599c7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "ok"
+  },
+  {
+   "flow_id": "45d2fdfe",
+   "file": "_flow/page__p06-02/45d2fdfe.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "ok"
+  },
+  {
+   "flow_id": "c89bbcd1",
+   "file": "_flow/page__p06-02/c89bbcd1.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "blank panel, nice"
+  },
+  {
+   "flow_id": "2166f914",
+   "file": "_flow/page__p06-02__a9x16/2166f914.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good, panel on ruin"
+  },
+  {
+   "flow_id": "589cee49",
+   "file": "_flow/page__p06-02__a9x16/589cee49.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good"
+  },
+  {
+   "flow_id": "62b7afba",
+   "file": "_flow/page__p06-02__a9x16/62b7afba.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "hand overlaps HUD"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall over-shoulder reads like original, HUD clear",
+ "verified_fullres": true
+}

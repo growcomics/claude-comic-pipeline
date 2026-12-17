@@ -1,0 +1,17 @@
+{
+ "job": "page:p19-01",
+ "kind": "page",
+ "prompt_sha": "a25e66ded8b44c21805f5ed19dc014db98742189e2b024781bea6c8702ae080c",
+ "attach": [
+  "scene:lair-shattered:wide",
+  "prop:hud",
+  "layout:references/locations/lair/cams/p19-01.png"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "upper centre, tumbling, camera above looking down",
+  "pose": "head-down, arms and legs flailing, hair streaming",
+  "expression": "screaming, panicked"
+ },
+ "spatial_rules": [],
+ "lighting": "bright daylight, sun-lit clouds and light beams, clear blue sky"
+}

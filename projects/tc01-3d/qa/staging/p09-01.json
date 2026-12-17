@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "tess": {
+  "position": "lower frame, lying on her back in the grass",
+  "pose": "pinned, both hands pushing at the creature's chest, legs kicking",
+  "expression": "panicked, snarling in defiance"
+ },
+ "hollow": {
+  "position": "upper frame, kneeling over her, close to camera",
+  "pose": "hunched over her, both clawed hands pressing her shoulders",
+  "expression": "hungry, mouth wide"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands pushing the Hollow's chest; Hollow: 2 hands clawing her shoulders; total 4 hands"
+ ],
+ "lighting": "bright daylight through forest-edge shade"
+}

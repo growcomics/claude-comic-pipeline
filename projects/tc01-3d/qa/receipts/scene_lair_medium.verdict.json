@@ -1,0 +1,43 @@
+{
+ "job": "scene:lair:medium",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "d01596a9",
+ "winner_file": "_flow/scene__lair__medium/d01596a9.jpg",
+ "ranked": [
+  {
+   "flow_id": "d01596a9",
+   "file": "_flow/scene__lair__medium/d01596a9.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Same canyon, arch, stairs, leaning column, egg nests; view from arch looking down; one mannequin at stair foot, no people."
+  },
+  {
+   "flow_id": "d5821d7e",
+   "file": "_flow/scene__lair__medium/d5821d7e.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; same place, darker framing, mannequin on arena floor."
+  },
+  {
+   "flow_id": "9adf5b1e",
+   "file": "_flow/scene__lair__medium/9adf5b1e.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes but column upright not leaning, arch at both sides/second tunnel; less like wide plate; no stairs visible."
+  },
+  {
+   "flow_id": "deb2f695",
+   "file": "_flow/scene__lair__medium/deb2f695.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "view faces the arch from the arena floor side, not from top of stairs looking down; wrong direction vs prompt"
+   ],
+   "notes": "Same place otherwise."
+  }
+ ],
+ "tags": [
+  "pass"
+ ],
+ "notes_main": ""
+}

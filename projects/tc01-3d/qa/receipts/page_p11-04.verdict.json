@@ -1,0 +1,79 @@
+{
+ "job": "page:p11-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "52f5f55c",
+ "winner_file": "_flow/page__p11-04__a2x3/52f5f55c.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "52f5f55c",
+   "file": "_flow/page__p11-04__a2x3/52f5f55c.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Frontal grin, flexed arm, shoulder tears, hand on hip; matches tall original; clean subtitle zone"
+  },
+  {
+   "flow_id": "57edca84",
+   "file": "_flow/page__p11-04__a2x3/57edca84.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Over-shoulder pose, passes, less like original"
+  },
+  {
+   "flow_id": "89e391f4",
+   "file": "_flow/page__p11-04__a2x3/89e391f4.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Over-shoulder, sparks; passes"
+  },
+  {
+   "flow_id": "d19e0b35",
+   "file": "_flow/page__p11-04__a2x3/d19e0b35.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Over-shoulder; passes"
+  },
+  {
+   "flow_id": "48d8e197",
+   "file": "_flow/page__p11-04/48d8e197.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; wide empty sides"
+  },
+  {
+   "flow_id": "814f28eb",
+   "file": "_flow/page__p11-04/814f28eb.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  },
+  {
+   "flow_id": "cf2d6c9a",
+   "file": "_flow/page__p11-04/cf2d6c9a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  },
+  {
+   "flow_id": "f2ff86f2",
+   "file": "_flow/page__p11-04/f2ff86f2.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  }
+ ],
+ "tags": [
+  "tall-wins"
+ ],
+ "notes_main": "Tall frame fits the single-figure flex; frontal grin matches original.",
+ "verified_fullres": true
+}

@@ -1,0 +1,114 @@
+QUEUED page__p01-01
+   COMPOSE OK [page:p01-01]  aspect=16:9  receipt=qa/receipts/page_p01-01.receipt.json
+   AUDIT PASS  sha=75f40fb0a59f…  marker=qa/receipts/page_p01-01.audit-pass
+QUEUED page__p02-03
+   COMPOSE OK [page:p02-03]  aspect=16:9  receipt=qa/receipts/page_p02-03.receipt.json
+   AUDIT PASS  sha=c83585aacf62…  marker=qa/receipts/page_p02-03.audit-pass
+QUEUED page__p02-04
+   COMPOSE OK [page:p02-04]  aspect=16:9  receipt=qa/receipts/page_p02-04.receipt.json
+   AUDIT PASS  sha=25862040e3a0…  marker=qa/receipts/page_p02-04.audit-pass
+QUEUED page__p03-02
+   COMPOSE OK [page:p03-02]  aspect=16:9  receipt=qa/receipts/page_p03-02.receipt.json
+   AUDIT PASS  sha=2a422a504017…  marker=qa/receipts/page_p03-02.audit-pass
+QUEUED page__p04-02
+   COMPOSE OK [page:p04-02]  aspect=16:9  receipt=qa/receipts/page_p04-02.receipt.json
+   AUDIT PASS  sha=665beaa7cefd…  marker=qa/receipts/page_p04-02.audit-pass
+QUEUED page__p05-01
+   COMPOSE OK [page:p05-01]  aspect=16:9  receipt=qa/receipts/page_p05-01.receipt.json
+   AUDIT PASS  sha=248f6bd4c2a8…  marker=qa/receipts/page_p05-01.audit-pass
+QUEUED page__p06-02
+   COMPOSE OK [page:p06-02]  aspect=16:9  receipt=qa/receipts/page_p06-02.receipt.json
+   AUDIT PASS  sha=5999543a8a17…  marker=qa/receipts/page_p06-02.audit-pass
+QUEUED page__p06-03
+   COMPOSE OK [page:p06-03]  aspect=16:9  receipt=qa/receipts/page_p06-03.receipt.json
+   AUDIT PASS  sha=71927c3ea4b1…  marker=qa/receipts/page_p06-03.audit-pass
+QUEUED page__p06-04
+   COMPOSE OK [page:p06-04]  aspect=16:9  receipt=qa/receipts/page_p06-04.receipt.json
+   AUDIT PASS  sha=5e5c877efa0a…  marker=qa/receipts/page_p06-04.audit-pass
+QUEUED page__p07-03
+   COMPOSE OK [page:p07-03]  aspect=16:9  receipt=qa/receipts/page_p07-03.receipt.json
+   AUDIT PASS  sha=662e5f516f59…  marker=qa/receipts/page_p07-03.audit-pass
+QUEUED page__p08-01
+   COMPOSE OK [page:p08-01]  aspect=16:9  receipt=qa/receipts/page_p08-01.receipt.json
+   AUDIT PASS  sha=52f8091e44d6…  marker=qa/receipts/page_p08-01.audit-pass
+QUEUED page__p08-03
+   COMPOSE OK [page:p08-03]  aspect=16:9  receipt=qa/receipts/page_p08-03.receipt.json
+   AUDIT PASS  sha=b2945bb12e5d…  marker=qa/receipts/page_p08-03.audit-pass
+QUEUED page__p09-01
+   COMPOSE OK [page:p09-01]  aspect=16:9  receipt=qa/receipts/page_p09-01.receipt.json
+   AUDIT PASS  sha=6c46f15d8459…  marker=qa/receipts/page_p09-01.audit-pass
+QUEUED page__p09-03
+   COMPOSE OK [page:p09-03]  aspect=16:9  receipt=qa/receipts/page_p09-03.receipt.json
+   AUDIT PASS  sha=c79f8e10bc69…  marker=qa/receipts/page_p09-03.audit-pass
+QUEUED page__p10-05
+   COMPOSE OK [page:p10-05]  aspect=16:9  receipt=qa/receipts/page_p10-05.receipt.json
+   AUDIT PASS  sha=098d914f2613…  marker=qa/receipts/page_p10-05.audit-pass
+QUEUED page__p11-01
+   COMPOSE OK [page:p11-01]  aspect=16:9  receipt=qa/receipts/page_p11-01.receipt.json
+   AUDIT PASS  sha=c23ca8db72dc…  marker=qa/receipts/page_p11-01.audit-pass
+QUEUED page__p11-02
+   COMPOSE OK [page:p11-02]  aspect=16:9  receipt=qa/receipts/page_p11-02.receipt.json
+   AUDIT PASS  sha=e9c976051a1b…  marker=qa/receipts/page_p11-02.audit-pass
+QUEUED page__p11-03
+   COMPOSE OK [page:p11-03]  aspect=16:9  receipt=qa/receipts/page_p11-03.receipt.json
+   AUDIT PASS  sha=ea72c281a5e7…  marker=qa/receipts/page_p11-03.audit-pass
+QUEUED page__p11-04
+   COMPOSE OK [page:p11-04]  aspect=16:9  receipt=qa/receipts/page_p11-04.receipt.json
+   AUDIT PASS  sha=ebe756b55c25…  marker=qa/receipts/page_p11-04.audit-pass
+QUEUED page__p13-03
+   COMPOSE OK [page:p13-03]  aspect=16:9  receipt=qa/receipts/page_p13-03.receipt.json
+   AUDIT PASS  sha=350b1b14358b…  marker=qa/receipts/page_p13-03.audit-pass
+QUEUED page__p14-02
+   COMPOSE OK [page:p14-02]  aspect=16:9  receipt=qa/receipts/page_p14-02.receipt.json
+   AUDIT PASS  sha=10960e2141d8…  marker=qa/receipts/page_p14-02.audit-pass
+QUEUED page__p14-03
+   COMPOSE OK [page:p14-03]  aspect=16:9  receipt=qa/receipts/page_p14-03.receipt.json
+   AUDIT PASS  sha=448dcd81ae35…  marker=qa/receipts/page_p14-03.audit-pass
+QUEUED page__p15-02
+   COMPOSE OK [page:p15-02]  aspect=16:9  receipt=qa/receipts/page_p15-02.receipt.json
+   AUDIT PASS  sha=47674f4e5b31…  marker=qa/receipts/page_p15-02.audit-pass
+QUEUED page__p15-03
+   COMPOSE OK [page:p15-03]  aspect=16:9  receipt=qa/receipts/page_p15-03.receipt.json
+   AUDIT PASS  sha=923e020cf172…  marker=qa/receipts/page_p15-03.audit-pass
+QUEUED page__p16-01
+   COMPOSE OK [page:p16-01]  aspect=16:9  receipt=qa/receipts/page_p16-01.receipt.json
+   AUDIT PASS  sha=b6a746de8887…  marker=qa/receipts/page_p16-01.audit-pass
+QUEUED page__p16-02
+   COMPOSE OK [page:p16-02]  aspect=16:9  receipt=qa/receipts/page_p16-02.receipt.json
+   AUDIT PASS  sha=420890eb3b43…  marker=qa/receipts/page_p16-02.audit-pass
+QUEUED page__p16-03
+   COMPOSE OK [page:p16-03]  aspect=16:9  receipt=qa/receipts/page_p16-03.receipt.json
+   AUDIT PASS  sha=99c7c35f3c4b…  marker=qa/receipts/page_p16-03.audit-pass
+QUEUED page__p16-05
+   COMPOSE OK [page:p16-05]  aspect=16:9  receipt=qa/receipts/page_p16-05.receipt.json
+   AUDIT PASS  sha=a5653044568e…  marker=qa/receipts/page_p16-05.audit-pass
+QUEUED page__p17-01
+   COMPOSE OK [page:p17-01]  aspect=16:9  receipt=qa/receipts/page_p17-01.receipt.json
+   AUDIT PASS  sha=179bfeca91df…  marker=qa/receipts/page_p17-01.audit-pass
+QUEUED page__p18-02
+   COMPOSE OK [page:p18-02]  aspect=16:9  receipt=qa/receipts/page_p18-02.receipt.json
+   AUDIT PASS  sha=2ee38564c813…  marker=qa/receipts/page_p18-02.audit-pass
+QUEUED page__p18-03
+   COMPOSE OK [page:p18-03]  aspect=16:9  receipt=qa/receipts/page_p18-03.receipt.json
+   AUDIT PASS  sha=904f00731d55…  marker=qa/receipts/page_p18-03.audit-pass
+QUEUED page__p19-02
+   COMPOSE OK [page:p19-02]  aspect=16:9  receipt=qa/receipts/page_p19-02.receipt.json
+   AUDIT PASS  sha=00af33ab9a94…  marker=qa/receipts/page_p19-02.audit-pass
+QUEUED page__p19-03
+   COMPOSE OK [page:p19-03]  aspect=16:9  receipt=qa/receipts/page_p19-03.receipt.json
+   AUDIT PASS  sha=d98da3d7811b…  marker=qa/receipts/page_p19-03.audit-pass
+QUEUED page__p19-04
+   COMPOSE OK [page:p19-04]  aspect=16:9  receipt=qa/receipts/page_p19-04.receipt.json
+   AUDIT PASS  sha=a10a3f2de673…  marker=qa/receipts/page_p19-04.audit-pass
+QUEUED page__p19-05
+   COMPOSE OK [page:p19-05]  aspect=16:9  receipt=qa/receipts/page_p19-05.receipt.json
+   AUDIT PASS  sha=ac96bda075ee…  marker=qa/receipts/page_p19-05.audit-pass
+QUEUED page__p20-01
+   COMPOSE OK [page:p20-01]  aspect=16:9  receipt=qa/receipts/page_p20-01.receipt.json
+   AUDIT PASS  sha=9d7a5c71e47c…  marker=qa/receipts/page_p20-01.audit-pass
+QUEUED page__p21-01
+   COMPOSE OK [page:p21-01]  aspect=16:9  receipt=qa/receipts/page_p21-01.receipt.json
+   AUDIT PASS  sha=3f4cd13c01d2…  marker=qa/receipts/page_p21-01.audit-pass
+REFUSED page:p10-03
+   COMPOSE REFUSED:
+     ✗ D1: continuity ref p10-01 is not banked-with-chain yet — generate pages in order

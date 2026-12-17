@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "center of frame, face and shoulders",
+  "pose": "head tilted back, one hand flat on the column, other arm swinging out",
+  "expression": "frustrated, panicked shout"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands, one on the column, one swinging; blurred Tess only a shape at top edge"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+}

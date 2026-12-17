@@ -1,0 +1,60 @@
+<title>TC01 3D Asset Library</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: production asset library, one card per banked reference, pick large + alternates strip */
+:root{--bg:#eef0f3;--panel:#ffffff;--fg:#16181d;--muted:#5b6270;--line:#d5d9e0;--accent:#1f7ae0;--ok:#1d7a46;--okbg:#e3f4ea;--bad:#c2372f;--badbg:#fbe9e7;
+--display:"Oswald","Arial Narrow",sans-serif;--body:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--panel:#181b21;--fg:#e9ebef;--muted:#9aa1ae;--line:#2a2f38;--accent:#5aa2f5;--ok:#5fd393;--okbg:#17301f;--bad:#f07a70;--badbg:#3a1f1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101216;--panel:#181b21;--fg:#e9ebef;--muted:#9aa1ae;--line:#2a2f38;--accent:#5aa2f5;--ok:#5fd393;--okbg:#17301f;--bad:#f07a70;--badbg:#3a1f1d;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1320px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;border-bottom:2px solid var(--fg);padding-bottom:14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(28px,5vw,44px);letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:18px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.meta b{color:var(--fg)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;flex-wrap:wrap;padding-block:10px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav a{color:var(--fg);text-decoration:none;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--line);border-radius:999px}
+nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.lead{margin:18px 0 0;color:var(--muted);max-width:72ch}
+section{padding-top:30px}
+.sh{display:flex;gap:4px 16px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
+h2{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:24px;margin:0}
+.sh p{margin:0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px}
+.asset{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.asset header{display:flex;gap:6px 8px;align-items:center;flex-wrap:wrap}
+h3{margin:0 auto 0 0;font-size:16px;font-weight:600}
+.chip{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
+.chip.ok{color:var(--ok);background:var(--okbg);border-color:transparent}
+.chip.bad{color:var(--bad);background:var(--badbg);border-color:transparent}
+.todo{opacity:.75}
+.take{position:relative;padding:0;border:0;background:var(--line);border-radius:4px;overflow:hidden;cursor:zoom-in;display:block;width:100%}
+.take img{display:block;width:100%;height:auto}
+.take:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.alt img{opacity:.85}
+.alt.fail img{opacity:.45}
+.n{position:absolute;left:5px;top:5px;background:rgba(0,0,0,.72);color:#fff;font:600 11px/1 var(--body);padding:4px 6px;border-radius:3px}
+.note{margin:0;color:var(--muted);font-size:13px}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(6,7,9,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+#lb img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain}
+#lb p{color:#e9ebef;margin:0;font-size:14px}
+#lb button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:calc(env(safe-area-inset-right,0px) + 12px);background:#e9ebef;color:#101216;border:0;border-radius:999px;padding:6px 14px;font:600 13px var(--body);cursor:pointer}
+</style>
+<div class="wrap">
+<div class="top"><h1>TC01 · 3D asset library</h1>
+<div class="meta"><span><b>{{BANKED}}</b> of {{TOTAL}} assets banked</span><span>Flow · Nano Banana 2</span><span>judged by a fresh Sonnet pass</span></div></div>
+<nav>{{NAV}}</nav>
+<p class="lead">The reference set every story panel will attach: faces, costume and growth-stage turnarounds, creatures, props and location plates. The large image is the judged pick; the small ones are the other takes (faded with ✕ if they failed). Tap any image to see it full size. To swap a pick, tell Claude the asset and which alternate, for example “Tess T1, second alternate”.</p>
+{{BODY}}
+</div>
+<div id="lb" hidden><button type="button" id="lbx">Close</button><img alt=""><p></p></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let last;
+document.querySelectorAll('.take').forEach(b=>b.addEventListener('click',()=>{last=b;li.src=b.dataset.full;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.hidden=false;document.getElementById('lbx').focus()}));
+function close(){lb.hidden=true;last&&last.focus()}
+lb.addEventListener('click',e=>{if(e.target!==li)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)close()});
+</script>

@@ -1,0 +1,41 @@
+{
+ "job": "sheet:nyx-t1",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "a92affb1",
+ "winner_file": "_flow/sheet__nyx-t1/a92affb1.jpg",
+ "ranked": [
+  {
+   "flow_id": "a92affb1",
+   "file": "_flow/sheet__nyx-t1/a92affb1.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Same face/bob/ears as card and T0, visibly more muscular arms/shoulders, strong thighs, boots with torn holes at thighs, leotard covered, one mannequin."
+  },
+  {
+   "flow_id": "4f2cfbc5",
+   "file": "_flow/sheet__nyx-t1/4f2cfbc5.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; muscular, slight ab definition, small boot tears."
+  },
+  {
+   "flow_id": "7c6e77d9",
+   "file": "_flow/sheet__nyx-t1/7c6e77d9.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; abs not visible; muscle moderate; holes larger at thigh/knee."
+  },
+  {
+   "flow_id": "fe3788ec",
+   "file": "_flow/sheet__nyx-t1/fe3788ec.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; very muscular (bodybuilder-level), maybe over the top."
+  }
+ ],
+ "tags": [
+  "pass"
+ ],
+ "notes_main": ""
+}

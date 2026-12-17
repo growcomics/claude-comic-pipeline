@@ -1,0 +1,76 @@
+{
+ "job": "page:p19-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "5682465c",
+ "winner_file": "_flow/page__p19-02__a9x16/5682465c.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "5682465c",
+   "file": "page__p19-02__a9x16/5682465c.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "184d196e",
+   "file": "page__p19-02__a9x16/184d196e.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "6c27f902",
+   "file": "page__p19-02__a9x16/6c27f902.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "71ab6e12",
+   "file": "page__p19-02__a9x16/71ab6e12.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "4c0fae6f",
+   "file": "page__p19-02/4c0fae6f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "837d6bdc",
+   "file": "page__p19-02/837d6bdc.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "a3acae71",
+   "file": "page__p19-02/a3acae71.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "c0a53888",
+   "file": "page__p19-02/c0a53888.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall orc portrait looking up, chest armoured [winner re-checked at full resolution: all hard gates pass]"
+}

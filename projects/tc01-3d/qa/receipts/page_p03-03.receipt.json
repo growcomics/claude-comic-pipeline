@@ -1,0 +1,19 @@
+{
+ "job": "page:p03-03",
+ "kind": "page",
+ "prompt_sha": "8752299060628fa0bdc736178b3ab662c14852d23f315ae6b59c9d294a51d173",
+ "attach": [
+  "turnaround:tess:turnaround_t0_plain",
+  "scene:apartment:medium",
+  "prop:game-setup",
+  "layout:references/locations/apartment/cams/p03-03.png",
+  "face:tess"
+ ],
+ "aspect": "5:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

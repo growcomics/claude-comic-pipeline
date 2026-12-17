@@ -1,0 +1,80 @@
+{
+  "job": "page:p04-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "b8213a5f",
+  "winner_file": "_flow/page__p04-01__a21x9/b8213a5f.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "b8213a5f",
+      "file": "_flow/page__p04-01__a21x9/b8213a5f.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, Tess startled profile at right edge, glitching blast on TV, controller, cans; matches original"
+    },
+    {
+      "flow_id": "1f173900",
+      "file": "_flow/page__p04-01__a21x9/1f173900.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, good, teal light on face"
+    },
+    {
+      "flow_id": "b98b1f1f",
+      "file": "_flow/page__p04-01__a21x9/b98b1f1f.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, no cartoon photos, only one frame"
+    },
+    {
+      "flow_id": "7f7fa94b",
+      "file": "_flow/page__p04-01__a21x9/7f7fa94b.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, TV shows cartoon pixel art"
+    },
+    {
+      "flow_id": "547bc30d",
+      "file": "_flow/page__p04-01/547bc30d.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    },
+    {
+      "flow_id": "34f99b87",
+      "file": "_flow/page__p04-01/34f99b87.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good, large Tess"
+    },
+    {
+      "flow_id": "14c307bc",
+      "file": "_flow/page__p04-01/14c307bc.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    },
+    {
+      "flow_id": "10ab409e",
+      "file": "_flow/page__p04-01/10ab409e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    }
+  ],
+  "tags": [
+    "orientation:wide",
+    "minor:cartoon-photos-on-stand"
+  ],
+  "notes_main": "All pass, but small cartoon-style photo prints on the TV stand copy the layout guide in most takes (minor, not blocking). 21:9 matches the original strip and keeps the TV and Tess together.",
+  "verified_fullres": true
+}

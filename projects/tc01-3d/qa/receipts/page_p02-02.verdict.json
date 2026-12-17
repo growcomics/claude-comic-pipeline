@@ -1,0 +1,79 @@
+{
+  "job": "page:p02-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "b22e7e50",
+  "winner_file": "_flow/page__p02-02/b22e7e50.jpg",
+  "winner_aspect": "16:9",
+  "ranked": [
+    {
+      "flow_id": "b22e7e50",
+      "file": "_flow/page__p02-02/b22e7e50.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Hank points at TV, Regular looks up at TV, Tess pulling beer, Sloane on TV in pink halter; action reads"
+    },
+    {
+      "flow_id": "553670d4",
+      "file": "_flow/page__p02-02/553670d4.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Hank points toward Tess not TV; Tess small"
+    },
+    {
+      "flow_id": "da2547d6",
+      "file": "_flow/page__p02-02/da2547d6.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Hank gestures toward Tess/centre; Regular looks at TV"
+    },
+    {
+      "flow_id": "80167166",
+      "file": "_flow/page__p02-02__a21x9/80167166.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, Hank points at Tess side, Regular looks at Hank/TV; good staging"
+    },
+    {
+      "flow_id": "8b65ef4a",
+      "file": "_flow/page__p02-02__a21x9/8b65ef4a.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, Regular looks at TV, Hank points right not at TV"
+    },
+    {
+      "flow_id": "5132d15a",
+      "file": "_flow/page__p02-02__a21x9/5132d15a.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, Hank points right toward Tess, not at TV"
+    },
+    {
+      "flow_id": "468335bf",
+      "file": "_flow/page__p02-02__a21x9/468335bf.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, Hank points toward Tess; Regular partly hidden"
+    },
+    {
+      "flow_id": "39939149",
+      "file": "_flow/page__p02-02/39939149.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, Hank points at Tess; TV screen shows Sloane"
+    }
+  ],
+  "tags": [
+    "orientation:wide"
+  ],
+  "notes_main": "All pass hard gates (cast, wardrobe, no text, blank 2nd TV). b22e7e50 wins because Hank actually points at the TV and the Regular turns toward it, as the shot asks; Tess is smaller but readable. The 21:9 takes mostly have Hank pointing at Tess.",
+  "verified_fullres": true
+}

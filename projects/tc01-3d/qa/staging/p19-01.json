@@ -1,0 +1,7 @@
+{
+ "staging_type": "single-subject",
+ "spatial_rules": [
+  "No characters in frame"
+ ],
+ "lighting": "Daylight with dust haze, cool shadow in the cracks."
+}

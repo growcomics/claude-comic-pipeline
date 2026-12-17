@@ -1,0 +1,79 @@
+{
+  "job": "page:p09-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "303e9c4e",
+  "winner_file": "_flow/page__p09-03__a2x3/303e9c4e.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "303e9c4e",
+      "file": "page__p09-03__a2x3/303e9c4e.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: tall frame shows overhead swing and Hollow recoil"
+    },
+    {
+      "flow_id": "03cb7b98",
+      "file": "page__p09-03/03cb7b98.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "2aa58352",
+      "file": "page__p09-03/2aa58352.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "30163957",
+      "file": "page__p09-03/30163957.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "a5226970",
+      "file": "page__p09-03/a5226970.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "0221198c",
+      "file": "page__p09-03__a2x3/0221198c.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "3175eda4",
+      "file": "page__p09-03__a2x3/3175eda4.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "bd71dbd1",
+      "file": "page__p09-03__a2x3/bd71dbd1.jpg",
+      "aspect": "2:3",
+      "pass": false,
+      "blocking_defects": [
+        "Hollow appears to show 3 arms (ANATOMY)"
+      ],
+      "notes": "fails hard gate"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tess drives rock down onto maw with raised arm, grimace visible, debris; Hollow two arms recoiling. One-handed rather than two-handed (soft).",
+  "verified_fullres": true
+}

@@ -1,0 +1,76 @@
+{
+ "job": "page:p17-01b",
+ "judge": "sonnet-fresh-closeup",
+ "winner": "0442ea5a",
+ "winner_file": "_flow/page__p17-01b__a4x5/0442ea5a.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "0442ea5a",
+   "file": "_flow/page__p17-01b__a4x5/0442ea5a.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "best: ecstatic open-mouth shout, golden backlight, face-card dark hair, torn tee covers chest",
+   "pass": true
+  },
+  {
+   "flow_id": "043255c5",
+   "file": "_flow/page__p17-01b__a4x5/043255c5.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "good, ecstatic, less head-tip than winner",
+   "pass": true
+  },
+  {
+   "flow_id": "4e831e70",
+   "file": "_flow/page__p17-01b__a4x5/4e831e70.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "head tipped back, eyes squint-closed, strong but hair lighter than card",
+   "pass": true
+  },
+  {
+   "flow_id": "845dd7e9",
+   "file": "_flow/page__p17-01b__a4x5/845dd7e9.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "good shout, hair lighter",
+   "pass": true
+  },
+  {
+   "flow_id": "00ceecd1",
+   "file": "_flow/page__p17-01b/00ceecd1.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "good, wide framing, lighting slightly flat",
+   "pass": true
+  },
+  {
+   "flow_id": "2bc09b15",
+   "file": "_flow/page__p17-01b/2bc09b15.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "laughing, eyes closed, hair lighter",
+   "pass": true
+  },
+  {
+   "flow_id": "872a135e",
+   "file": "_flow/page__p17-01b/872a135e.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "eyes closed, mild",
+   "pass": true
+  },
+  {
+   "flow_id": "dc40ece8",
+   "file": "_flow/page__p17-01b/dc40ece8.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "good, eyes open, less golden",
+   "pass": true
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall frame, golden light, head tipped, wide-open shout; subtitle zone holds only black tee",
+ "pass": true
+}

@@ -1,0 +1,79 @@
+{
+  "job": "page:p08-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "e496dfb7",
+  "winner_file": "_flow/page__p08-03__a9x16/e496dfb7.jpg",
+  "winner_aspect": "9:16",
+  "ranked": [
+    {
+      "flow_id": "e496dfb7",
+      "file": "page__p08-03__a9x16/e496dfb7.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: tall frame suits looming Hollow gripping rock edge"
+    },
+    {
+      "flow_id": "3df7882a",
+      "file": "page__p08-03/3df7882a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "41a12eea",
+      "file": "page__p08-03/41a12eea.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "6753cfc5",
+      "file": "page__p08-03/6753cfc5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "78a7f536",
+      "file": "page__p08-03/78a7f536.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "2b5a66f5",
+      "file": "page__p08-03__a9x16/2b5a66f5.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "32018fe0",
+      "file": "page__p08-03__a9x16/32018fe0.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "c2ecf0ce",
+      "file": "page__p08-03__a9x16/c2ecf0ce.jpg",
+      "aspect": "9:16",
+      "pass": false,
+      "blocking_defects": [
+        "legible HUD text \"HOLLOW LV 2 HOSTILE\" (TEXT)"
+      ],
+      "notes": "fails hard gate"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Hollow grips column, maw toward viewer, HUD plate blank (abstract bars only); echoes original tall panel. Hollow unclothed but smooth, no anatomy (creature per sheet).",
+  "verified_fullres": true
+}

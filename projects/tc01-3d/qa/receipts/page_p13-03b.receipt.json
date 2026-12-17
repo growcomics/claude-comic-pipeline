@@ -1,0 +1,18 @@
+{
+ "job": "page:p13-03b",
+ "kind": "page",
+ "prompt_sha": "1f9c365d79d82a1dc7dc16e1bb6eb4f95bdb6b1f38a3da48c2a1b44247ad8f52",
+ "attach": [
+  "turnaround:tess:turnaround_t1",
+  "scene:plateau:medium",
+  "prior:p13-03",
+  "face:tess"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

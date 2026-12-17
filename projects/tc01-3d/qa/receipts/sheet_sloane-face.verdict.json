@@ -1,0 +1,42 @@
+{
+ "job": "sheet:sloane-face",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "d1e36088",
+ "winner_file": "_flow/sheet__sloane-face/d1e36088.jpg",
+ "ranked": [
+  {
+   "flow_id": "d1e36088",
+   "file": "_flow/sheet__sloane-face/d1e36088.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "platinum waves, blue eyes, pink halter fully visible, gold hoop earring, neutral"
+  },
+  {
+   "flow_id": "6b7a38fc",
+   "file": "_flow/sheet__sloane-face/6b7a38fc.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, straighter hair, halter visible"
+  },
+  {
+   "flow_id": "1778173c",
+   "file": "_flow/sheet__sloane-face/1778173c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, halter mostly hidden by hair"
+  },
+  {
+   "flow_id": "171d68ae",
+   "file": "_flow/sheet__sloane-face/171d68ae.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, wig-like hairline, halter partly shown"
+  }
+ ],
+ "tags": [
+  "face",
+  "photoreal"
+ ],
+ "notes_main": "All pass; adult, covered."
+}

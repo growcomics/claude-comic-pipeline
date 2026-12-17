@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "centre of the hillside, camera above",
+  "pose": "face-down in the grass, legs up behind her, one hand clutching her nose",
+  "expression": "wincing in pain"
+ },
+ "spatial_rules": [],
+ "lighting": "bright sunlit hills, twin suns, soft shadows"
+}

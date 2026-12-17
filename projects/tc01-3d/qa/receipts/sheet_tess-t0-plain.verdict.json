@@ -1,0 +1,39 @@
+{
+  "job": "sheet:tess-t0-plain",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "58270763",
+  "winner_file": "_flow/sheet__tess-t0-plain/58270763.jpg",
+  "ranked": [
+    {
+      "flow_id": "58270763",
+      "file": "_flow/sheet__tess-t0-plain/58270763.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Best: face matches card, silver buckle, red-accent sneakers, solid mannequin, 4 consistent views; Tess ~equal height to mannequin (not 93%), soft."
+    },
+    {
+      "flow_id": "f5fc3960",
+      "file": "_flow/sheet__tess-t0-plain/f5fc3960.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; shoes red/maroon, buckle less visible; height ~98% of mannequin."
+    },
+    {
+      "flow_id": "dafb5206",
+      "file": "_flow/sheet__tess-t0-plain/dafb5206.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; face slightly lighter/softer; sneakers less red."
+    },
+    {
+      "flow_id": "749a6686",
+      "file": "_flow/sheet__tess-t0-plain/749a6686.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; Tess slightly taller than mannequin, buckle faint."
+    }
+  ],
+  "tags": [],
+  "notes_main": "All takes photoreal, clothed, one mannequin."
+}

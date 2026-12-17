@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "brood-mother": {
+  "position": "centre, in front of the arch",
+  "pose": "squatting on the nest, legs spread",
+  "expression": "watchful, brooding"
+ },
+ "tess": {
+  "position": "far top right on the cliff ledge, tiny",
+  "pose": "kneeling low, one hand on the rock",
+  "expression": "fearful, intent"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands on the ledge; Brood Mother: 2 hands cradling the eggs; total 4 hands"
+ ],
+ "lighting": "daylight in the purple rock canyon, long shadows, cool sky"
+}

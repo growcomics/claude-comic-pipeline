@@ -1,0 +1,17 @@
+{
+ "job": "page:p02-02b",
+ "kind": "page",
+ "prompt_sha": "8a13b1abb1d51d1b29dd2b3f3d99375222d788d4a5312634d71e213f7cf0b35f",
+ "attach": [
+  "turnaround:regular:face",
+  "scene:rustys-int:medium",
+  "prior:p02-02"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

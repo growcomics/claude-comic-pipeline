@@ -1,0 +1,39 @@
+{
+ "job": "scene:rustys-ext:wide",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "b2f93406",
+ "winner_file": "_flow/scene__rustys-ext__wide/b2f93406.jpg",
+ "ranked": [
+  {
+   "flow_id": "b2f93406",
+   "file": "b2f93406.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "One grey mannequin on sidewalk, blank sign board, warm glowing yellow windows, double door, arch with vent, awning + box, planter/bins, wet pavement, blue night sky and skyline at left."
+  },
+  {
+   "flow_id": "4e5ff80b",
+   "file": "4e5ff80b.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "One mannequin, blank sign, glowing windows, vivid skyline; sky overcast grey rather than deep blue; mannequin in front of window."
+  },
+  {
+   "flow_id": "b2bb1785",
+   "file": "b2bb1785.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "One dark-grey mannequin, blank sign, windows foggy/dim yellow, very dark overall; usable but murky."
+  },
+  {
+   "flow_id": "f4ab2e47",
+   "file": "f4ab2e47.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "One mannequin, blank sign; windows paned with orange glow, darker; skyline weak; less faithful to the 2D simple glowing panes."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Winner b2f93406."
+}

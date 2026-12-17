@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "nyx": {
+  "position": "left, a step above Tess on the stairs",
+  "pose": "descending, head turned toward Tess, one hand on the rock wall",
+  "expression": "uncertain, thoughtful"
+ },
+ "tess": {
+  "position": "right, a step lower, nearer the camera",
+  "pose": "striding down, fists loosely clenched, eyes forward",
+  "expression": "resolute"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands, one on the rock wall, one swinging; Tess: 2 fists at her sides; total 4 hands"
+ ],
+ "lighting": "Cool cyan starlight from the void below, purple rock rimlit."
+}

@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "tess": {
+  "position": "right midground, standing over the corpse",
+  "pose": "standing, shoulders heaving, rock held low in one hand",
+  "expression": "stunned, breathing hard"
+ },
+ "hollow": {
+  "position": "foreground, sprawled",
+  "pose": "lying dead, one arm stretched toward camera",
+  "expression": "lifeless"
+ },
+ "spatial_rules": [
+  "Tess: 1 hand holding the rock, 1 hand hanging; Hollow: 1 arm visible, limp; total 3 hands"
+ ],
+ "lighting": "clear daylight, mountains hazy in the distance"
+}

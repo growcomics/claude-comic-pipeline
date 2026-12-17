@@ -1,0 +1,79 @@
+{
+  "job": "page:p01-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "726285d5",
+  "winner_file": "_flow/page__p01-01__a2x3/726285d5.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "726285d5",
+      "file": "_flow/page__p01-01__a2x3/726285d5.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tallest worm's-eye, giant ghost silhouette looms big behind Tess; feet clear of subtitle zone"
+    },
+    {
+      "flow_id": "41b79b18",
+      "file": "_flow/page__p01-01__a2x3/41b79b18.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, silhouette behind her, good; slightly less low angle"
+    },
+    {
+      "flow_id": "2afc7e3f",
+      "file": "_flow/page__p01-01__a2x3/2afc7e3f.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, silhouette up-left, good; feet near lower edge"
+    },
+    {
+      "flow_id": "69442cfb",
+      "file": "_flow/page__p01-01__a2x3/69442cfb.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, silhouette small and far right, weaker menace"
+    },
+    {
+      "flow_id": "92c52f2e",
+      "file": "_flow/page__p01-01/92c52f2e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "wide, silhouette fades behind head; feet in subtitle zone"
+    },
+    {
+      "flow_id": "bb65228f",
+      "file": "_flow/page__p01-01/bb65228f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "wide, big silhouette; feet cut by grass, in subtitle zone"
+    },
+    {
+      "flow_id": "0a540aaa",
+      "file": "_flow/page__p01-01/0a540aaa.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "wide, silhouette dominates but feet in subtitle zone"
+    },
+    {
+      "flow_id": "021bced4",
+      "file": "_flow/page__p01-01/021bced4.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "wide, silhouette faint, Tess small"
+    }
+  ],
+  "tags": [
+    "orientation:tall"
+  ],
+  "notes_main": "All 8 pass hard gates (3D, T3 tee+cutoffs, one person, no text). Tall frame wins: low-angle hero stance and looming giant silhouette read best vertical, matching the original cover. Muscle build is heavy in all takes, consistent across them.",
+  "verified_fullres": true
+}

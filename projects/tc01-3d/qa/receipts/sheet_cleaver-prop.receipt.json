@@ -1,0 +1,17 @@
+{
+ "job": "sheet:cleaver-prop",
+ "kind": "sheet",
+ "prompt_sha": "11f604e85eb5bd3078ab0ec049094fb3b0cc8fc62400b67dd6039f23edda55f3",
+ "attach": [
+  "source/panels/p10-05-nolines.jpg",
+  "source/panels/p18-03-nolines.jpg",
+  "source/panels/p16-03-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "prop",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

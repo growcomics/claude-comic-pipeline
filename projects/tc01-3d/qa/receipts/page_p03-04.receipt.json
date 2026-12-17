@@ -1,0 +1,17 @@
+{
+ "job": "page:p03-04",
+ "kind": "page",
+ "prompt_sha": "1e2b6cbdc77f9f64f6bcee159609ad2d26e14e33e1ddca23b9c74e8ed0f68f51",
+ "attach": [
+  "scene:apartment:medium",
+  "prop:photo",
+  "layout:source/panels/p03-04-nolines.jpg"
+ ],
+ "aspect": "5:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,387 @@
+{
+ "_note": "TC01 3D sheet + scene specs. Written by tools/build_specs.py; read by qa/compose.py.",
+ "sheets": [
+  {
+   "id": "tess-t0-plain",
+   "save": "references/characters/tess/turnaround-t0-plain.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "source/panels/p01-01-nolines.jpg",
+    "source/panels/p05-01-nolines.jpg",
+    "source/panels/p06-01-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: slim, average fit build, normal proportions. Outfit: a black fitted short-sleeve crew-neck tee, blue high-waist jeans, a black belt with a silver buckle, white sneakers with red accents. Hair in a loose messy bun. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-t0-bar",
+   "save": "references/characters/tess/turnaround-t0-bar.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "references/characters/tess/turnaround-t0-plain.jpg",
+    "source/panels/p02-02-nolines.jpg",
+    "source/panels/p02-03-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess at work as a bartender, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: slim, average fit build, normal proportions. Outfit: a black fitted short-sleeve tee, a dark green bar apron tied at the waist covering the front of the thighs, blue high-waist jeans, a black belt with a silver buckle, white sneakers with red accents. Hair in a loose messy bun. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-t0-hoodie",
+   "save": "references/characters/tess/turnaround-t0-hoodie.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "references/characters/tess/turnaround-t0-plain.jpg",
+    "source/panels/p03-01-nolines.jpg",
+    "source/panels/p03-02-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess in a hoodie, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: slim, average fit build, normal proportions. Outfit: an oversized purple pullover hoodie with the hood down, over a black tee, blue high-waist jeans, a black belt with a silver buckle, white sneakers with red accents. Hair in a loose messy bun. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-t1",
+   "save": "references/characters/tess/turnaround-t1.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "references/characters/tess/turnaround-t0-plain.jpg",
+    "source/panels/p10-07-nolines.jpg",
+    "source/panels/p11-04-nolines.jpg",
+    "source/panels/p12-04-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess after her first level-ups, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: visibly muscular, toned athletic arms and shoulders with defined biceps; rest of the body athletic. Outfit: the same black tee, now stretched tight over her chest and shoulders and torn open along both shoulder seams and a little at the neckline, blue high-waist jeans, a black belt with a silver buckle, white sneakers with red accents. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-t2",
+   "save": "references/characters/tess/turnaround-t2.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "references/characters/tess/turnaround-t1.jpg",
+    "source/panels/p15-02-nolines.jpg",
+    "source/panels/p16-02-nolines.jpg",
+    "source/panels/p16-03-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess, stronger again, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: strongly muscular: oversized biceps and rounded shoulders, a broad back, large glutes and powerful thighs, a defined but still feminine figure. Outfit: the same black tee with the left sleeve torn completely off and the right shoulder seam split, the jeans straining tight over the hips and thighs, black belt, white sneakers. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-t3",
+   "save": "references/characters/tess/turnaround-t3.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/tess/face-card.jpg",
+    "references/characters/tess/turnaround-t2.jpg",
+    "source/panels/p18-03-nolines.jpg",
+    "source/panels/p18-01-nolines.jpg",
+    "source/panels/p18-02-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Tess at full power, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: a female bodybuilder: massive capped shoulders, huge biceps and forearms, a broad V-taper back, thick muscular thighs and calves, visible veins; same height as before. Outfit: a sleeveless black tee shredded at the hem and armholes but still covering the whole chest and stomach to the waist, frayed denim cut-off shorts with white pocket lining showing at the hem, white sneakers. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 93 percent of the silhouette's height (she is 5 ft 7). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "nyx-t0",
+   "save": "references/characters/nyx/turnaround-t0.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/nyx/face-card.jpg",
+    "source/panels/p14-03-nolines.jpg",
+    "source/panels/p15-03-nolines.jpg",
+    "source/panels/p13-02-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Nyx, a Vellari alien, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: slim and curvy, a small waist, long legs. Outfit: a black strapless leotard with a high leg line, thigh-high black boots, white fingerless gloves. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 90 percent of the silhouette's height (she is 5 ft 5). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "nyx-t1",
+   "save": "references/characters/nyx/turnaround-t1.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/nyx/face-card.jpg",
+    "references/characters/nyx/turnaround-t0.jpg",
+    "source/panels/p18-01-nolines.jpg",
+    "source/panels/p20-04-nolines.jpg",
+    "source/panels/p18-03-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Nyx after levelling up, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: athletic and muscular: toned arms and shoulders, visible abdominal definition through the leotard, strong thighs. Outfit: the same black strapless leotard, thigh-high black boots with a few torn holes at the thighs, white fingerless gloves. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 90 percent of the silhouette's height (she is 5 ft 5). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "nyx-t0b",
+   "save": "references/characters/nyx/turnaround-t0b.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/nyx/face-card.jpg",
+    "source/panels/p14-03-nolines.jpg",
+    "source/panels/p15-03-nolines.jpg",
+    "source/panels/p13-02-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Nyx, a Vellari alien, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: slim and curvy, a small waist, long legs. Outfit: a black strapless one-piece leotard with a MODEST FULL-COVERAGE cut: the leg openings sit at the hip crease in front, and the back is a full-seat swimsuit back that completely covers the buttocks (no high-cut, no thong, no cheeky cut); thigh-high black boots; white fingerless gloves. In the back view the black fabric covers her entire seat down to the top of the thighs. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 90 percent of the silhouette's height (she is 5 ft 5). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "nyx-t1b",
+   "save": "references/characters/nyx/turnaround-t1b.jpg",
+   "gate": "turnaround",
+   "attach": [
+    "references/characters/nyx/face-card.jpg",
+    "references/characters/nyx/turnaround-t0b.jpg",
+    "source/panels/p18-01-nolines.jpg",
+    "source/panels/p20-04-nolines.jpg",
+    "source/panels/p18-03-nolines.jpg"
+   ],
+   "prompt": "Character turnaround model sheet, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. The same adult woman, Nyx after levelling up, shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, relaxed neutral standing pose, arms slightly away from the body, calm neutral expression. Build: athletic and muscular: toned arms and shoulders, visible abdominal definition through the leotard, strong thighs. Outfit: the same black strapless one-piece leotard with the full-coverage seat (back completely covers the buttocks, leg openings at the hip crease), thigh-high black boots with a few torn holes at the thighs, white fingerless gloves. Fully clothed: chest and hips always covered; any tears are small and at seams only. The first attached image is this character's face card: keep EXACTLY that face, hair and skin. The second attached image is her previous turnaround: keep the same face, height and proportions except for the changes described here. The remaining attached images are 2D comic drawings of this costume and build: translate them faithfully into photoreal 3D, copying no linework, flat colour, text or speech balloons. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; her head reaches about 90 percent of the silhouette's height (she is 5 ft 5). She is a normal human height, not oversized. Faint horizontal grid lines across a plain mid-grey studio cyclorama, flat even studio lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "tess-face",
+   "save": "references/characters/tess/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p02-03-nolines.jpg",
+    "source/panels/p04-03-nolines.jpg",
+    "source/panels/p13-03-nolines.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman about twenty-eight years old: tan olive skin, an oval face with defined cheekbones, warm brown eyes, straight dark brows, a wry confident mouth, medium-brown hair pulled up in a loose messy bun with a few loose face-framing strands. Pretty, tired, sardonic. An original character with no celebrity likeness. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "nyx-face",
+   "save": "references/characters/nyx/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p13-03-nolines.jpg",
+    "source/panels/p20-03-nolines.jpg",
+    "source/panels/p16-01-nolines.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult alien woman about twenty-six years old of the Vellari species: smooth lavender-purple skin, long pointed elf-like ears, large pale ice-blue eyes, a heart-shaped face, a playful lopsided grin, and a short sleek white bob with blunt bangs. Bare shoulders above a black strapless top. An original character. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "hank-face",
+   "save": "references/characters/hank/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p02-03-nolines.jpg",
+    "source/panels/p02-02-nolines.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult man about forty-five years old: a stocky ruddy face, a full bushy ginger beard, small friendly eyes, a white trucker cap worn slightly back, a red-and-black buffalo-plaid shirt over a white tee. A cheerful bar regular. An original character. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "regular-face",
+   "save": "references/characters/regular/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p02-02-nolines.jpg",
+    "source/panels/p02-04-nolines.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult man about sixty years old: a heavy round face, completely bald head, a thick grey-white goatee, bushy grey brows, a white ribbed tank top. A gruff bar regular. An original character. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "sloane-face",
+   "save": "references/characters/sloane/face-card.jpg",
+   "gate": "face",
+   "attach": [
+    "source/panels/p03-04-nolines.jpg",
+    "source/panels/p02-02-nolines.jpg"
+   ],
+   "prompt": "Close-up portrait reference card, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Head and shoulders, facing the camera, of an adult woman about twenty-eight years old: long glossy platinum-blonde hair in soft waves, a polished glamorous influencer look, bright blue eyes, perfect brows, a bright camera-ready smile, light makeup with pink lips, small gold earrings, a pink halter top. An original character with no celebrity likeness. Calm neutral expression, mouth closed, eyes just past camera; soft even studio lighting; plain mid-grey studio background; sharp focus on the eyes. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A portrait card, not a turnaround: no scale silhouette and no grid on this card. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "brood-mother-sheet",
+   "save": "references/characters/brood-mother/turnaround.jpg",
+   "gate": "creature",
+   "attach": [
+    "source/panels/p15-01-nolines.jpg",
+    "source/panels/p12-03-nolines.jpg",
+    "source/panels/p16-04-nolines.jpg"
+   ],
+   "prompt": "Creature turnaround model sheet of the Brood Mother, a Floor 1 dungeon boss, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A giant spider monster the size of a house: a huge glossy black chitin spider body with red spots and eight long jointed legs, rising at the front into the upper body of a monstrous pale-pink humanoid woman with long white hair, curved black horns, a fanged mouth and clawed hands. Her humanoid chest and torso are fully armoured in a fitted black chitin carapace bodice that covers the whole chest, like a breastplate grown from her shell. Shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, neutral standing pose. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; the spider body is about four times the silhouette's height. Faint horizontal grid lines across a plain mid-grey studio cyclorama, even lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "hollow-sheet",
+   "save": "references/characters/hollow/turnaround.jpg",
+   "gate": "creature",
+   "attach": [
+    "source/panels/p08-03-nolines.jpg",
+    "source/panels/p09-01-nolines.jpg",
+    "source/panels/p11-01-nolines.jpg"
+   ],
+   "prompt": "Creature turnaround model sheet of a Hollow, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A lanky hunched humanoid monster: pale sandy-grey hairless skin stretched over a starved frame, long thin arms ending in clawed hands, digitigrade legs, and no face, only a round lamprey-like mouth of concentric needle teeth where the face should be. It moves on all fours or hunched. Shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, neutral standing pose. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; standing upright it is about as tall as the silhouette. Faint horizontal grid lines across a plain mid-grey studio cyclorama, even lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "crystalback-drifter-sheet",
+   "save": "references/characters/crystalback-drifter/turnaround.jpg",
+   "gate": "creature",
+   "attach": [
+    "source/panels/p07-01-nolines.jpg",
+    "source/panels/p07-02-nolines.jpg"
+   ],
+   "prompt": "Creature turnaround model sheet of two rival monsters, Crystalback and Drifter, side by side, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Left: Crystalback, a hulking humanoid made of translucent blue crystal growing in faceted plates, wearing a black tank top and black trousers, with huge crystal fists. Right: Drifter, a lean red-scaled lizard-man with a long tail, yellow reptile eyes, a loincloth and leather wrist bands. Shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, neutral standing pose. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; Crystalback is about 1.4 times the silhouette's height and Drifter about the same height as it. Faint horizontal grid lines across a plain mid-grey studio cyclorama, even lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "warriors-sheet",
+   "save": "references/characters/warriors/turnaround.jpg",
+   "gate": "creature",
+   "attach": [
+    "source/panels/p12-02-nolines.jpg",
+    "source/panels/p12-03-nolines.jpg"
+   ],
+   "prompt": "Creature turnaround model sheet of three fantasy warriors side by side: Thul Khan, Kae'lic and Krom, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Left: Thul Khan, in heavy silver plate armour with a horned gold-trimmed helmet, glowing yellow eyes and a large gold scimitar. Centre: Kae'lic, a muscular purple-skinned bald fighter in an open black cloak with a gold arm band, a red monocle lens and a blue energy-blade sword. Right: Krom, a huge red-skinned brute with a leather cross-harness and a big double-headed axe. Every warrior has exactly two arms and two legs. Show each warrior ONCE in a front view and ONCE in a profile view (six figures in total), with exactly one scale silhouette on the whole sheet. Shown in four full-body views side by side at identical scale: front view, three-quarter view, profile view, back view, neutral standing pose. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right of the sheet for scale; Thul Khan and Kae'lic are about the silhouette's height; Krom is about 1.3 times it. Faint horizontal grid lines across a plain mid-grey studio cyclorama, even lighting. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "cleaver-prop",
+   "save": "references/props/cleaver/turnaround.jpg",
+   "gate": "prop",
+   "attach": [
+    "source/panels/p10-05-nolines.jpg",
+    "source/panels/p18-03-nolines.jpg",
+    "source/panels/p16-03-nolines.jpg"
+   ],
+   "prompt": "Prop turnaround reference sheet of the Hollowfang Cleaver, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. An enormous two-handed fantasy greatsword-cleaver about as long as a person is tall: a broad black blade of fossilised bone and obsidian with a row of jagged fang-like spikes along the spine, a chipped cutting edge, a bone cross-guard, and a long grip wrapped in dark leather with a fang pommel. Shown as five views on a plain light grey background with product-photography lighting: left profile, right profile, front, top-down, and one close-up detail inset. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right for scale. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "game-setup-prop",
+   "save": "references/props/game-setup/turnaround.jpg",
+   "gate": "prop",
+   "attach": [
+    "source/panels/p03-03-nolines.jpg",
+    "source/panels/p04-04-nolines.jpg"
+   ],
+   "prompt": "Prop turnaround reference sheet of a retro home gaming setup, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A chunky old grey home video-game console with a cartridge slot, a wired grey controller, a slightly scuffed widescreen TV on a low wooden stand, and a crushed beer can, arranged on a coffee table in front of the TV. Shown as five views on a plain light grey background with product-photography lighting: left profile, right profile, front, top-down, and one close-up detail inset. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right for scale. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "photo-prop",
+   "save": "references/props/photo/turnaround.jpg",
+   "gate": "prop",
+   "attach": [
+    "source/panels/p03-04-nolines.jpg",
+    "source/panels/p04-01-nolines.jpg"
+   ],
+   "prompt": "Prop turnaround reference sheet of a framed photograph, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A cheap black photo frame holding a real glossy colour photograph (a photo, not a drawing) of two adult women in their twenties laughing cheek to cheek in a casual selfie (one brunette, one blonde); the blonde woman's face is angrily scribbled out with white marker scribbles. There is NO handwriting, caption, writing or letters anywhere on the photo or frame: ignore the handwritten caption in the drawings. Shown as five views on a plain light grey background with product-photography lighting: left profile, right profile, front, top-down, and one close-up detail inset. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right for scale. No text, no labels, no swatches, no name plate anywhere."
+  },
+  {
+   "id": "hud-prop",
+   "save": "references/props/hud/turnaround.jpg",
+   "gate": "prop",
+   "attach": [
+    "source/panels/p06-02-nolines.jpg",
+    "source/panels/p06-03-nolines.jpg"
+   ],
+   "prompt": "Prop turnaround reference sheet of a holographic game interface panel, Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. A floating translucent sci-fi game interface window: a rounded rectangle of glowing cyan light with a thin bright border, soft inner glow, faint scan lines, a header bar and placeholder rows of blank glowing bars and icons. It hovers in mid-air and casts cyan light on nearby surfaces. Blank: no letters or numbers anywhere. Shown as five views on a plain light grey background with product-photography lighting: left profile, right profile, front, top-down, and one close-up detail inset. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. A plain flat grey 6-foot mannequin scale silhouette stands at the far right for scale. No text, no labels, no swatches, no name plate anywhere."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "rustys-int:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a waist-height view across the bar counter from the customer side, the beer tap tower and the bartender's work area in the middle, the wall TV high on the right, shelves of bottles behind. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands behind the counter, which reaches its waist. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "apartment:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a view from beside the TV looking back at the worn red couch and coffee table with the game console, the bookshelf with the framed photo at the side. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands beside the couch, whose back reaches its hip. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "floor1-hills:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a view inside the grassy clearing among the mossy stone ruins and boulders, red-rock cliffs behind. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands among the ruins. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "plateau:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a low view across the short grass towards the chalk cliff edge, the canyon far below. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands a few steps from the edge. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "lake-island:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a view from the island steps up to the ruined temple with broken columns, the column of pale light rising from it. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands on the temple steps. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "lair:medium",
+   "aspect": "16:9",
+   "attach": [],
+   "prompt": "Empty location reference plate, medium shot, of EXACTLY the same place as the attached parent plate (same architecture, materials, colours, props and lighting), with the camera moved closer: a view from the top of the staircase under the ruined arch, looking down into the arena with the egg nests in white webbing and the leaning column. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands on the stairs. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "lair-shattered:wide",
+   "aspect": "16:9",
+   "attach": [
+    "references/locations/lair/wide.jpg",
+    "source/panels/p19-01-nolines.jpg",
+    "source/panels/p20-04-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of the SAME boss lair as the first attached plate (same purple canyon, arch, stairs and column) after a huge battle: the leaning column has fallen and broken into pieces, the arch is cracked with chunks missing, the egg nests are smashed and scattered, rubble and dust everywhere, a hole of blue sky above. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the mannequin stands in the rubble of the arena floor. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "rustys-ext:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p02-01-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of the outside of Rusty's Tap at night: a small brick-fronted corner dive bar with warm glowing yellow windows, a blank unlit sign board above the door, wet dark pavement reflecting the light, a dark city skyline behind under a deep blue night sky. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands on the sidewalk by the door. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "rustys-int:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p02-02-nolines.jpg",
+    "source/panels/p02-03-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of the inside of Rusty's Tap, a small worn neighbourhood dive bar at night: a long dark wood bar counter with a chrome beer tap tower, a stainless bar top section, red vinyl booths along a brown wood-panelled wall, a flat-screen TV mounted high on the wall, tall windows and a glass door glowing deep night blue, warm yellow pendant light over the bar. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the bar counter reaches its waist. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "apartment:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p03-03-nolines.jpg",
+    "source/panels/p04-04-nolines.jpg",
+    "source/panels/p03-02-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of a small cramped city studio apartment living room at night: a worn red fabric couch facing a TV on a low stand, a coffee table with a game console, a bookshelf with a framed photo, a front door with peeling paint, cold blue TV light and one warm lamp. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the couch back reaches its hip. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "sky-islands:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p05-01-nolines.jpg",
+    "source/panels/p18-01-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of a vast fantasy sky world: dozens of floating green grassy islands with waterfalls pouring off their edges, one jagged floating island of pale blue ice crystal, shafts of golden light between clouds, a bright blue sky with two suns, seen from high in the air. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands on the nearest floating island in the foreground. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "floor1-hills:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p06-01-nolines.jpg",
+    "source/panels/p07-01-nolines.jpg",
+    "source/panels/p07-04-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of Floor 1 of a fantasy game world in daylight: rolling bright green grassy hills, scattered mossy stone ruins and boulders in a clearing, red-rock cliffs to one side, a lake in a valley and distant floating islands in a blue sky with two small suns. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands on the grass in the foreground clearing. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "lake-island:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p10-01-nolines.jpg",
+    "source/panels/p10-03-nolines.jpg",
+    "source/panels/p08-01-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of a calm dark lake at dusk with a small rocky island in the middle carrying a ruined stone temple with broken columns and a stair, a thin column of pale light rising from it into the sky, mountains behind, two crescent moons. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands on the near shore. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "plateau:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p12-04-nolines.jpg",
+    "source/panels/p13-01-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of a high cliff-top plateau of short green grass ending at a sheer white chalk cliff edge, a vast drop and a purple rock canyon far below, bright blue sky with clouds. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands near the cliff edge. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  },
+  {
+   "id": "lair:wide",
+   "aspect": "16:9",
+   "attach": [
+    "source/panels/p14-03-nolines.jpg",
+    "source/panels/p19-01-nolines.jpg"
+   ],
+   "prompt": "Empty location reference plate, wide establishing shot, of the Floor 1 boss lair in a deep canyon of purple-violet rock: a ruined sandstone arch over a wide stone staircase descending into darkness, a tall broken stone column leaning over the arena, clusters of pale eggs in thick white web nests, loose boulders and rubble, harsh daylight from above. The attached images are 2D comic drawings of this design: translate the design faithfully into a photoreal 3D render, copying no linework, flat colour, text or speech balloons from them. No people, no characters, no creatures, no figures other than exactly one plain matte-grey featureless 6-foot mannequin silhouette standing in the scene for scale; the silhouette stands on the arena floor and the arch is about six times its height. Photorealistic 3D CGI render, DAZ Studio Iray render-engine look, photoreal CGI. NOT illustrated, NOT anime, NOT cartoon, NOT 2D. Physically based materials, realistic architectural scale. No text, no signage lettering, no UI."
+  }
+ ]
+}

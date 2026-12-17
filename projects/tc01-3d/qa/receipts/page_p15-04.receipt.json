@@ -1,0 +1,17 @@
+{
+ "job": "page:p15-04",
+ "kind": "page",
+ "prompt_sha": "284c22cdec2881b39fce883b859d268852fdc85bc7c9d7185823e39999b6c9db",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "scene:lair:medium",
+  "layout:source/panels/p15-04-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

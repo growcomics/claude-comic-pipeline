@@ -1,0 +1,77 @@
+{
+ "job": "page:p15-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "97970b8f",
+ "winner_file": "_flow/page__p15-04/97970b8f.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "97970b8f",
+   "file": "page__p15-04/97970b8f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Leg tip embedded, rock cracking, chips and dust, single clear limb."
+  },
+  {
+   "flow_id": "206cfdd8",
+   "file": "page__p15-04__a21x9/206cfdd8.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Runner-up 21:9, extra leg and stairs, less impact."
+  },
+  {
+   "flow_id": "4d0ff702",
+   "file": "page__p15-04/4d0ff702.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Leg descent clear, less cracking."
+  },
+  {
+   "flow_id": "8a807d29",
+   "file": "page__p15-04/8a807d29.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Good but leg cropped."
+  },
+  {
+   "flow_id": "d2fd4fa7",
+   "file": "page__p15-04/d2fd4fa7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Tip impact lower contrast."
+  },
+  {
+   "flow_id": "34e5da74",
+   "file": "page__p15-04__a21x9/34e5da74.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "21:9, second leg competes."
+  },
+  {
+   "flow_id": "4b8cd6c2",
+   "file": "page__p15-04__a21x9/4b8cd6c2.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "21:9, good, leg small."
+  },
+  {
+   "flow_id": "9437b6ea",
+   "file": "page__p15-04__a21x9/9437b6ea.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "21:9, less crack."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Wide frame best shows leg slamming into cracked rock with dust and chips.",
+ "verified_fullres": true
+}

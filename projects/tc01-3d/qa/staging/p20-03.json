@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "center, head and shoulders",
+  "pose": "chin slightly up, shoulders shrugging",
+  "expression": "wry smile, resigned"
+ },
+ "spatial_rules": [
+  "Nyx: hands out of frame"
+ ],
+ "lighting": "Cool teal ambient glow with soft starlight rim."
+}

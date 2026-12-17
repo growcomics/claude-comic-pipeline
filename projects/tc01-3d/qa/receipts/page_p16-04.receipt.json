@@ -1,0 +1,17 @@
+{
+ "job": "page:p16-04",
+ "kind": "page",
+ "prompt_sha": "ea7f4312fd8115d777b79acdb4656128a4e07cce2a00f6032086f17cbfd3d37f",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "scene:lair:wide",
+  "layout:references/locations/lair/cams/p16-04.png"
+ ],
+ "aspect": "5:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

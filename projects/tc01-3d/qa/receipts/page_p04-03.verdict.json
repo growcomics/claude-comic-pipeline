@@ -1,0 +1,77 @@
+{
+ "job": "page:p04-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "1206b7d5",
+ "winner_file": "_flow/page__p04-03__a1x1/1206b7d5.jpg",
+ "winner_aspect": "1:1",
+ "ranked": [
+  {
+   "flow_id": "1206b7d5",
+   "file": "_flow/page__p04-03__a1x1/1206b7d5.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "tight profile, clear face, can, TV frost"
+  },
+  {
+   "flow_id": "1c261871",
+   "file": "_flow/page__p04-03/1c261871.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good, face smaller"
+  },
+  {
+   "flow_id": "4493b932",
+   "file": "_flow/page__p04-03/4493b932.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "HUD blank, nice"
+  },
+  {
+   "flow_id": "b673d1a4",
+   "file": "_flow/page__p04-03/b673d1a4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good"
+  },
+  {
+   "flow_id": "c821e02d",
+   "file": "_flow/page__p04-03/c821e02d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "strong close, HUD blank"
+  },
+  {
+   "flow_id": "39aa9c71",
+   "file": "_flow/page__p04-03__a1x1/39aa9c71.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good but TV cropped"
+  },
+  {
+   "flow_id": "c5b4e005",
+   "file": "_flow/page__p04-03__a1x1/c5b4e005.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "darker, lamp lost"
+  },
+  {
+   "flow_id": "14b8cc32",
+   "file": "_flow/page__p04-03__a1x1/14b8cc32.jpg",
+   "aspect": "1:1",
+   "pass": false,
+   "blocking_defects": "black letterbox bar across bottom 13%",
+   "notes": "bar defect"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tight profile square matches original crop",
+ "verified_fullres": true
+}

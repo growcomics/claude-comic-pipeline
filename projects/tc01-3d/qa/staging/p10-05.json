@@ -1,0 +1,8 @@
+{
+ "tess": {
+  "position": "bottom of frame, small beside the sword",
+  "pose": "standing, head tilted up, one hand half raised",
+  "expression": "awestruck, then dismayed"
+ },
+ "lighting": "bright beam of light from above as the key light, soft daylight on grass"
+}

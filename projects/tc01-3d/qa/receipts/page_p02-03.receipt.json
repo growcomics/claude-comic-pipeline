@@ -1,0 +1,19 @@
+{
+ "job": "page:p02-03",
+ "kind": "page",
+ "prompt_sha": "653e46e95a506bd68b95cd08ca40e4c65117bfde4a9d7a430fd67dcc9dc129e5",
+ "attach": [
+  "turnaround:hank:face",
+  "turnaround:tess:turnaround_t0_bar",
+  "scene:rustys-int:medium",
+  "layout:source/panels/p02-03-nolines.jpg",
+  "face:tess"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

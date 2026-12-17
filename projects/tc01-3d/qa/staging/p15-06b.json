@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "straining and exasperated, teeth gritted between shouted words, cheek against the stone"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+}

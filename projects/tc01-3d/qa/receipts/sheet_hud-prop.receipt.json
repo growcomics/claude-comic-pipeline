@@ -1,0 +1,16 @@
+{
+ "job": "sheet:hud-prop",
+ "kind": "sheet",
+ "prompt_sha": "24e334ea15105ee9be0e76940c642736c6496a0e34da20c911865b5c023969c6",
+ "attach": [
+  "source/panels/p06-02-nolines.jpg",
+  "source/panels/p06-03-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "prop",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

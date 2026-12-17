@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "filling the frame against blue sky",
+  "pose": "palm pressed to forehead, head slightly bowed",
+  "expression": "grimacing, disbelieving"
+ },
+ "spatial_rules": [],
+ "lighting": "clear bright daylight, blue sky behind"
+}

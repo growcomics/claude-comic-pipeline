@@ -1,0 +1,77 @@
+{
+ "job": "page:p16-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "03501f0c",
+ "winner_file": "_flow/page__p16-03__a9x16/03501f0c.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "03501f0c",
+   "file": "page__p16-03__a9x16/03501f0c.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Short sleeves match T2; Nyx hip at edge covered."
+  },
+  {
+   "flow_id": "085f772f",
+   "file": "page__p16-03/085f772f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "08ce8b80",
+   "file": "page__p16-03/08ce8b80.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "63e11b91",
+   "file": "page__p16-03/63e11b91.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "a85acf47",
+   "file": "page__p16-03/a85acf47.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "30835908",
+   "file": "page__p16-03__a9x16/30835908.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "a1432955",
+   "file": "page__p16-03__a9x16/a1432955.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "df8fc836",
+   "file": "page__p16-03__a9x16/df8fc836.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall frame: Tess raises cleaver overhead like original, Nyx at edge. Short sleeves match T2; Nyx hip at edge covered.",
+ "verified_fullres": true
+}

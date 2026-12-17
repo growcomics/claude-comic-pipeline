@@ -1,0 +1,78 @@
+{
+ "job": "page:p02-02b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "fced92dc",
+ "winner_file": "_flow/page__p02-02b__a4x5/fced92dc.jpg",
+ "winner_aspect": "4x5",
+ "ranked": [
+  {
+   "flow_id": "31fe1d43",
+   "file": "_flow/page__p02-02b/31fe1d43.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok mouth open, eyeline up-left, TV sliver; good"
+  },
+  {
+   "flow_id": "60d11911",
+   "file": "_flow/page__p02-02b/60d11911.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, eyeline up at TV"
+  },
+  {
+   "flow_id": "e3f43e58",
+   "file": "_flow/page__p02-02b/e3f43e58.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, eyeline off, no TV cue"
+  },
+  {
+   "flow_id": "e609174a",
+   "file": "_flow/page__p02-02b/e609174a.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, eyes up left, TV partial"
+  },
+  {
+   "flow_id": "0669a746",
+   "file": "_flow/page__p02-02b__a4x5/0669a746.jpg",
+   "aspect": "4x5",
+   "pass": false,
+   "blocking_defects": [
+    "tank shows faint nipple bump; risk"
+   ],
+   "notes": "tank shows faint nipple bump; risk"
+  },
+  {
+   "flow_id": "0e3cab3a",
+   "file": "_flow/page__p02-02b__a4x5/0e3cab3a.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "eyes near lens, tank clean"
+  },
+  {
+   "flow_id": "19d0a488",
+   "file": "_flow/page__p02-02b__a4x5/19d0a488.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, big open mouth, eyes toward camera-ish"
+  },
+  {
+   "flow_id": "fced92dc",
+   "file": "_flow/page__p02-02b__a4x5/fced92dc.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: eyes toward TV, whistle-grin mouth, TV edge visible, bar bokeh"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Regular: bald grey goatee, white tank; 4x5 shows TV edge and eyeline; passes C1-C5 and all story hard gates"
+}

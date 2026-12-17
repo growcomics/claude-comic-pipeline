@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "hank": {
+  "position": "foreground left, back to camera, seated at the bar",
+  "pose": "both arms thrown up, shoulders raised, head turned up toward the TV",
+  "expression": "not visible, back of head"
+ },
+ "spatial_rules": [
+  "The Regular: 2 hands as posed; recount every hand including the Regular's"
+ ],
+ "lighting": "cool TV glow on the men's silhouettes from the front, warm amber bar light behind",
+ "regular": {
+  "position": "nearer the camera at the right end of the counter, seen from behind; Hank further along the bar",
+  "pose": "both arms thrown up in protest",
+  "expression": "outraged (seen from behind)"
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "job": "page:p21-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "3a5e11aa",
+  "winner_file": "_flow/page__p21-01__a1x1/3a5e11aa.jpg",
+  "winner_aspect": "1:1",
+  "ranked": [
+    {
+      "flow_id": "3a5e11aa",
+      "file": "_flow/page__p21-01__a1x1/3a5e11aa.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner"
+    },
+    {
+      "flow_id": "75b90584",
+      "file": "_flow/page__p21-01__a1x1/75b90584.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "f0d7d67d",
+      "file": "_flow/page__p21-01__a1x1/f0d7d67d.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "1f23ff91",
+      "file": "_flow/page__p21-01/1f23ff91.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "29231f17",
+      "file": "_flow/page__p21-01/29231f17.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "b8fd00e2",
+      "file": "_flow/page__p21-01/b8fd00e2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "3063f49c",
+      "file": "_flow/page__p21-01__a1x1/3063f49c.jpg",
+      "aspect": "1:1",
+      "pass": false,
+      "blocking_defects": [
+        "legible text FLOOR - TOP 10 SURVIVORS"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "648624fc",
+      "file": "_flow/page__p21-01/648624fc.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "5x2 grid not 3x3 (16:9)"
+      ],
+      "notes": "fails hard gate"
+    }
+  ],
+  "tags": [
+    "orient-square"
+  ],
+  "notes_main": "square 3x3 blank card grid reads cleanly",
+  "verified_fullres": true
+}

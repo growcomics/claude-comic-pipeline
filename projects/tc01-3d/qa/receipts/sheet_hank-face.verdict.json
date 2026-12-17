@@ -1,0 +1,42 @@
+{
+ "job": "sheet:hank-face",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "d138f346",
+ "winner_file": "_flow/sheet__hank-face/d138f346.jpg",
+ "ranked": [
+  {
+   "flow_id": "d138f346",
+   "file": "_flow/sheet__hank-face/d138f346.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ginger beard, white trucker cap fully in frame, plaid over white tee; slightly turned, stern"
+  },
+  {
+   "flow_id": "506d66c4",
+   "file": "_flow/sheet__hank-face/506d66c4.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good but cap cropped at top"
+  },
+  {
+   "flow_id": "d474ef5c",
+   "file": "_flow/sheet__hank-face/d474ef5c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, warm slight smile, cap cropped"
+  },
+  {
+   "flow_id": "d54fed47",
+   "file": "_flow/sheet__hank-face/d54fed47.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good but cap cropped at top"
+  }
+ ],
+ "tags": [
+  "face",
+  "photoreal"
+ ],
+ "notes_main": "All pass; most crop the cap top. Winner keeps cap fully in frame."
+}

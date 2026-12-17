@@ -1,0 +1,76 @@
+{
+ "job": "page:p13-03b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "353c9bbe",
+ "winner_file": "_flow/page__p13-03b__a4x5/353c9bbe.jpg",
+ "winner_aspect": "4x5",
+ "ranked": [
+  {
+   "flow_id": "2fe4ad90",
+   "file": "_flow/page__p13-03b/2fe4ad90.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, profile startled"
+  },
+  {
+   "flow_id": "4039b907",
+   "file": "_flow/page__p13-03b/4039b907.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, sweaty startled, collar tear"
+  },
+  {
+   "flow_id": "bb695b9c",
+   "file": "_flow/page__p13-03b/bb695b9c.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, startled, strong"
+  },
+  {
+   "flow_id": "e1ce55b5",
+   "file": "_flow/page__p13-03b/e1ce55b5.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, wide-eyed"
+  },
+  {
+   "flow_id": "353c9bbe",
+   "file": "_flow/page__p13-03b__a4x5/353c9bbe.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: wide-eyed startled, mouth mid-whisper, torn sleeve matches parent, cliff bg"
+  },
+  {
+   "flow_id": "6fa4b105",
+   "file": "_flow/page__p13-03b__a4x5/6fa4b105.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, similar, slightly less open"
+  },
+  {
+   "flow_id": "b01bf8f2",
+   "file": "_flow/page__p13-03b__a4x5/b01bf8f2.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, close"
+  },
+  {
+   "flow_id": "beb8ad5e",
+   "file": "_flow/page__p13-03b__a4x5/beb8ad5e.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, profile"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tess T1 torn tee; eyes toward off-frame Nyx; passes C1-C5 and all story hard gates"
+}

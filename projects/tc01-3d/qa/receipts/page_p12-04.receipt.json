@@ -1,0 +1,18 @@
+{
+ "job": "page:p12-04",
+ "kind": "page",
+ "prompt_sha": "f5e832c8ec83d99ee2e70d2b48ea3fc95b2a46d5a74466af44c246c9d9a16267",
+ "attach": [
+  "turnaround:tess:turnaround_t1",
+  "scene:plateau:medium",
+  "layout:references/locations/plateau/cams/p12-04.png",
+  "face:tess"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

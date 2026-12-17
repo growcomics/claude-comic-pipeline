@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "centre frame, standing on the meadow, camera far below her",
+  "pose": "upright, weight on both feet, arms relaxed, head tilted up and right",
+  "expression": "lips parted, awed"
+ },
+ "spatial_rules": [],
+ "lighting": "twin suns high behind her creating rim light, warm clear daylight"
+}

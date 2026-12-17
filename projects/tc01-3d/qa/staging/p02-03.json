@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "hank": {
+  "position": "background left behind the tap, leaning on the bar",
+  "pose": "both forearms on the counter, leaning forward toward Tess",
+  "expression": "broad teasing grin"
+ },
+ "tess": {
+  "position": "foreground right, three-quarter turned toward Hank",
+  "pose": "one hand holding a phone at chest height, other hand wiping the counter with a rag",
+  "expression": "eyes closed, wry smirk"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands (phone, rag); Hank: 2 hands (both resting on the bar); total 4 hands"
+ ],
+ "lighting": "warm amber bar pendants and back-bar glow, soft shadows, night"
+}

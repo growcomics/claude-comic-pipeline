@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "brood-mother": {
+  "position": "lower left, pinned under the falling column",
+  "pose": "face and claws visible under the beam, flailing",
+  "expression": "shock and pain"
+ },
+ "spatial_rules": [
+  "Brood Mother: 2 claws visible under the beam; no other characters"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Dust cloud diffuses the sunlight."
+}

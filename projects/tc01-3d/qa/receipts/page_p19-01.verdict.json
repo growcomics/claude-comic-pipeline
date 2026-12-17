@@ -1,0 +1,76 @@
+{
+ "job": "page:p19-01",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "86c06dae",
+ "winner_file": "_flow/page__p19-01__a21x9/86c06dae.jpg",
+ "winner_aspect": "21:9",
+ "ranked": [
+  {
+   "flow_id": "86c06dae",
+   "file": "page__p19-01__a21x9/86c06dae.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "57c46625",
+   "file": "page__p19-01__a21x9/57c46625.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "ebffeab4",
+   "file": "page__p19-01__a21x9/ebffeab4.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "fed1d1f4",
+   "file": "page__p19-01__a21x9/fed1d1f4.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "2edf505a",
+   "file": "page__p19-01/2edf505a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "3dff237d",
+   "file": "page__p19-01/3dff237d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "5409113b",
+   "file": "page__p19-01/5409113b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "fd74aca0",
+   "file": "page__p19-01/fd74aca0.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "ultrawide ruin with stairs and arch, rumbling debris [winner re-checked at full resolution: all hard gates pass]"
+}

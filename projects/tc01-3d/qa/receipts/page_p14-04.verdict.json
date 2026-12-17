@@ -1,0 +1,77 @@
+{
+ "job": "page:p14-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "1ed9a803",
+ "winner_file": "_flow/page__p14-04__a21x9/1ed9a803.jpg",
+ "winner_aspect": "21:9",
+ "ranked": [
+  {
+   "flow_id": "1ed9a803",
+   "file": "page__p14-04__a21x9/1ed9a803.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Horns, face alert, pebble on bodice, spider legs framing; bodice covers chest."
+  },
+  {
+   "flow_id": "befa0e73",
+   "file": "page__p14-04__a21x9/befa0e73.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Runner-up. Closest to chin/throat view, face aged, no legs."
+  },
+  {
+   "flow_id": "2a500f31",
+   "file": "page__p14-04__a21x9/2a500f31.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Strong snarl, pebble visible, no legs."
+  },
+  {
+   "flow_id": "e44be907",
+   "file": "page__p14-04__a21x9/e44be907.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Wider, pebble in air, face small."
+  },
+  {
+   "flow_id": "52b10e48",
+   "file": "page__p14-04/52b10e48.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, pebble on bodice and legs, good but less wide."
+  },
+  {
+   "flow_id": "681816eb",
+   "file": "page__p14-04/681816eb.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, face glaring, legs hands, pebble unclear."
+  },
+  {
+   "flow_id": "bd31ae22",
+   "file": "page__p14-04/bd31ae22.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, snarling grin, not still/alert."
+  },
+  {
+   "flow_id": "c19b9a44",
+   "file": "page__p14-04/c19b9a44.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, dark underlit, face obscured."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Ultra-wide low angle: horns, chin, pebble on bodice and spider legs flank the frame.",
+ "verified_fullres": true
+}

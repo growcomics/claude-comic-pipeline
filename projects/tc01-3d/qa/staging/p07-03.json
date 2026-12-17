@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "centre frame, crouched low in tall grass",
+  "pose": "crouched, hands on the grass, head tilted up toward the fight",
+  "expression": "wide-eyed, stunned"
+ },
+ "spatial_rules": [],
+ "lighting": "bright daylight with flickering burst light from off-frame"
+}

@@ -1,0 +1,77 @@
+{
+ "job": "page:p17-01",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "dd4c0668",
+ "winner_file": "_flow/page__p17-01__a2x3/dd4c0668.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "dd4c0668",
+   "file": "page__p17-01__a2x3/dd4c0668.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Nyx strapless full-coverage leotard; HUD panels blurry, no legible glyphs."
+  },
+  {
+   "flow_id": "1f6658f5",
+   "file": "page__p17-01/1f6658f5.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "38aad032",
+   "file": "page__p17-01/38aad032.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "7a168a02",
+   "file": "page__p17-01/7a168a02.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "dda86b7b",
+   "file": "page__p17-01/dda86b7b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "a182d6cf",
+   "file": "page__p17-01__a2x3/a182d6cf.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "e7ce1434",
+   "file": "page__p17-01__a2x3/e7ce1434.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "ff7e38dd",
+   "file": "page__p17-01__a2x3/ff7e38dd.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall full-body hero poses on the cliff. Nyx strapless full-coverage leotard; HUD panels blurry, no legible glyphs.",
+ "verified_fullres": true
+}

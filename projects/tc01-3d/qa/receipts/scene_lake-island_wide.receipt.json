@@ -1,0 +1,17 @@
+{
+ "job": "scene:lake-island:wide",
+ "kind": "scene",
+ "prompt_sha": "9db4dd8030f8a92e988da7dd4fe00080713777ce25e3ab851e53405821dc02dc",
+ "attach": [
+  "source/panels/p10-01-nolines.jpg",
+  "source/panels/p10-03-nolines.jpg",
+  "source/panels/p08-01-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

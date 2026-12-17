@@ -1,0 +1,42 @@
+{
+ "job": "sheet:regular-face",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "b26bb68f",
+ "winner_file": "_flow/sheet__regular-face/b26bb68f.jpg",
+ "ranked": [
+  {
+   "flow_id": "b26bb68f",
+   "file": "_flow/sheet__regular-face/b26bb68f.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bald, grey-white goatee, heavy face, white tank, calm neutral"
+  },
+  {
+   "flow_id": "3aa45d2e",
+   "file": "_flow/sheet__regular-face/3aa45d2e.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, scowling brows"
+  },
+  {
+   "flow_id": "05b7d346",
+   "file": "_flow/sheet__regular-face/05b7d346.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, scowl"
+  },
+  {
+   "flow_id": "b880eab4",
+   "file": "_flow/sheet__regular-face/b880eab4.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, tank dirty, head slightly turned"
+  }
+ ],
+ "tags": [
+  "face",
+  "photoreal"
+ ],
+ "notes_main": "All pass; all stern, winner calmest."
+}

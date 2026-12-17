@@ -1,0 +1,15 @@
+{
+ "job": "scene:rustys-int:medium",
+ "kind": "scene",
+ "prompt_sha": "ee8090f1b93cf8a2edc8ee106ce276deb9737cdacd9205dd261e92fd3eb2b8db",
+ "attach": [
+  "PARENT PLATE rustys-int:wide (references/locations/rustys-int/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

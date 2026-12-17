@@ -1,0 +1,2425 @@
+{
+ "panels": [
+  {
+   "id": "p01-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Grassy mountain meadow, daytime, twin suns, floating rocks",
+   "characters": "Tess",
+   "camera": "Splash, extreme low angle looking up (worm's-eye) from grass level, Tess MS-to-WS, looking up and to her right",
+   "action": "Tess stands tall over the camera, gazing up at the sky with parted lips, hands loose at her sides, a faint huge silhouette in the clouds behind her, two bright suns, pebbles floating, blurred grass in foreground.",
+   "wardrobe_changes": "Debut. Black fitted short-sleeve tee, blue high-waist jeans, black belt with silver buckle, brown hair in loose bun. Visibly more muscular/curvy build (forearms, biceps) than at start of story - this cover shows her grown state.",
+   "dialogue": [
+    {
+     "speaker": "TITLE",
+     "text": "THE CULL"
+    },
+    {
+     "speaker": "CREDIT",
+     "text": "Art by Boogie / Story by Growgetter / GrowGetterComics.com"
+    }
+   ],
+   "sfx": "none",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p02-01",
+   "box": [
+    0.018,
+    0.012,
+    0.982,
+    0.3
+   ],
+   "location": "Exterior of Rusty's Tap bar, city street, night",
+   "characters": "none",
+   "camera": "WS establishing, low angle, down the sidewalk toward the storefront",
+   "action": "Warmly lit bar facade with glowing yellow windows and a neon-style 'Rusty's Tap' sign; dark city skyline at left.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [],
+   "sfx": "none",
+   "content_flag": "none"
+  },
+  {
+   "id": "p02-02",
+   "box": [
+    0.018,
+    0.308,
+    0.982,
+    0.614
+   ],
+   "location": "Interior of Rusty's Tap, bar counter, night",
+   "characters": "Tess (bartender), Hank, bald bearded man in white tank top",
+   "camera": "MS/MLS, across the bar from customer side, TV at left",
+   "action": "Tess pulls a beer from the tap with a smile while two regulars sit at the bar. A TV on the wall shows a blonde woman in a pink bikini posing on a yacht. Hank asks about it.",
+   "wardrobe_changes": "Tess (introduction as bartender): black tee, green waist apron, jeans, hair in bun. Hank: white trucker cap, ginger beard, red plaid vest over white tee. Bald man: white tank, gray goatee.",
+   "dialogue": [
+    {
+     "speaker": "TV",
+     "text": "LEVEL UP YOUR LIFE."
+    },
+    {
+     "speaker": "Hank",
+     "text": "Hey Tess, isn't that your old buddy Sloane on the TV?"
+    },
+    {
+     "speaker": "Bald man",
+     "text": "Damn! She looks like a million bucks!"
+    }
+   ],
+   "sfx": "PSHHH...",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p02-03",
+   "box": [
+    0.018,
+    0.621,
+    0.495,
+    0.986
+   ],
+   "location": "Rusty's Tap bar counter, night",
+   "characters": "Hank, Tess",
+   "camera": "MS two-shot, Hank left behind tap, Tess right in foreground",
+   "action": "Hank grins, leaning on the bar beside a full beer. Tess, eyes closed with a smirk, wipes/looks at a phone in hand while telling them last call.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Didn't you two used to be joined at the hip?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "That was a long time ago, Hank... Last call, guys!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p02-04",
+   "box": [
+    0.508,
+    0.621,
+    0.982,
+    0.986
+   ],
+   "location": "Rusty's Tap, night",
+   "characters": "Hank (back), bald man (back), TV commercial presenter",
+   "camera": "MS over-the-shoulder from behind the two men toward a wall TV",
+   "action": "Tess has just switched the TV off/changed it (a 'CALL NOW' infomercial with a blue-haired woman in glasses and pink blouse shows). Both men throw up their arms in protest, facing away from camera.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Aw, come on Tess, we were watching that!"
+    }
+   ],
+   "sfx": "CLICK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-01",
+   "box": [
+    0.021,
+    0.014,
+    0.979,
+    0.413
+   ],
+   "location": "Rainy city street beside a wall, industrial skyline, 2:40 AM",
+   "characters": "Tess",
+   "camera": "WS profile, side-on tracking, Tess walking left to right",
+   "action": "Tess trudges through the rain, hood up, carrying her balled-up green apron, looking up at the sky; thought bubble.",
+   "wardrobe_changes": "Wearing purple hoodie (hood up) over black tee, blue jeans, white/red New Balance-style sneakers; green apron in hand.",
+   "dialogue": [
+    {
+     "speaker": "CAPTION",
+     "text": "2:40 A.M."
+    },
+    {
+     "speaker": "Tess (thought)",
+     "text": "Another night, another forty bucks in tips..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-02",
+   "box": [
+    0.014,
+    0.417,
+    0.462,
+    0.99
+   ],
+   "location": "Apartment door / hallway, night",
+   "characters": "Tess",
+   "camera": "MCU-MS from behind-side, over her shoulder at door; tall vertical panel",
+   "action": "Tess, hood still up, pulls an EVICTION NOTICE hanger from her door handle, aghast, apron still in the other hand.",
+   "wardrobe_changes": "same hoodie, hood up",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OH COME ON! THIRTY DAYS?!?"
+    },
+    {
+     "speaker": "HANGER",
+     "text": "EVICTION NOTICE"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-03",
+   "box": [
+    0.462,
+    0.423,
+    0.979,
+    0.689
+   ],
+   "location": "Tess's small living room/apartment, night",
+   "characters": "Tess",
+   "camera": "MS high-ish angle from the left of the TV looking back toward the couch",
+   "action": "Tess sits on a red couch with a game controller; the TV shows a 'GG' logo and 'CONTINUE? SAVE FILE: 11 YEARS AGO'. Two cans of beer and a bag of chips on the coffee table; framed photos on the TV stand; her purple hoodie draped on the couch arm.",
+   "wardrobe_changes": "Hoodie off; black tee, blue jeans, hair in bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Well hello, old friend... Let's see if I still remember how to play you."
+    },
+    {
+     "speaker": "TV",
+     "text": "CONTINUE? SAVE FILE: 11 YEARS AGO"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-04",
+   "box": [
+    0.462,
+    0.703,
+    0.979,
+    0.981
+   ],
+   "location": "Tess's living room, shelf, night",
+   "characters": "Tess and Sloane (in photo)",
+   "camera": "CU of framed photos on TV stand, slightly tilted",
+   "action": "Framed selfie of young Tess and blonde Sloane laughing; Sloane's face is scribbled over with white marker and red handwriting 'L.A. or bust!' A second photo beside it shows a blonde woman in red bikini top (Sloane).",
+   "wardrobe_changes": "Young Tess in blue sweater, hair loose.",
+   "dialogue": [
+    {
+     "speaker": "PHOTO WRITING",
+     "text": "L.A. or bust!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-01",
+   "box": [
+    0.023,
+    0.011,
+    0.976,
+    0.318
+   ],
+   "location": "Tess's living room, night",
+   "characters": "Tess",
+   "camera": "MS, over Tess's shoulder (she is at right edge) looking at a widescreen TV, slightly Dutch",
+   "action": "Tess plays a game; the screen shows a blonde fighter in a glowing blast over green hills, glitching. The photos, envelope and beer cans sit on the stand/table.",
+   "wardrobe_changes": "Black tee, bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Huh? Don't you dare crash on me..."
+    }
+   ],
+   "sfx": "KRZZZT",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-02",
+   "box": [
+    0.014,
+    0.318,
+    0.425,
+    0.648
+   ],
+   "location": "Living room, night",
+   "characters": "none (TV screen only)",
+   "camera": "CU on the TV screen, straight on",
+   "action": "Screen turns blank white with a HUD pop-up addressing her by name.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CONTESTANT LOCATED: TESS ROURKE - HUMAN (RARE)"
+    }
+   ],
+   "sfx": "THWUP!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-03",
+   "box": [
+    0.44,
+    0.318,
+    0.986,
+    0.648
+   ],
+   "location": "Living room, night",
+   "characters": "Tess",
+   "camera": "MCU, Tess at right in profile facing a TV screen at left",
+   "action": "Tess, holding a beer can, stares at the screen; frost/static creeps over the screen.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "What the... how does it know my name?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "THE CULL WELCOMES YOU"
+    }
+   ],
+   "sfx": "THWUP!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-04",
+   "box": [
+    0.023,
+    0.648,
+    0.976,
+    0.987
+   ],
+   "location": "Living room, overexposed white flash",
+   "characters": "none (empty room)",
+   "camera": "WS, high angle into the corner of the room, washed out in white",
+   "action": "Tess has vanished in a flash of light; a can hangs in mid-air, the controller and a can sit on the table, her purple hoodie lies on the couch.",
+   "wardrobe_changes": "Tess absent.",
+   "dialogue": [
+    {
+     "speaker": "Tess (off-panel)",
+     "text": "WHAAA...!?!"
+    }
+   ],
+   "sfx": "FWOOSH!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p05-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Open sky above a floating-islands world (Floor 1), daytime",
+   "characters": "Tess",
+   "camera": "Full-page splash, high-angle from above looking down on Tess, who tumbles head-down, arms flailing",
+   "action": "Tess free-falls through the sky past floating green islands, a crystal-ice island, water and light beams; a yellow 'Global Broadcast' banner at bottom.",
+   "wardrobe_changes": "Black tee, blue jeans, white/red sneakers; hair coming loose from bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "AAAAAAAHHHHH!!! WHAT IS HAPPENING?!?\""
+    },
+    {
+     "speaker": "CAPTION",
+     "text": "GLOBAL BROADCAST: WELCOME TO THE CULL. CYCLE 9,412. CONTESTANTS: 1,204,889. FLOOR 1 OF 100"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-01",
+   "box": [
+    0.032,
+    0.029,
+    0.971,
+    0.359
+   ],
+   "location": "Grassy hillside, Floor 1, day",
+   "characters": "Tess",
+   "camera": "MS/WS high angle, Tess face-down in grass, legs up",
+   "action": "Tess crash-lands face-first on the hill, wincing and holding her nose. A HUD tutorial pop-up hovers.",
+   "wardrobe_changes": "Black tee, jeans, sneakers.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TUTORIAL: YOU HAVE A HUD. TRY BLINKING TWICE."
+    },
+    {
+     "speaker": "Tess",
+     "text": "Ow... ow ow ow..."
+    }
+   ],
+   "sfx": "THUD!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-02",
+   "box": [
+    0.012,
+    0.32,
+    0.574,
+    0.994
+   ],
+   "location": "Grassy hillside, day",
+   "characters": "Tess",
+   "camera": "MS from behind Tess's right shoulder, low, tilted frame",
+   "action": "Tess sits in the grass, reaching toward a floating blue HUD stat screen.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Tess Rourke... that's me! It's like one of those game menus... but it's floating in the AIR!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRAGILE) / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIGOR 1 / ODDS OF SURVIVING FLOOR 1: 0.04%"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-03",
+   "box": [
+    0.563,
+    0.339,
+    0.986,
+    0.674
+   ],
+   "location": "Grassy hillside, day",
+   "characters": "Tess",
+   "camera": "CU, from behind the translucent HUD so the text is mirrored",
+   "action": "Tess pokes the hovering HUD panel, eyes wide with shock.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "And I can touch it?!? This is crazy..."
+    },
+    {
+     "speaker": "HUD (mirrored)",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRA... / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIG... / ODDS OF SURVIVING FLOOR 1: 0..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-04",
+   "box": [
+    0.52,
+    0.657,
+    0.986,
+    0.987
+   ],
+   "location": "Outdoors, blue sky",
+   "characters": "Tess",
+   "camera": "CU face and hand, slightly low",
+   "action": "Tess presses her palm to her forehead, grimacing in disbelief.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Point zero four percent?!? Either I'm dead, or I hit my head REALLY hard..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-01",
+   "box": [
+    0.026,
+    0.019,
+    0.973,
+    0.268
+   ],
+   "location": "Rocky grassy clearing among ruins, Floor 1, day",
+   "characters": "Tess, Crystalback, Drifter",
+   "camera": "WS, from behind and above Tess at lower right; two creatures face off in the distance",
+   "action": "Crystalback (blue crystalline humanoid) and Drifter (red lizard-man with loincloth) square off; Tess crouches and watches from the grass. Floating HUD name/level plates above each.",
+   "wardrobe_changes": "Tess unchanged.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CRYSTALBACK \u2022 LV 9"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE \u2022 LV 1"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-02",
+   "box": [
+    0.014,
+    0.269,
+    0.709,
+    0.704
+   ],
+   "location": "Same clearing, action burst",
+   "characters": "Crystalback, Drifter",
+   "camera": "CU action, dynamic angle, slanted panel",
+   "action": "Crystalback punches Drifter in the chest with a huge crystal fist and a debris burst; XP number floats.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Crystalback",
+     "text": "Weak! Too weak! Who's next?!?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+40 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6 (empty red bar)"
+    }
+   ],
+   "sfx": "THOOM!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-03",
+   "box": [
+    0.541,
+    0.269,
+    0.983,
+    0.704
+   ],
+   "location": "Grass clearing",
+   "characters": "Tess",
+   "camera": "MCU low, slanted panel; Tess crouching, looking up",
+   "action": "Tess, crouched in grass, stares wide-eyed at the fight.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Holy shit... those numbers went right INTO him! I can actually SEE the experience points!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-04",
+   "box": [
+    0.026,
+    0.704,
+    0.973,
+    0.979
+   ],
+   "location": "Wide valley with lake and floating islands, stormy sky, day",
+   "characters": "Tess (tiny), giant armored robot silhouette",
+   "camera": "EWS, Tess tiny in lower left foreground, giant humanoid robot far right",
+   "action": "HUD countdown shows 71:59:58 and a stairwell 41 miles away; a colossal mech with horns stomps in the distance.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "71:59:58 / STAIRWELL \u2192 41 MI"
+    },
+    {
+     "speaker": "Tess",
+     "text": "FORTY-ONE MILES?!? OH COME ON!!!"
+    }
+   ],
+   "sfx": "TAGUUM",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-01",
+   "box": [
+    0.027,
+    0.014,
+    0.417,
+    0.298
+   ],
+   "location": "Cliffside lakeshore, night with two crescent moons",
+   "characters": "none",
+   "camera": "WS landscape",
+   "action": "Calm lake with distant mountains under two crescent moons; red mushrooms in the grass.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-02",
+   "box": [
+    0.417,
+    0.014,
+    0.992,
+    0.312
+   ],
+   "location": "Red rock cliff face, night/dusk",
+   "characters": "Tess",
+   "camera": "MS, side-on from slightly above",
+   "action": "Tess edges sideways along the cliff, arms spread against the rock.",
+   "wardrobe_changes": "none",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-03",
+   "box": [
+    0.014,
+    0.295,
+    0.44,
+    0.981
+   ],
+   "location": "Rocky outcrop, grass",
+   "characters": "Hollow (pale monster)",
+   "camera": "Tall vertical panel, low angle on monster",
+   "action": "A hunched pale Hollow with a toothed circular mouth where its face should be creeps from behind a rock; HUD plate shows it hostile.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 HOSTILE"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-04",
+   "box": [
+    0.441,
+    0.312,
+    0.977,
+    0.631
+   ],
+   "location": "Green-tinted background (alarm state)",
+   "characters": "Tess",
+   "camera": "MCU, three-quarter back view, looking over her shoulder",
+   "action": "Tess glances behind her as a red warning HUD pops up.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOSTILE BEHIND YOU"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Behind me...? Oh no..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-05",
+   "box": [
+    0.431,
+    0.639,
+    0.979,
+    0.991
+   ],
+   "location": "Grassy hillside by red cliffs",
+   "characters": "Tess, Hollow",
+   "camera": "MLS, Tess running toward camera, Hollow chasing behind",
+   "action": "Tess sprints away in terror with the Hollow loping on all fours behind.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "NOPE NOPE NOPE! SOMEBODY HELP ME!!!"
+    }
+   ],
+   "sfx": "SKRRT / SKRRT",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-01",
+   "box": [
+    0.032,
+    0.027,
+    0.552,
+    0.664
+   ],
+   "location": "Forest-edge meadow, day",
+   "characters": "Tess, Hollow",
+   "camera": "Tall panel, high angle on Hollow looming over a downed Tess",
+   "action": "The Hollow pins Tess on her back in the grass, claws on her shirt, mouth open; her HP bar is nearly empty.",
+   "wardrobe_changes": "Black tee slightly clawed/torn at the shoulder.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "GET OFF ME, YOU UGLY... THING!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HP (nearly empty bar)"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-02",
+   "box": [
+    0.538,
+    0.019,
+    0.977,
+    0.238
+   ],
+   "location": "Grass",
+   "characters": "Tess (hand only)",
+   "camera": "ECU on hand",
+   "action": "Her hand gropes through the grass and closes on a blue-gray rock.",
+   "wardrobe_changes": "none",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-03",
+   "box": [
+    0.538,
+    0.244,
+    0.977,
+    0.675
+   ],
+   "location": "Grass",
+   "characters": "Tess, Hollow",
+   "camera": "CU, close action",
+   "action": "Tess smashes the rock into the Hollow's toothed maw; damage numbers pop.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "DIE! DIE! DIE!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-6  -6  -19 CRIT!"
+    }
+   ],
+   "sfx": "THWACK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-04",
+   "box": [
+    0.012,
+    0.671,
+    0.988,
+    0.989
+   ],
+   "location": "Meadow by mountains, day",
+   "characters": "Tess, dead Hollow",
+   "camera": "WS from low ground, dead Hollow's arm foreground, Tess standing at right",
+   "action": "Tess stands over the dead Hollow holding a green-slimed rock, breathing hard.",
+   "wardrobe_changes": "Black tee torn along neckline.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 DEAD"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+30 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL UP! \u2022 4 STAT POINTS"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Did I... did I just kill it? Those numbers went INTO me... I feel... stronger..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-01",
+   "box": [
+    0.021,
+    0.021,
+    0.683,
+    0.203
+   ],
+   "location": "Lake with island, dusk, tower of light",
+   "characters": "none",
+   "camera": "WS landscape",
+   "action": "A distant island with ruins and a column of light in the middle of a lake.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TRAIT UNLOCKED: KEEN SIGHHT (PASSIVE)"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-02",
+   "box": [
+    0.685,
+    0.018,
+    0.991,
+    0.207
+   ],
+   "location": "Green-lit backdrop",
+   "characters": "Tess",
+   "camera": "CU face",
+   "action": "Tess narrows her eyes, now pale blue.",
+   "wardrobe_changes": "Eyes pale blue; keen-sight trait.",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-03",
+   "box": [
+    0.021,
+    0.219,
+    0.683,
+    0.401
+   ],
+   "location": "Lake island with ruins, dusk",
+   "characters": "Red-hooded figure",
+   "camera": "WS, foreground red-cloaked figure watching at right",
+   "action": "Ruined temple and stairs on the island; a red hooded figure with a gold bracelet watches from the right.",
+   "wardrobe_changes": "new character",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-04",
+   "box": [
+    0.685,
+    0.216,
+    0.991,
+    0.403
+   ],
+   "location": "Green backdrop",
+   "characters": "Tess",
+   "camera": "CU face",
+   "action": "Tess grimaces/grins in amazement.",
+   "wardrobe_changes": "Eyes pale blue.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Whoa... everything's so SHARP! I can see every crack in those ruins... and they're MILES away!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-05",
+   "box": [
+    0.027,
+    0.408,
+    0.392,
+    0.985
+   ],
+   "location": "Grass field, beam of light",
+   "characters": "Tess",
+   "camera": "Tall panel, low angle on enormous sword",
+   "action": "A giant spiked bone cleaver rises in a beam of light; Tess stares.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "A loot drop! But MIGHT 8?!? I've only got 1! I can barely lift this stupid thing!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIRES MIGHT 8 / YOUR MIGHT: 1 / PENALTY: -80% ACCURACY"
+    }
+   ],
+   "sfx": "SHHMM",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-06",
+   "box": [
+    0.404,
+    0.408,
+    0.971,
+    0.729
+   ],
+   "location": "Green-lit backdrop",
+   "characters": "Tess",
+   "camera": "MS back view, to the left of a HUD menu",
+   "action": "Tess taps MIGHT on the menu to allocate stat points.",
+   "wardrobe_changes": "Larger sword at hip.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Skills... Blessings... Shard slots? Why is all this stuff blurry?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Fine. If MIGHT makes you stronger, then everything goes into MIGHT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MENU TESS ROURKE \u00b7 LV 3"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MIGHT 1 \u2192 5"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-07",
+   "box": [
+    0.404,
+    0.738,
+    0.971,
+    0.985
+   ],
+   "location": "Orange backdrop",
+   "characters": "Tess",
+   "camera": "MS low angle, Tess holding the cleaver on her shoulder",
+   "action": "Tess hoists the cleaver and flexes her newly bigger right arm.",
+   "wardrobe_changes": "Visibly more muscular arms; black tee tighter over bust and shoulders.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Oh! OH! My arms are getting bigger! I can actually lift it now! Well... sort of..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p11-01",
+   "box": [
+    0.017,
+    0.011,
+    0.491,
+    0.479
+   ],
+   "location": "Rocky ground, orange action",
+   "characters": "Tess, Hollow",
+   "camera": "MS from low angle, Tess mid-swing with the cleaver, Hollow looming",
+   "action": "Tess swings the cleaver wildly; it slices a Hollow's arm and green goo flies.",
+   "wardrobe_changes": "Arms very muscular; sword now larger.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Ha! I totally meant to do that!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+8 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-24"
+    }
+   ],
+   "sfx": "SWING",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-02",
+   "box": [
+    0.508,
+    0.011,
+    0.98,
+    0.479
+   ],
+   "location": "Rocky ground",
+   "characters": "Tess, Hollow",
+   "camera": "MS, front-high",
+   "action": "Tess slams the cleaver into the ground; rubble and a hurt Hollow behind.",
+   "wardrobe_changes": "Arms muscular.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OWWW! YOU LITTLE BASTARD!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-3"
+    }
+   ],
+   "sfx": "SHUNK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-03",
+   "box": [
+    0.017,
+    0.487,
+    0.491,
+    0.981
+   ],
+   "location": "Rocky ground",
+   "characters": "Tess, two Hollows",
+   "camera": "MS from behind, wide cleaver arc through two Hollows",
+   "action": "Tess slices two Hollows at once.",
+   "wardrobe_changes": "Arms bigger, shirt tight.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Two at once! Take THAT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 4 \u00b7 MIGHT +2"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+16 XP"
+    }
+   ],
+   "sfx": "SHHKK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-04",
+   "box": [
+    0.508,
+    0.487,
+    0.98,
+    0.981
+   ],
+   "location": "Black/orange backdrop",
+   "characters": "Tess",
+   "camera": "MCU, Tess flexes her bicep",
+   "action": "Tess grins, flexing a huge bicep, shirt tearing at shoulders and stretching over a larger bust.",
+   "wardrobe_changes": "Level 5: much larger arms; black tee tearing.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 5"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Level five! Look at these arms! I could get used to this!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+ 3 MUSCLE STRENGTH"
+    }
+   ],
+   "sfx": "TEAR / TEAR",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p12-01",
+   "box": [
+    0.013,
+    0.007,
+    0.985,
+    0.324
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime (seen from cliff above)",
+   "characters": [
+    "Brood Mother",
+    "Tess (tiny, top right)"
+   ],
+   "camera": "WS/EWS high angle looking down the canyon; Brood Mother faces camera, stairs at lower left, Tess tiny kneeling on ledge top right",
+   "action": "A vast spider-bodied boss squats on a nest of pale eggs and webbing in front of a ruined stone arch, guarding the stairwell that descends at lower left. Tess watches from a cliff ledge.",
+   "wardrobe_changes": "Tess: Black tee (torn at sleeves/shoulder), blue jeans, belt, white sneakers; already visibly muscular arms (muscle-growth begun on earlier pages). Brood Mother: giant black spider body with red-spotted chitin; humanoid upper torso pale pink, topless with red chitin plates over nipples, horned head with white hair.",
+   "dialogue": [
+    {
+     "speaker": "Tess (thought)",
+     "text": "There's the stairs... and THAT is sitting right on top of them..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "BROOD MOTHER \u2022 LV 15 \u2022 FLOOR BOSS"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "nudity",
+   "notes": "Boss is a topless monster-woman (breasts visible, red chitin shell over nipples)."
+  },
+  {
+   "id": "p12-02",
+   "box": [
+    0.003,
+    0.326,
+    0.998,
+    0.549
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Thul Khan",
+    "Kae'lic",
+    "Krom",
+    "silhouetted horned warrior",
+    "green-clad armored warrior (edge)"
+   ],
+   "camera": "MS dynamic low angle, slanted panel, warriors charge toward camera/left-to-right",
+   "action": "Four warriors charge at the boss: Kae'lic raises a blue lightsaber, Krom swings an axe, Thul Khan thrusts a huge gold scimitar and shouts the battle cry.",
+   "wardrobe_changes": "Thul Khan: silver armor, horned gold-trimmed helm, glowing yellow eyes, gold scimitar. Kae'lic: purple skin, black open cloak, gold wrist band, red monocle, blue lightsaber. Krom: red-skinned muscular, leather cross harness, axe.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "THUL KHAN \u2022 LV 10"
+    },
+    {
+     "speaker": "HUD",
+     "text": "KAE'LIC \u2022 LV 8"
+    },
+    {
+     "speaker": "HUD",
+     "text": "KROM \u2022 LV 9"
+    },
+    {
+     "speaker": "Thul Khan",
+     "text": "BROTHERS! THE STAIRWELL IS OURS! CHARGE!\""
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": "Trailing quote mark after CHARGE! is in the art."
+  },
+  {
+   "id": "p12-03",
+   "box": [
+    0.003,
+    0.553,
+    0.998,
+    0.786
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother",
+    "Thul Khan",
+    "Kae'lic",
+    "Krom"
+   ],
+   "camera": "MCU chaotic dutch angle from behind boss; boss center",
+   "action": "The boss rears and spits a burst of green acid into the charging warriors; a boulder crushes Kae'lic, severed arms/legs fly and Thul Khan screams as acid melts his armor. Cartoon gore (dismembered limbs, acid).",
+   "wardrobe_changes": "Warriors maimed; boss black chitin with red spots.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "BROOD MOTHER \u2022 LV 15 \u2022 FLOOR BOSS"
+    },
+    {
+     "speaker": "Thul Khan",
+     "text": "AAAGGGHHH!!!"
+    }
+   ],
+   "sfx": [
+    "SPLURCH!",
+    "SWUNK!",
+    "CRUSH!",
+    "PSSHH",
+    "PSSHH"
+   ],
+   "content_flag": "none",
+   "notes": "Violence: dismembered limbs, acid. No sexual content."
+  },
+  {
+   "id": "p12-04",
+   "box": [
+    0.003,
+    0.79,
+    0.998,
+    0.997
+   ],
+   "location": "Floor 1 grassy cliff-top plateau, daytime",
+   "characters": [
+    "Tess"
+   ],
+   "camera": "MS high angle, Tess crawling prone toward camera on grass cliff edge, wide-eyed",
+   "action": "Tess has dropped flat on the grass, horrified by what she saw.",
+   "wardrobe_changes": "Black tee (torn at sleeves/shoulder), blue jeans, belt, white sneakers; already visibly muscular arms (muscle-growth begun on earlier pages). Black tee torn at sleeve edges, bulging forearms/biceps.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "If THEY couldn't beat it, what chance do I have?!? I am so dead..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "HUD 05:12:44"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Tight clothing on muscular woman."
+  },
+  {
+   "id": "p13-01",
+   "box": [
+    0.021,
+    0.014,
+    0.98,
+    0.217
+   ],
+   "location": "Floor 1 grassy cliff-top plateau, daytime (stylized black void with green halftone)",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "CU profile; Tess facing right, Nyx's chin/mouth intruding at right edge",
+   "action": "Tess is startled by Nyx whispering at her side.",
+   "wardrobe_changes": "Black tee (torn at sleeves/shoulder), blue jeans, belt, white sneakers; already visibly muscular arms (muscle-growth begun on earlier pages).",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Hey... you're not thinking of fighting that thing too, are you?",
+     "note": "dashed/whisper balloon"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p13-02",
+   "box": [
+    0.0,
+    0.22,
+    1.0,
+    0.665
+   ],
+   "location": "Floor 1 grassy cliff-top plateau, daytime",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MS low angle; Nyx prone on elbows center-right facing camera-left, Tess's head foreground left (from behind/profile)",
+   "action": "Both women scream in shock as they notice each other.",
+   "wardrobe_changes": "Nyx: first appearance on these pages - purple-skinned, white bob, pointed ears, black strapless leotard, white-gloved fingers.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "NYX \u2022 VELLARI \u2022 LV 3"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "AAAAAAAHHH!!!"
+    },
+    {
+     "speaker": "Tess",
+     "text": "AAAAAAAHHH!!!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Nyx's strapless leotard shows deep cleavage."
+  },
+  {
+   "id": "p13-03",
+   "box": [
+    0.021,
+    0.668,
+    0.415,
+    0.991
+   ],
+   "location": "Floor 1 grassy cliff-top plateau, daytime (black background)",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "CU two-shot; Tess left foreground profile, Nyx right, finger to lips",
+   "action": "Nyx shushes Tess and introduces herself; Tess gives her name.",
+   "wardrobe_changes": "Same.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Shhh! It'll hear us! I'm Nyx. What's your name?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Tess... Tess Rourke. Where did YOU come from?!?"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p13-04",
+   "box": [
+    0.432,
+    0.668,
+    0.98,
+    0.991
+   ],
+   "location": "Floor 1 grassy cliff-top plateau, daytime",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "MS two-shot, both prone on grass, Tess left, Nyx right laughing",
+   "action": "They swap origins: Nyx was waiting tables on Vellar; Tess was tending bar. Nyx laughs and teases her.",
+   "wardrobe_changes": "Tess's tee has a torn hole at chest/side showing skin.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "A planet called Vellar. I was waiting tables when I got zapped here."
+    },
+    {
+     "speaker": "Tess",
+     "text": "No way! I was tending bar when it got me!"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "Ha! Well Tess, that makes us practically sisters! Except I'm the pretty one."
+    },
+    {
+     "speaker": "Tess",
+     "text": "Hey!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Tear in Tess's shirt exposes some side-breast skin; Nyx cleavage."
+  },
+  {
+   "id": "p14-01",
+   "box": [
+    0.011,
+    0.007,
+    0.983,
+    0.305
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother",
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "WS; boss at left under ruined stone arch with eggs, Tess pointing at right crouched on a ledge, Nyx kneeling small foreground",
+   "action": "Tess points out that a fallen column above the boss could be toppled onto her. The boss, pink and topless, cradles an egg.",
+   "wardrobe_changes": "Black tee (torn at sleeves/shoulder), blue jeans, belt, white sneakers; already visibly muscular arms (muscle-growth begun on earlier pages).",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Nyx, look at that column! If we knock it over, it'll land right on top of her!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "nudity",
+   "notes": "Boss topless (bare breasts) in distance."
+  },
+  {
+   "id": "p14-02",
+   "box": [
+    0.006,
+    0.315,
+    0.429,
+    0.699
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime (pink radial burst background)",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MCU; Nyx facing camera center-right, Tess's shoulder foreground left, Tess's hand gesturing foreground",
+   "action": "Nyx protests, clutching her strapless top; Tess points at the bonus popup.",
+   "wardrobe_changes": "Nyx's strapless top slipping, held with both hands. HUD box overlaps her torso.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Are you crazy, Tess?!? That thing just ate ten guys!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HUD ENVIRONMENTAL KILL BONUS: x3 XP"
+    },
+    {
+     "speaker": "Tess",
+     "text": "See? Bonus XP! The game WANTS us to do it!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Nyx covering chest with arms."
+  },
+  {
+   "id": "p14-03",
+   "box": [
+    0.443,
+    0.315,
+    0.983,
+    0.699
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime canyon ledge",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MLS; both on narrow ledge by red rock wall, facing left/Nyx camera-right of Tess",
+   "action": "Nyx reluctantly agrees; Tess tells her to watch her step. Loose pebbles skitter down.",
+   "wardrobe_changes": "Nyx full outfit: black strapless leotard, thigh-high black boots, purple thighs bare. Tess: black tee, blue jeans, belt, white sneakers.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Okay, okay... but if I die, I'm blaming you, Tess Rourke."
+    },
+    {
+     "speaker": "Tess",
+     "text": "Deal. Just watch your step..."
+    }
+   ],
+   "sfx": [
+    "TIK!",
+    "TIK!"
+   ],
+   "content_flag": "suggestive",
+   "notes": "Nyx in high-cut leotard and boots."
+  },
+  {
+   "id": "p14-04",
+   "box": [
+    0.011,
+    0.701,
+    0.983,
+    0.991
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime below the column",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "Extreme low angle CU from below on boss's chin/throat; horns frame; pebble falls toward chest",
+   "action": "A tiny pebble drops on the boss's chest, alerting her.",
+   "wardrobe_changes": "Boss pale-pink skin, horned, bare chest at bottom of frame with black chitin plates.",
+   "dialogue": [
+    {
+     "speaker": "Nyx (off-panel, likely)",
+     "text": "Oops... uh oh..."
+    }
+   ],
+   "sfx": [
+    "TIK!"
+   ],
+   "content_flag": "nudity",
+   "notes": "Upper chest/cleavage of topless monster visible at frame bottom."
+  },
+  {
+   "id": "p15-01",
+   "box": [
+    0.025,
+    0.007,
+    0.976,
+    0.122
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "CU low profile of boss's horned head, mouth open",
+   "action": "Boss roars and spits a stream of green acid.",
+   "wardrobe_changes": "Fanged mouth, red tongue.",
+   "dialogue": [],
+   "sfx": [
+    "SPLURCH!"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p15-02",
+   "box": [
+    0.009,
+    0.129,
+    0.475,
+    0.494
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "MCU; Tess shouting center-right, Nyx's face edge foreground left",
+   "action": "Tess yells for Nyx to run as acid-webbed rocks crumble.",
+   "wardrobe_changes": "Tess: tee torn at shoulder seam, jeans, belt; muscular arms.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "RUN, NYX!!!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p15-03",
+   "box": [
+    0.491,
+    0.098,
+    0.976,
+    0.38
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime column ledge",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "MLS high angle; Tess lying at top right gripping Nyx's wrist, Nyx dangling below over eggs and webbing",
+   "action": "Nyx slips off the column and hangs by one hand; Tess holds on.",
+   "wardrobe_changes": "Nyx leotard, thigh-high boots; Tess torn tee.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "I'VE GOT YOU! HANG ON!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "NYX \u2022 LV 3 \u2022 HP (bar ~half)"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "TESS! DON'T LET GO!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p15-04",
+   "box": [
+    0.491,
+    0.382,
+    0.976,
+    0.491
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "CU low angle on giant black spider leg stabbing rock",
+   "action": "A spider leg crashes into the rock beside them.",
+   "wardrobe_changes": "",
+   "dialogue": [],
+   "sfx": [
+    "KRAGOOSH"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p15-05",
+   "box": [
+    0.025,
+    0.495,
+    0.976,
+    0.687
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "MS slightly low; boss rearing among boulders, front-facing",
+   "action": "Boss is tangled among rocks, arms raised, angry. Health bar nearly full.",
+   "wardrobe_changes": "Boss: pale-pink, topless with red chitin plates over nipples, horned.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "BROOD MOTHER \u2022 LV 15 \u2022 FLOOR BOSS"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "nudity",
+   "notes": "Topless monster; chitin plates over nipples."
+  },
+  {
+   "id": "p15-06",
+   "box": [
+    0.013,
+    0.697,
+    0.989,
+    0.996
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime under the column",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "Low-angle MCU; Nyx pushing at upper left (boots braced), Tess huge in foreground right, glutes toward camera",
+   "action": "Both strain against a stone column that will not budge.",
+   "wardrobe_changes": "Tess: noticeably larger - oversized biceps/shoulders, large glutes straining jeans, tee torn at shoulder. Growth stage 2.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "PUSH IT, NYX! PUSH!"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "I AM PUSHING! IT'S A COLUMN, TESS! IT DOESN'T MOVE!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Emphasis on Tess's glutes and muscles; Nyx cleavage."
+  },
+  {
+   "id": "p16-01",
+   "box": [
+    0.017,
+    0.007,
+    0.33,
+    0.421
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Nyx"
+   ],
+   "camera": "CU low angle on Nyx shouting, Tess's dark body blurred at top",
+   "action": "Nyx cries out that pushing isn't working.",
+   "wardrobe_changes": "Nyx cleavage in strapless leotard.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "IT'S NOT WORKING!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p16-02",
+   "box": [
+    0.344,
+    0.007,
+    0.655,
+    0.421
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Tess"
+   ],
+   "camera": "MCU low angle; Tess gritting teeth, grabbing the hilt of a glitching holographic cyan cleaver",
+   "action": "Tess summons a giant cleaver that materializes in pixelated shards.",
+   "wardrobe_changes": "Sleeve torn open, bicep and shoulder bare, jeans. Growth stage 2-3.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "We need a lever! I've got an idea...."
+    }
+   ],
+   "sfx": [
+    "SHHMM"
+   ],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p16-03",
+   "box": [
+    0.67,
+    0.007,
+    0.983,
+    0.421
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Tess",
+    "Nyx (hand at edge)"
+   ],
+   "camera": "MS from behind side; Tess heaving the cleaver under the column as a lever",
+   "action": "Tess wedges the giant cleaver beneath the column and heaves.",
+   "wardrobe_changes": "Black tee with one sleeve gone, jeans, sneakers; large biceps.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "COME ON... MOVE!!!"
+    }
+   ],
+   "sfx": [
+    "RUMBLE (large outline lettering)"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p16-04",
+   "box": [
+    0.0,
+    0.424,
+    1.0,
+    0.995
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "Dutch-angle low view up at the beam crashing down onto the boss's face",
+   "action": "The column topples and crushes the boss, dust and shards flying; her face and claws are visible under it.",
+   "wardrobe_changes": "",
+   "dialogue": [],
+   "sfx": [
+    "KRRAGOOOSSSHHH (read as printed: KRRAGOOSSSHHH)"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p16-05",
+   "box": [
+    0.76,
+    0.658,
+    0.95,
+    0.996
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime",
+   "characters": [
+    "Brood Mother"
+   ],
+   "camera": "Inset vertical CU of impact cloud",
+   "action": "Dust mushroom cloud with damage number.",
+   "wardrobe_changes": "",
+   "dialogue": [
+    {
+     "speaker": "Damage number",
+     "text": "-9,999"
+    }
+   ],
+   "sfx": [
+    "THOOM!"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p17-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Stylized sky/burst background with clouds",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "Full-page splash; low-ish angle full-body of both women side by side, Nyx left, Tess right",
+   "action": "Global broadcast announces the kill. Tess and Nyx level up; both bodies explode in muscle growth. Nyx flexes hands behind her head, smirking; Tess laughs, flexing fists with the cleaver at her side; clothes shred.",
+   "wardrobe_changes": "Tess GROWTH STAGE 3 (major): massive biceps/shoulders/thighs, black tee ripped and stretched over huge chest, sleeves shredded, jeans torn into tattered short-shorts with white pocket lining showing, belt remains. Nyx: now muscular with defined abs and arms, strapless leotard stretched, thigh-high boots torn at thigh/knee with holes.",
+   "dialogue": [
+    {
+     "speaker": "BROADCAST",
+     "text": "GLOBAL BROADCAST"
+    },
+    {
+     "speaker": "BROADCAST",
+     "text": "FLOOR BOSS SLAIN"
+    },
+    {
+     "speaker": "BROADCAST",
+     "text": "ENVIRONMENTAL KILL x3 / SHARED CREDIT"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+1,800 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+1,800 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS LV 5 \u2192 13 \u00b7 NYX LV 3 \u2192 12 / STAT POINTS AUTO-ALLOCATED"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "ME TOO! TESS, LOOK AT US!!!"
+    },
+    {
+     "speaker": "Tess",
+     "text": "OHHHHHH!!! I'M GROWING! I CAN FEEL IT!"
+    }
+   ],
+   "sfx": [
+    "BAAM! (x9, small, scattered)"
+   ],
+   "content_flag": "suggestive",
+   "notes": "Bodybuilder bodies, torn clothing (denim torn open exposing white fabric at hip), cleavage; no nudity."
+  },
+  {
+   "id": "p18-01",
+   "box": [
+    0.023,
+    0.014,
+    0.974,
+    0.374
+   ],
+   "location": "Open sky with clouds (aftermath), daytime",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MS two-shot; Nyx left hand on hip, Tess right gesturing, facing each other",
+   "action": "They admire each other's new bodies.",
+   "wardrobe_changes": "Nyx: muscular, hand on hip. Tess: sleeveless ripped black tee, denim cut-off shorts with frayed hem, belt, huge arms.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Tess... look at you! You're HUGE!"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Look at YOU, Nyx! Your legs are incredible!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p18-02",
+   "box": [
+    0.032,
+    0.393,
+    0.49,
+    0.962
+   ],
+   "location": "Black background with cyan halftone",
+   "characters": [
+    "Tess"
+   ],
+   "camera": "MCU/MS low-tight; Tess flexing a giant bicep toward camera, grinning",
+   "action": "Tess flexes and brags.",
+   "wardrobe_changes": "Sleeveless torn tee, denim shorts with white frayed pocket lining, giant biceps.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "HA! Look at these muscles! Nothing on this floor can touch me now!"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p18-03",
+   "box": [
+    0.523,
+    0.355,
+    0.962,
+    0.989
+   ],
+   "location": "Sky/cliff, blue light gradient",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "Tall panel; Nyx leaping across the upper half, Tess below facing camera holding the cleaver across her thighs",
+   "action": "Nyx jumps ten feet; Tess swings the spiked cleaver one-handed.",
+   "wardrobe_changes": "Tess: sleeveless tee, denim cutoff shorts; Cleaver: large black spiked greatsword (Hollowfang Cleaver). Nyx's boots/leotard.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "WHOA! Tess, I can jump ten feet in the air!"
+    },
+    {
+     "speaker": "Tess",
+     "text": "And now I can swing this thing with one hand! Let's go, Nyx!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIREMENT MET"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p19-01",
+   "box": [
+    0.021,
+    0.009,
+    0.974,
+    0.307
+   ],
+   "location": "Floor 1 purple rock canyon / stairwell lair, daytime (top of plateau, aerial)",
+   "characters": [],
+   "camera": "WS high angle; cracked purple plateau with stairwell revealed amid floating rocks",
+   "action": "The Floor 1 plateau shatters and floating rocks rise around the stairwell entrance.",
+   "wardrobe_changes": "",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "00:00:00"
+    }
+   ],
+   "sfx": [
+    "RUMBLE (large ghost outline lettering)"
+   ],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p19-02",
+   "box": [
+    0.006,
+    0.309,
+    0.189,
+    0.67
+   ],
+   "location": "Canyon, daytime",
+   "characters": [
+    "Green orc survivor"
+   ],
+   "camera": "MCU, slightly low angle; looks up",
+   "action": "A tusked green orc watches the sky.",
+   "wardrobe_changes": "Green skin, yellow eyes, tusks, red collar with spikes.",
+   "dialogue": [],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p19-03",
+   "box": [
+    0.197,
+    0.309,
+    0.396,
+    0.67
+   ],
+   "location": "Rocky ledge",
+   "characters": [
+    "Red tiefling woman"
+   ],
+   "camera": "High angle MS, looking up toward camera",
+   "action": "A red-skinned horned woman with black hair and spear looks up.",
+   "wardrobe_changes": "Red skin, black hair, curved horns, white shoulder plate armor, blue tunic, brown belt, spear.",
+   "dialogue": [],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p19-04",
+   "box": [
+    0.405,
+    0.309,
+    0.604,
+    0.67
+   ],
+   "location": "Sky",
+   "characters": [
+    "Blue-skinned fin-eared woman"
+   ],
+   "camera": "CU low angle; looks up",
+   "action": "A cyan-skinned woman with long white hair and fin-like ears looks upward.",
+   "wardrobe_changes": "Gold top, long white hair, green eyes.",
+   "dialogue": [],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Cleavage"
+  },
+  {
+   "id": "p19-05",
+   "box": [
+    0.614,
+    0.309,
+    0.982,
+    0.67
+   ],
+   "location": "Rocky canyon",
+   "characters": [
+    "Tess",
+    "Nyx"
+   ],
+   "camera": "MCU two-shot, both looking up",
+   "action": "Nyx asks what is happening up above.",
+   "wardrobe_changes": "Tess: sleeveless torn black tee, muscle build. Nyx: leotard with cleavage.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Tess... what's happening up there?"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": ""
+  },
+  {
+   "id": "p19-06",
+   "box": [
+    0.021,
+    0.671,
+    0.974,
+    0.981
+   ],
+   "location": "Sky with clouds and mountain peaks, sun",
+   "characters": [],
+   "camera": "WS sky shot with banner; two balloons from below frame",
+   "action": "Global broadcast announces Floor 1 completion stats; Tess and Nyx (offscreen) react.",
+   "wardrobe_changes": "",
+   "dialogue": [
+    {
+     "speaker": "BROADCAST",
+     "text": "GLOBAL BROADCAST"
+    },
+    {
+     "speaker": "BROADCAST",
+     "text": "FLOOR 1 COMPLETE"
+    },
+    {
+     "speaker": "BROADCAST",
+     "text": "ENTERED: 1,204,889 / DIED: 993,482 / SURVIVORS: 211,407"
+    },
+    {
+     "speaker": "Tess (off-panel, likely)",
+     "text": "Nine hundred thousand dead... in ONE day..."
+    },
+    {
+     "speaker": "Nyx (off-panel, likely)",
+     "text": "And somehow we're still alive..."
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": "Balloon speakers unclear (tails point below panel)."
+  },
+  {
+   "id": "p20-01",
+   "box": [
+    0.032,
+    0.017,
+    0.553,
+    0.469
+   ],
+   "location": "Cliff overlooking sky and mountains",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MWS from behind; both looking up at sky with HUD panel",
+   "action": "A stat screen shows Tess ranks near the bottom of survivors.",
+   "wardrobe_changes": "Nyx bare back/shoulders; Tess sleeveless torn tee.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "YOU VS SURVIVOR AVERAGE / TESS ROURKE \u00b7 LV 13 / MIGHT 9 / avg 21 / BULK 6 / avg 18 / GRACE 7 / avg 16 / VIGOR 5 / avg 19 / SURVIVOR RANK: 188,233 OF 211,407"
+    },
+    {
+     "speaker": "Tess",
+     "text": "What?!? That can't be right..."
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p20-02",
+   "box": [
+    0.556,
+    0.007,
+    0.98,
+    0.232
+   ],
+   "location": "Starry green teal background",
+   "characters": [
+    "Tess"
+   ],
+   "camera": "CU low-ish angle; Tess shouting upward",
+   "action": "Tess protests.",
+   "wardrobe_changes": "Torn black tee neckline.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "We killed a FLOOR BOSS, Nyx! And we're still at the bottom?!?"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p20-03",
+   "box": [
+    0.557,
+    0.25,
+    0.98,
+    0.474
+   ],
+   "location": "Starry green teal background",
+   "characters": [
+    "Nyx"
+   ],
+   "camera": "CU; Nyx looking up with wry smile",
+   "action": "Nyx jokes about being losers together.",
+   "wardrobe_changes": "Bare shoulders, white bob.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "NYX \u00b7 RANK 190,412"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "Rank 190,412... Well, at least we're losers together, right Tess?"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": ""
+  },
+  {
+   "id": "p20-04",
+   "box": [
+    0.023,
+    0.481,
+    0.98,
+    0.981
+   ],
+   "location": "Purple rock stairwell descending to next floor; starry cyan void",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "WS low angle; Nyx left, Tess right descending stairs toward camera",
+   "action": "They go down the stairs and decide to get stronger.",
+   "wardrobe_changes": "Nyx: leotard, thigh-high boots with torn holes at thighs, white gloves. Tess: sleeveless tee, denim cutoff shorts, belt with silver buckle, white sneakers, massive thighs and arms.",
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "...So what do we do now?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "We get stronger. A LOT stronger."
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Bodybuilder bodies in tight/short clothes."
+  },
+  {
+   "id": "p21-01",
+   "box": [
+    0.038,
+    0.017,
+    0.932,
+    0.647
+   ],
+   "location": "Sky background, broadcast screen",
+   "characters": [
+    "Nine survivor portrait cards"
+   ],
+   "camera": "Flat graphic board; 3x3 grid of golden portrait cards with scrambled/blurred stats",
+   "action": "Top-10 leaderboard shows portraits: pale white-haired woman, curly yellow-green elf, red horned woman, green woman with blue hair, twin cyan women, purple fin-eared woman, blonde woman lying in white sheets, glitched-face blonde with pixels, blue woman in white helmet.",
+   "wardrobe_changes": "",
+   "dialogue": [
+    {
+     "speaker": "BROADCAST",
+     "text": "GLOBAL BROADCAST"
+    },
+    {
+     "speaker": "BROADCAST",
+     "text": "FLOOR 1 \u00b7 TOP 10 SURVIVORS"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": "Card text/stats are blurred/redacted. Only 9 cards shown."
+  },
+  {
+   "id": "p21-02",
+   "box": [
+    0.0,
+    0.65,
+    1.0,
+    1.0
+   ],
+   "location": "Sky gradient",
+   "characters": [
+    "Nyx",
+    "Tess"
+   ],
+   "camera": "MCU low angle two-shot, Nyx left, Tess right, looking up; cut off at chest",
+   "action": "They react to the leaderboard.",
+   "wardrobe_changes": "Nyx: cleavage visible; Tess: sleeveless torn black tee, giant shoulders.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Number nine is a human... from EARTH?!?"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "Why is her name all scrambled?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "I don't know... but I don't like it..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "FLOOR 2 BEGINS IN 00:10:00"
+    },
+    {
+     "speaker": "CAPTION",
+     "text": "to be continued..."
+    }
+   ],
+   "sfx": [],
+   "content_flag": "suggestive",
+   "notes": "Speaker order of first/third balloons inferred from tails."
+  },
+  {
+   "id": "p22-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Faded background of Tess on grass",
+   "characters": [
+    "Tess"
+   ],
+   "camera": "Credits page with ghosted art of Tess leaning back in jeans and black tee",
+   "action": "Text credits over faded art.",
+   "wardrobe_changes": "",
+   "dialogue": [
+    {
+     "speaker": "CAPTION",
+     "text": "Art by Boogie / Story by Growgetter / Produced by GrowGetterComics.com / Colors by Little L., Shockoi, Iyun / Special thanks to: SuperCDR, Masu_Lavu, Alternate / Patreon Supporters: Justin Matthews, Ingburn, Orion, Flemming, Arcanis86, KamiiHantaa, Big J, jyq, snando, Niki, mando, Scott, Just Scott, Goingsomewhere, Mal, Bigmuscleslucy"
+    }
+   ],
+   "sfx": [],
+   "content_flag": "none",
+   "notes": "Credits - not a story panel; likely skip."
+  }
+ ],
+ "cast": [
+  {
+   "name": "Tess Rourke",
+   "age": "late 20s-30",
+   "hair": "medium brown, usually in a bun with loose bangs",
+   "build": "starts average, becomes muscular from pg 10",
+   "outfit": "black fitted tee, blue jeans, black belt; purple hoodie and red/white sneakers on pg 3-4",
+   "first_page": 1
+  },
+  {
+   "name": "Hank",
+   "age": "40s",
+   "hair": "ginger beard, white trucker cap",
+   "build": "stocky",
+   "outfit": "red plaid vest over white tee",
+   "first_page": 2
+  },
+  {
+   "name": "Bald bearded regular",
+   "age": "60s",
+   "hair": "bald, gray goatee",
+   "build": "heavy",
+   "outfit": "white tank top",
+   "first_page": 2
+  },
+  {
+   "name": "Sloane",
+   "age": "late 20s",
+   "hair": "blonde",
+   "build": "slim",
+   "outfit": "pink bikini (TV)",
+   "first_page": 2
+  },
+  {
+   "name": "Crystalback",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "large blue crystalline humanoid",
+   "outfit": "black tank and pants",
+   "first_page": 7
+  },
+  {
+   "name": "Drifter",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "red lizard-man",
+   "outfit": "loincloth, wrist bands",
+   "first_page": 7
+  },
+  {
+   "name": "Hollow",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "pale sandy lanky monster with circular toothed mouth",
+   "outfit": "none",
+   "first_page": 8
+  },
+  {
+   "name": "Red-hooded figure",
+   "age": "unknown",
+   "hair": "unseen",
+   "build": "unknown",
+   "outfit": "red hooded cloak, gold bracelet",
+   "first_page": 10
+  },
+  {
+   "name": "Giant robot",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "colossal horned mech",
+   "outfit": "armor",
+   "first_page": 7
+  },
+  {
+   "name": "Tess Rourke",
+   "age": "late 20s-early 30s",
+   "hair": "medium brown, in a bun with loose face-framing strands",
+   "skin": "tan/olive",
+   "build": "athletic-muscular at p12, growing larger through p15-16, then bodybuilder-huge after p17",
+   "outfits": [
+    "Black crew tee, blue jeans, belt with silver buckle, white sneakers (pre-growth; tee torn at sleeves)",
+    "After p17: black sleeveless tee with shredded edges, blue denim cut-off shorts with frayed white pocket lining, belt, white sneakers"
+   ],
+   "changes": "p12-13 muscular with ripped sleeves; p15 bigger shoulders/glutes; p16 huge biceps, sleeve torn; p17 explosive growth, jeans destroyed into cutoffs; p18-22 gigantic arms/thighs. HUD LV 5 -> 13. Wields Hollowfang Cleaver (huge black spiked greatsword).",
+   "profession": "bartender at Rusty's Tap (from page 2)"
+  },
+  {
+   "name": "Nyx",
+   "age": "mid 20s",
+   "hair": "short white bob with bangs",
+   "skin": "purple, pointed ears, pale blue eyes, Vellari",
+   "build": "curvy slim at start; athletic-muscular with abs after p17",
+   "outfits": [
+    "Black strapless leotard, black thigh-high boots/stockings, white fingerless gloves"
+   ],
+   "changes": "LV 3 -> 12 on p17; muscle gain; boots tear at thighs (holes) after p17.",
+   "profession": "waitress from planet Vellar"
+  },
+  {
+   "name": "Brood Mother",
+   "age": "n/a",
+   "hair": "long white hair, horned head",
+   "skin": "pale pink humanoid torso on black spider body",
+   "build": "giant spider with red-spotted chitin, topless woman torso with red plates over nipples; fangs",
+   "outfits": [],
+   "changes": "Killed on p16.",
+   "profession": "Floor 1 boss, LV 15"
+  },
+  {
+   "name": "Thul Khan",
+   "age": "n/a",
+   "hair": "helmeted",
+   "skin": "grey/dark face, yellow eyes",
+   "build": "large",
+   "outfits": [
+    "Silver armor, gold-trim horned helm, gold scimitar"
+   ],
+   "changes": "Killed p12",
+   "profession": "warrior LV 10"
+  },
+  {
+   "name": "Kae'lic",
+   "age": "n/a",
+   "hair": "bald/black",
+   "skin": "purple",
+   "build": "muscular",
+   "outfits": [
+    "Black open cloak, gold arm band, red monocle, blue lightsaber"
+   ],
+   "changes": "Killed p12",
+   "profession": "LV 8"
+  },
+  {
+   "name": "Krom",
+   "age": "n/a",
+   "hair": "n/a",
+   "skin": "red",
+   "build": "huge muscular orc/goblin-like",
+   "outfits": [
+    "Leather cross harness, axe"
+   ],
+   "changes": "Killed p12",
+   "profession": "LV 9"
+  },
+  {
+   "name": "Orc survivor (green)",
+   "age": "n/a",
+   "hair": "bald",
+   "skin": "green, tusks, yellow eyes",
+   "build": "large",
+   "outfits": [
+    "Red spiked collar"
+   ],
+   "changes": "",
+   "profession": "survivor"
+  },
+  {
+   "name": "Red tiefling woman",
+   "age": "adult",
+   "hair": "black",
+   "skin": "red, horns",
+   "build": "slim",
+   "outfits": [
+    "White pauldrons, blue tunic, spear"
+   ],
+   "changes": "",
+   "profession": "survivor"
+  },
+  {
+   "name": "Cyan fin-eared woman",
+   "age": "adult",
+   "hair": "long white",
+   "skin": "cyan, fin ears, green eyes",
+   "build": "curvy",
+   "outfits": [
+    "Gold top"
+   ],
+   "changes": "",
+   "profession": "survivor"
+  }
+ ],
+ "locations": [
+  "Rusty's Tap exterior (night)",
+  "Rusty's Tap interior",
+  "Tess's apartment hallway and living room",
+  "Floating-island sky",
+  "Floor 1 grassy hills",
+  "Red-rock cliffs",
+  "Lake island ruins",
+  {
+   "name": "Floor 1 cliff-top grass plateau",
+   "desc": "Green grass on a sheer cliff edge with white chalk drop, blue sky; daytime"
+  },
+  {
+   "name": "Brood Mother's lair / stairwell",
+   "desc": "Purple rocky canyon with ruined sand-stone arch and columns, egg clusters in white webbing, a stone staircase descending at lower left"
+  },
+  {
+   "name": "Canyon ledge",
+   "desc": "Narrow reddish-brown rock ledge beside purple boulders"
+  },
+  {
+   "name": "Floor 1 summit / sky",
+   "desc": "Cracked purple plateau with floating rocks; blue sky, sun, mountains"
+  },
+  {
+   "name": "Stairwell descent",
+   "desc": "Wide purple rock steps leading down into a starry cyan void"
+  }
+ ]
+}

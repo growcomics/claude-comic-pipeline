@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "center, upper body",
+  "pose": "one fist clamped on the cleaver hilt raised in front of her, other arm braced",
+  "expression": "gritted teeth, fierce idea"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands, one gripping the hilt, one braced; cleaver forming from cyan shards"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Cyan holographic glow lights her face from below."
+}

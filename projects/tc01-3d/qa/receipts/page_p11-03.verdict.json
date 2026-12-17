@@ -1,0 +1,77 @@
+{
+  "job": "page:p11-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "8070da8b",
+  "winner_file": "_flow/page__p11-03__a2x3/8070da8b.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "8070da8b",
+      "file": "_flow/page__p11-03__a2x3/8070da8b.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: from behind, big arc, two Hollows cut across the middle, goo spray"
+    },
+    {
+      "flow_id": "dbfb5da3",
+      "file": "_flow/page__p11-03__a2x3/dbfb5da3.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "e7482d9c",
+      "file": "_flow/page__p11-03__a2x3/e7482d9c.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "f481c3d0",
+      "file": "_flow/page__p11-03__a2x3/f481c3d0.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "185286c5",
+      "file": "_flow/page__p11-03/185286c5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "1e9f522e",
+      "file": "_flow/page__p11-03/1e9f522e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "b2267b58",
+      "file": "_flow/page__p11-03/b2267b58.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "e8a9f24e",
+      "file": "_flow/page__p11-03/e8a9f24e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tall back view gives the biggest arc and both Hollows visibly bisected either side; Tess back to camera.",
+  "verified_fullres": true
+}

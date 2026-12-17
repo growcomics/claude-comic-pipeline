@@ -1,0 +1,77 @@
+{
+ "job": "page:p08-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "0209de05",
+ "winner_file": "_flow/page__p08-02__a5x4/0209de05.jpg",
+ "winner_aspect": "5:4",
+ "ranked": [
+  {
+   "flow_id": "0209de05",
+   "file": "page__p08-02__a5x4/0209de05.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner: 5:4 shows full-body shuffle against cliff, face readable"
+  },
+  {
+   "flow_id": "31c2f580",
+   "file": "page__p08-02/31c2f580.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "a21419a2",
+   "file": "page__p08-02/a21419a2.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "fbc5dfa6",
+   "file": "page__p08-02/fbc5dfa6.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "fbf853bc",
+   "file": "page__p08-02/fbf853bc.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "5ac85b88",
+   "file": "page__p08-02__a5x4/5ac85b88.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "79bf4bea",
+   "file": "page__p08-02__a5x4/79bf4bea.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "9365bb20",
+   "file": "page__p08-02__a5x4/9365bb20.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tess back to red rock, arms spread, side-on look, floating islands/two suns; feet near lower edge but face and action clear.",
+ "verified_fullres": true
+}

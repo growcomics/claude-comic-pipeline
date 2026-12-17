@@ -1,0 +1,77 @@
+{
+ "job": "page:p10-07",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "04e4972e",
+ "winner_file": "_flow/page__p10-07__a3x2/04e4972e.jpg",
+ "winner_aspect": "3:2",
+ "ranked": [
+  {
+   "flow_id": "04e4972e",
+   "file": "_flow/page__p10-07__a3x2/04e4972e.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER: cleaver on shoulder, other arm flexed at hip like original, delighted grin, flat orange, arms near T1 build"
+  },
+  {
+   "flow_id": "4b6165c7",
+   "file": "_flow/page__p10-07__a3x2/4b6165c7.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "comic speed-line background, stylized"
+  },
+  {
+   "flow_id": "54d17c73",
+   "file": "_flow/page__p10-07__a3x2/54d17c73.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arm size noticeably above T1 turnaround (risk)"
+  },
+  {
+   "flow_id": "5e174506",
+   "file": "_flow/page__p10-07__a3x2/5e174506.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates"
+  },
+  {
+   "flow_id": "490292df",
+   "file": "_flow/page__p10-07/490292df.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates"
+  },
+  {
+   "flow_id": "5ffbb20d",
+   "file": "_flow/page__p10-07/5ffbb20d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates"
+  },
+  {
+   "flow_id": "7885ca4b",
+   "file": "_flow/page__p10-07/7885ca4b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates"
+  },
+  {
+   "flow_id": "eca9de18",
+   "file": "_flow/page__p10-07/eca9de18.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates"
+  }
+ ],
+ "tags": [],
+ "notes_main": "3:2 matches original pose (flexed arm at hip); biceps stay close to T1 turnaround. 16:9 takes use a double-bicep pose.",
+ "verified_fullres": true
+}

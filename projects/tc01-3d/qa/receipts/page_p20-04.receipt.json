@@ -1,0 +1,21 @@
+{
+ "job": "page:p20-04",
+ "kind": "page",
+ "prompt_sha": "4763e7779e2e7901b575872a8d4c6dc26dddfad60ea9c9b7fedc1fee3b6245e4",
+ "attach": [
+  "turnaround:nyx:turnaround_t1b",
+  "turnaround:tess:turnaround_t3",
+  "scene:lair-shattered:wide",
+  "layout:source/panels/p20-04-nolines.jpg",
+  "face:nyx"
+ ],
+ "aspect": "5:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

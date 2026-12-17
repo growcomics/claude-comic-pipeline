@@ -1,0 +1,18 @@
+{
+ "job": "sheet:tess-t0-bar",
+ "kind": "sheet",
+ "prompt_sha": "c71af8e30bd926de0e5f0c9be6848caa239f824e7cea8cfe2bd92914edcf9bef",
+ "attach": [
+  "references/characters/tess/face-card.jpg",
+  "references/characters/tess/turnaround-t0-plain.jpg",
+  "source/panels/p02-02-nolines.jpg",
+  "source/panels/p02-03-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "turnaround",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

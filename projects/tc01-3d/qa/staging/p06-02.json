@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "left foreground, seated in the grass, camera behind her right shoulder",
+  "pose": "seated, one hand reaching forward to the panel, other hand braced on the grass",
+  "expression": "amazed, curious"
+ },
+ "spatial_rules": [],
+ "lighting": "sunlit hillside with cyan panel glow on her hand"
+}

@@ -1,0 +1,17 @@
+{
+ "staging_type": "tension-block",
+ "tess": {
+  "position": "lower left, arm raised high and driving down",
+  "pose": "swinging the rock down onto its mouth, body twisting into the blow",
+  "expression": "furious, teeth bared"
+ },
+ "hollow": {
+  "position": "right, rearing back under the blow",
+  "pose": "head snapping back, claws flailing",
+  "expression": "pained, thrashing"
+ },
+ "spatial_rules": [
+  "Tess: 1 hand swinging the rock, 1 hand bracing on the ground; Hollow: 2 hands flailing; total 4 hands"
+ ],
+ "lighting": "bright daylight with high contrast and impact flashes"
+}

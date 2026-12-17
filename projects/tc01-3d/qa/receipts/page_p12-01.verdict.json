@@ -1,0 +1,81 @@
+{
+  "job": "page:p12-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "36397eb3",
+  "winner_file": "_flow/page__p12-01__a4x3/36397eb3.jpg",
+  "winner_aspect": "4:3",
+  "ranked": [
+    {
+      "flow_id": "36397eb3",
+      "file": "_flow/page__p12-01__a4x3/36397eb3.jpg",
+      "aspect": "4:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Steep high angle down canyon, boss cradling eggs before arch, Tess tiny top right kneeling"
+    },
+    {
+      "flow_id": "36536129",
+      "file": "_flow/page__p12-01__a4x3/36536129.jpg",
+      "aspect": "4:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Mirrored layout, bodice hard to read; passes"
+    },
+    {
+      "flow_id": "737fe9da",
+      "file": "_flow/page__p12-01__a4x3/737fe9da.jpg",
+      "aspect": "4:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Boss small, Tess large; passes"
+    },
+    {
+      "flow_id": "0ca1a77a",
+      "file": "_flow/page__p12-01/0ca1a77a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Boss small and distant; passes"
+    },
+    {
+      "flow_id": "1965bdec",
+      "file": "_flow/page__p12-01/1965bdec.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; Tess at edge"
+    },
+    {
+      "flow_id": "de99ccb9",
+      "file": "_flow/page__p12-01/de99ccb9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; Tess cropped at edge"
+    },
+    {
+      "flow_id": "f4e299f3",
+      "file": "_flow/page__p12-01/f4e299f3.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Good boss, less high angle"
+    },
+    {
+      "flow_id": "bf8116d2",
+      "file": "_flow/page__p12-01__a4x3/bf8116d2.jpg",
+      "aspect": "4:3",
+      "pass": false,
+      "blocking_defects": [
+        "off-brief giant boulder, Tess pushing it"
+      ],
+      "notes": "Huge foreground boulder dominates, Tess pushing rock; off-beat"
+    }
+  ],
+  "tags": [
+    "tall-ish-wins"
+  ],
+  "notes_main": "4:3 high angle reads as looking down into canyon.",
+  "verified_fullres": true
+}

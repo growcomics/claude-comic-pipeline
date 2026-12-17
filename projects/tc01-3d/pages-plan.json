@@ -1,0 +1,1088 @@
+{
+ "pages": [
+  {
+   "id": "p01-01",
+   "aspect": "2:3",
+   "camera": "extreme low-angle worm's-eye wide shot, 24mm, grass blades blurred in foreground \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "layout": "source/panels/p01-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p02-01",
+   "aspect": "21:9",
+   "camera": "wide establishing shot, low angle, 28mm, looking down the sidewalk toward the storefront \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p02-01-nolines.jpg"
+  },
+  {
+   "id": "p02-02",
+   "aspect": "16:9",
+   "camera": "medium shot, eye-level across the bar from the customer side, 35mm, TV at left",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "layout": "source/panels/p02-02-nolines.jpg"
+  },
+  {
+   "id": "p02-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p02-03",
+   "aspect": "4:5",
+   "camera": "medium two-shot, eye-level, 50mm, Tess foreground right, Hank background left \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "layout": "source/panels/p02-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p02-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p02-04",
+   "aspect": "4:5",
+   "camera": "medium over-the-shoulder shot from behind the two men, 35mm, toward a wall TV \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p02-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p03-01",
+   "aspect": "3:2",
+   "camera": "wide profile tracking shot, side-on, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_hoodie"
+   },
+   "props": [],
+   "layout": "source/panels/p03-01-nolines.jpg"
+  },
+  {
+   "id": "p03-02",
+   "aspect": "9:16",
+   "camera": "medium close-up from behind and beside, over her shoulder at the door, 50mm, tall framing \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_hoodie"
+   },
+   "props": [],
+   "layout": "source/panels/p03-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p03-03",
+   "aspect": "5:4",
+   "camera": "medium shot, high angle from beside the TV looking back toward the couch, 35mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "game-setup"
+   ],
+   "layout": "references/locations/apartment/cams/p03-03.png"
+  },
+  {
+   "id": "p03-04",
+   "aspect": "5:4",
+   "camera": "close-up, slightly tilted, 50mm, on framed photos on a TV stand \u2014 composed for a 5:4 frame",
+   "props": [
+    "photo"
+   ],
+   "layout": "source/panels/p03-04-nolines.jpg"
+  },
+  {
+   "id": "p04-01",
+   "aspect": "21:9",
+   "camera": "medium shot, over Tess's shoulder with her at the right edge, 35mm, slight Dutch tilt \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "game-setup"
+   ],
+   "layout": "source/panels/p04-01-nolines.jpg"
+  },
+  {
+   "id": "p04-02",
+   "aspect": "4:5",
+   "camera": "close-up straight on at the TV screen, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p04-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p04-03",
+   "aspect": "1:1",
+   "camera": "medium close-up, profile, 50mm, Tess at right facing a TV at left \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p04-03-nolines.jpg"
+  },
+  {
+   "id": "p04-04",
+   "aspect": "3:2",
+   "camera": "wide shot, high angle into the corner of the room, washed out in white, 24mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p04-04-nolines.jpg"
+  },
+  {
+   "id": "p05-01",
+   "aspect": "2:3",
+   "camera": "wide splash, high-angle from above looking down on her, 24mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p05-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p06-01",
+   "aspect": "3:2",
+   "camera": "medium-wide shot, high angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-01-nolines.jpg"
+  },
+  {
+   "id": "p06-02",
+   "aspect": "9:16",
+   "camera": "medium shot from behind her right shoulder, low angle, tilted frame, 35mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p06-03",
+   "aspect": "4:5",
+   "camera": "close-up from behind the translucent panel, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p06-04",
+   "aspect": "1:1",
+   "camera": "close-up on face and hand, slightly low angle, 50mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p06-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p07-01",
+   "aspect": "21:9",
+   "camera": "wide shot, from behind and above Tess at lower right, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-01-nolines.jpg"
+  },
+  {
+   "id": "p07-02",
+   "aspect": "1:1",
+   "camera": "close-up action shot, dynamic low angle, 35mm, slanted frame \u2014 composed for a 1:1 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-02-nolines.jpg"
+  },
+  {
+   "id": "p07-03",
+   "aspect": "2:3",
+   "camera": "medium close-up, low angle, slanted frame, 50mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p07-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p07-04",
+   "aspect": "16:9",
+   "camera": "extreme wide shot, 24mm, Tess tiny lower-left foreground",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-04-nolines.jpg"
+  },
+  {
+   "id": "p08-01",
+   "aspect": "4:5",
+   "camera": "wide establishing landscape, high-angle, 24mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p08-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p08-02",
+   "aspect": "5:4",
+   "camera": "medium shot, side-on slightly high angle, 50mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p08-02-nolines.jpg"
+  },
+  {
+   "id": "p08-03",
+   "aspect": "9:16",
+   "camera": "tall low-angle medium close-up on the monster, 28mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p08-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p08-04",
+   "aspect": "1:1",
+   "camera": "medium close-up, three-quarter back view over her shoulder, 50mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p08-04-nolines.jpg"
+  },
+  {
+   "id": "p08-05",
+   "aspect": "1:1",
+   "camera": "medium long shot, front-high, 35mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p08-05-nolines.jpg"
+  },
+  {
+   "id": "p09-01",
+   "aspect": "16:9",
+   "camera": "tall high-angle shot looking down, 28mm \u2014 recomposed for a 16:9 landscape frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p09-02",
+   "aspect": "16:9",
+   "camera": "extreme close-up on a hand, low angle, 85mm macro",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p09-02-nolines.jpg"
+  },
+  {
+   "id": "p09-03",
+   "aspect": "2:3",
+   "camera": "close-up, close action, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p09-04",
+   "aspect": "21:9",
+   "camera": "wide shot from low ground, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-04-nolines.jpg"
+  },
+  {
+   "id": "p10-01",
+   "aspect": "21:9",
+   "camera": "wide establishing landscape, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p10-01-nolines.jpg"
+  },
+  {
+   "id": "p10-02",
+   "aspect": "16:9",
+   "camera": "close-up on the face, 85mm",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p10-02-nolines.jpg"
+  },
+  {
+   "id": "p10-03",
+   "aspect": "21:9",
+   "camera": "wide shot, foreground figure at right, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p10-03-nolines.jpg"
+  },
+  {
+   "id": "p10-04",
+   "aspect": "1:1",
+   "camera": "close-up on the face, 85mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p10-04-nolines.jpg"
+  },
+  {
+   "id": "p10-05",
+   "aspect": "9:16",
+   "camera": "tall low-angle shot up at the sword, 24mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "cleaver",
+    "hud"
+   ],
+   "layout": "source/panels/p10-05-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p10-06",
+   "aspect": "5:4",
+   "camera": "medium shot from behind, 50mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud",
+    "cleaver"
+   ],
+   "layout": "source/panels/p10-06-nolines.jpg"
+  },
+  {
+   "id": "p10-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p10-07",
+   "aspect": "3:2",
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p10-07-nolines.jpg"
+  },
+  {
+   "id": "p11-01",
+   "aspect": "2:3",
+   "camera": "medium shot from a low angle, 28mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p11-02",
+   "aspect": "2:3",
+   "camera": "medium shot, front-high, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p11-03",
+   "aspect": "2:3",
+   "camera": "medium shot from behind, wide arc, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p11-04",
+   "aspect": "2:3",
+   "camera": "medium close-up, 50mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "source/panels/p11-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p12-01",
+   "aspect": "4:3",
+   "camera": "extreme wide high-angle looking down the canyon, 24mm \u2014 composed for a 4:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "references/locations/lair/cams/p12-01.png"
+  },
+  {
+   "id": "p12-02",
+   "aspect": "21:9",
+   "camera": "medium shot, dynamic low angle, slight slant, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "references/locations/lair/cams/p12-02.png"
+  },
+  {
+   "id": "p12-03",
+   "aspect": "3:2",
+   "camera": "medium close-up from behind the boss, chaotic dutch tilt, 28mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p12-03-nolines.jpg"
+  },
+  {
+   "id": "p12-04",
+   "aspect": "21:9",
+   "camera": "medium shot, high angle, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p12-04.png"
+  },
+  {
+   "id": "p13-01",
+   "aspect": "21:9",
+   "camera": "close-up profile, 85mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0"
+   },
+   "props": [],
+   "layout": "source/panels/p13-01-nolines.jpg"
+  },
+  {
+   "id": "p13-02",
+   "aspect": "3:2",
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p13-02.png"
+  },
+  {
+   "id": "p13-03",
+   "aspect": "4:5",
+   "camera": "close-up two-shot, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "source/panels/p13-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p13-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p13-04",
+   "aspect": "16:9",
+   "camera": "medium two-shot, high angle, 35mm",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p13-04.png"
+  },
+  {
+   "id": "p13-04b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p13-04c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p13-04d",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p14-01",
+   "aspect": "21:9",
+   "camera": "wide shot, slightly high angle, 28mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": []
+  },
+  {
+   "id": "p14-02",
+   "aspect": "3:4",
+   "camera": "medium close-up, 50mm \u2014 composed for a 3:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p14-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p14-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p14-03",
+   "aspect": "1:1",
+   "camera": "medium long shot, 35mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "source/panels/p14-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p14-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p14-04",
+   "aspect": "21:9",
+   "camera": "extreme low-angle close-up from below, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": []
+  },
+  {
+   "id": "p15-01",
+   "aspect": "21:9",
+   "camera": "low-angle close-up, 85mm, profile \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p15-01-nolines.jpg"
+  },
+  {
+   "id": "p15-02",
+   "aspect": "9:16",
+   "camera": "medium close-up, 35mm, slight low angle \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t2",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "references/locations/lair/cams/p15-02.png",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p15-03",
+   "aspect": "3:4",
+   "camera": "high-angle medium long shot, 28mm, looking down from above Tess \u2014 composed for a 3:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t2",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p15-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p15-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p15-04",
+   "aspect": "16:9",
+   "camera": "low-angle close-up, 24mm, looking up along the limb",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p15-04-nolines.jpg"
+  },
+  {
+   "id": "p15-05",
+   "aspect": "21:9",
+   "camera": "medium shot, slight low angle, 35mm, frontal \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "references/locations/lair/cams/p15-05.png"
+  },
+  {
+   "id": "p15-06",
+   "aspect": "3:2",
+   "camera": "low-angle medium close-up, 24mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t2",
+    "nyx": "turnaround_t0b"
+   },
+   "props": []
+  },
+  {
+   "id": "p15-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p16-01",
+   "aspect": "9:16",
+   "camera": "low-angle close-up, 50mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0"
+   },
+   "props": [],
+   "layout": "source/panels/p16-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p16-02",
+   "aspect": "9:16",
+   "camera": "medium close-up, low angle, 35mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t2"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p16-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p16-03",
+   "aspect": "9:16",
+   "camera": "medium shot from behind and side, 35mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t2",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p16-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p16-04",
+   "aspect": "5:4",
+   "camera": "Dutch-angle low wide shot, 20mm, looking up \u2014 composed for a 5:4 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "references/locations/lair/cams/p16-04.png"
+  },
+  {
+   "id": "p16-05",
+   "aspect": "9:16",
+   "camera": "close-up, vertical inset, 50mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p16-05-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p17-01",
+   "aspect": "2:3",
+   "camera": "low-angle full shot, 28mm, slight upward tilt \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [
+    "cleaver",
+    "hud"
+   ],
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p17-01b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p17-01c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p18-01",
+   "aspect": "16:9",
+   "camera": "medium two-shot, 35mm, eye level",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "layout": "source/panels/p18-01-nolines.jpg"
+  },
+  {
+   "id": "p18-01b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p18-02",
+   "aspect": "9:16",
+   "camera": "medium close-up, low and tight, 35mm, slightly toward camera \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "layout": "source/panels/p18-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p18-03",
+   "aspect": "9:16",
+   "camera": "tall frame, low-angle wide, 28mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [
+    "cleaver",
+    "hud"
+   ],
+   "layout": "source/panels/p18-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p18-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p19-01",
+   "aspect": "21:9",
+   "camera": "high-angle wide establishing shot, 24mm, looking down \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "references/locations/lair/cams/p19-01.png"
+  },
+  {
+   "id": "p19-02",
+   "aspect": "9:16",
+   "camera": "medium close-up, slightly low angle, 50mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p19-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p19-03",
+   "aspect": "9:16",
+   "camera": "high-angle medium shot, 35mm, looking up toward camera \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p19-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p19-04",
+   "aspect": "9:16",
+   "camera": "low-angle close-up, 50mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p19-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p19-05",
+   "aspect": "2:3",
+   "camera": "medium close-up two-shot, 35mm, eye level \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "layout": "source/panels/p19-05-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p19-06",
+   "aspect": "21:9",
+   "camera": "wide shot, 24mm, upward angle \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p19-06-nolines.jpg"
+  },
+  {
+   "id": "p19-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p19-06c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p20-01",
+   "aspect": "3:4",
+   "camera": "medium wide shot from behind, 35mm \u2014 composed for a 3:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p20-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p20-02",
+   "aspect": "5:4",
+   "camera": "close-up, slightly low angle, 50mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "layout": "source/panels/p20-02-nolines.jpg"
+  },
+  {
+   "id": "p20-03",
+   "aspect": "5:4",
+   "camera": "close-up, 50mm, eye level \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p20-03-nolines.jpg"
+  },
+  {
+   "id": "p20-04",
+   "aspect": "5:4",
+   "camera": "wide low-angle shot, 24mm, looking up the stairs \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "layout": "source/panels/p20-04-nolines.jpg"
+  },
+  {
+   "id": "p20-04b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p21-01",
+   "aspect": "1:1",
+   "camera": "flat graphic board, straight-on, 50mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p21-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  {
+   "id": "p21-02",
+   "aspect": "3:2",
+   "camera": "medium close-up two-shot, low angle, 35mm, cut at chest \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p21-02-nolines.jpg"
+  },
+  {
+   "id": "p21-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  {
+   "id": "p21-02c",
+   "aspect": "16:9",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  }
+ ]
+}

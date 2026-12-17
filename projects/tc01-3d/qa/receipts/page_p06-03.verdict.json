@@ -1,0 +1,77 @@
+{
+  "job": "page:p06-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "6a1d0cf1",
+  "winner_file": "_flow/page__p06-03__a4x5/6a1d0cf1.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "6a1d0cf1",
+      "file": "_flow/page__p06-03__a4x5/6a1d0cf1.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "clean face, finger on panel, shocked"
+    },
+    {
+      "flow_id": "07d80aac",
+      "file": "_flow/page__p06-03/07d80aac.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "HUD bar near face"
+    },
+    {
+      "flow_id": "1290ad2b",
+      "file": "_flow/page__p06-03/1290ad2b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good"
+    },
+    {
+      "flow_id": "8b8e9cc9",
+      "file": "_flow/page__p06-03/8b8e9cc9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "frame lines cross face"
+    },
+    {
+      "flow_id": "d00a44e1",
+      "file": "_flow/page__p06-03/d00a44e1.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "frame lines cross face"
+    },
+    {
+      "flow_id": "06362bb5",
+      "file": "_flow/page__p06-03__a4x5/06362bb5.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "HUD bar across eyes"
+    },
+    {
+      "flow_id": "ac450cc0",
+      "file": "_flow/page__p06-03__a4x5/ac450cc0.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "good"
+    },
+    {
+      "flow_id": "f1c881dd",
+      "file": "_flow/page__p06-03__a4x5/f1c881dd.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "frame lines near face"
+    }
+  ],
+  "tags": [],
+  "notes_main": "tight 4:5 shows shock face plus poke clearly",
+  "verified_fullres": true
+}

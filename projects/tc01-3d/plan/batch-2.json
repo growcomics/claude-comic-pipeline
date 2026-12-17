@@ -1,0 +1,1539 @@
+[
+ {
+  "panel_id": "p08-01",
+  "shot": {
+   "panel_id": "p08-01",
+   "characters": [],
+   "location": "lake-island",
+   "camera": "wide establishing landscape, high-angle, 24mm \u2014 composed for a 4:5 frame",
+   "action": "Night on a cliffside lakeshore: still lake, distant mountains under two crescent moons, red mushrooms in the grass in the foreground.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p07-04"
+   ],
+   "dialogue": [],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p08-01",
+   "aspect": "4:5",
+   "camera": "wide establishing landscape, high-angle, 24mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p08-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "lighting": "cool moonlight from two crescent moons, soft blue night ambience"
+  }
+ },
+ {
+  "panel_id": "p08-02",
+  "shot": {
+   "panel_id": "p08-02",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium shot, side-on slightly high angle, 50mm \u2014 composed for a 5:4 frame",
+   "action": "Tess edges sideways along a red rock cliff face at dusk, back flat to the rock, both arms spread out against it, feet shuffling one step at a time.",
+   "costume_state": "tess: black tee, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p08-02",
+   "aspect": "5:4",
+   "camera": "medium shot, side-on slightly high angle, 50mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p08-02-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "mid-frame, pressed against the cliff wall",
+    "pose": "side-on, back to rock, arms spread, shuffling sideways",
+    "expression": "tense, wary, eyes scanning ahead"
+   },
+   "lighting": "dusk light raking the red rock, cool blue fill"
+  }
+ },
+ {
+  "panel_id": "p08-03",
+  "shot": {
+   "panel_id": "p08-03",
+   "characters": [
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "tall low-angle medium close-up on the monster, 28mm \u2014 composed for a 9:16 frame",
+   "action": "A hunched pale Hollow creeps out from behind a boulder on a grassy outcrop, toothed circular maw first, leaning toward the viewer; a blank glowing red interface plate hovers beside it.",
+   "costume_state": "",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 HOSTILE"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p08-03",
+   "aspect": "9:16",
+   "camera": "tall low-angle medium close-up on the monster, 28mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p08-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "hollow": {
+    "position": "emerging from behind the rock, lower-right, close to camera",
+    "pose": "hunched, one clawed hand gripping the rock edge, creeping forward",
+    "expression": "predatory, mouth gaping"
+   },
+   "lighting": "dim dusk light, rim light on the rock edge, faint red glow from the interface plate"
+  }
+ },
+ {
+  "panel_id": "p08-04",
+  "shot": {
+   "panel_id": "p08-04",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "medium close-up, three-quarter back view over her shoulder, 50mm \u2014 composed for a 1:1 frame",
+   "action": "Against a flat green-tinted alarm backdrop, Tess glances back over her shoulder as a blank glowing red warning panel pops up beside her.",
+   "costume_state": "tess: black tee, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOSTILE BEHIND YOU"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Behind me...? Oh no..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p08-04",
+   "aspect": "1:1",
+   "camera": "medium close-up, three-quarter back view over her shoulder, 50mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p08-04-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre, body turned away from camera",
+    "pose": "three-quarter back, head turned over her shoulder",
+    "expression": "alarmed, eyes widening"
+   },
+   "lighting": "green-tinted flat lighting with a red glow from the warning panel"
+  }
+ },
+ {
+  "panel_id": "p08-05",
+  "shot": {
+   "panel_id": "p08-05",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium long shot, front-high, 35mm \u2014 composed for a 1:1 frame",
+   "action": "Tess sprints toward the camera along a grassy hillside beside red cliffs, arms pumping, mouth open yelling; the Hollow lopes after her on all fours with claws digging into the turf, kicking up dirt.",
+   "costume_state": "tess: black tee, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "NOPE NOPE NOPE! SOMEBODY HELP ME!!!"
+    }
+   ],
+   "sfx": "SKRRT / SKRRT",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p08-05",
+   "aspect": "1:1",
+   "camera": "medium long shot, front-high, 35mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p08-05-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "foreground, running toward camera",
+    "pose": "mid-stride sprint, arms pumping, leaning forward",
+    "expression": "terrified, shouting"
+   },
+   "hollow": {
+    "position": "background behind her, closing in diagonally",
+    "pose": "loping on all fours, head low",
+    "expression": "ravenous, maw open"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands pumping at her sides; Hollow: 2 hands clawing the ground; total 4 hands"
+   ],
+   "lighting": "late daylight on grass and red cliffs, long shadows"
+  }
+ },
+ {
+  "panel_id": "p09-01",
+  "shot": {
+   "panel_id": "p09-01",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "tall high-angle shot looking down, 28mm \u2014 recomposed for a 16:9 landscape frame",
+   "action": "At a forest-edge meadow, the Hollow looms over Tess and pins her on her back in the grass, claws gripping her shirt at the shoulder, its toothed maw open above her face; a blank glowing HP bar is nearly empty. Tess shoves back at it. Tess has exactly two arms and two hands. Any floating interface panel is completely blank: no letters, numbers or bar labels.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "GET OFF ME, YOU UGLY... THING!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HP (nearly empty bar)"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p09-01",
+   "aspect": "16:9",
+   "camera": "tall high-angle shot looking down, 28mm \u2014 recomposed for a 16:9 landscape frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "tess": {
+    "position": "lower frame, lying on her back in the grass",
+    "pose": "pinned, both hands pushing at the creature's chest, legs kicking",
+    "expression": "panicked, snarling in defiance"
+   },
+   "hollow": {
+    "position": "upper frame, kneeling over her, close to camera",
+    "pose": "hunched over her, both clawed hands pressing her shoulders",
+    "expression": "hungry, mouth wide"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands pushing the Hollow's chest; Hollow: 2 hands clawing her shoulders; total 4 hands"
+   ],
+   "lighting": "bright daylight through forest-edge shade"
+  }
+ },
+ {
+  "panel_id": "p09-02",
+  "shot": {
+   "panel_id": "p09-02",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "extreme close-up on a hand, low angle, 85mm macro",
+   "action": "Tess's hand gropes through the grass and closes around a blue-gray rock, fingers tightening on it.",
+   "costume_state": "tess: black tee, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p09-02",
+   "aspect": "16:9",
+   "camera": "extreme close-up on a hand, low angle, 85mm macro",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p09-02-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "hand only, centre frame, in the grass",
+    "pose": "fingers curling around the rock, knuckles tense",
+    "expression": "n/a, hand only"
+   },
+   "lighting": "harsh daylight, grass blades backlit"
+  }
+ },
+ {
+  "panel_id": "p09-03",
+  "shot": {
+   "panel_id": "p09-03",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "close-up, close action, 35mm \u2014 composed for a 2:3 frame",
+   "action": "Tess smashes a rock into the Hollow's toothed maw with a two-handed overhead swing; the creature recoils, teeth cracking, blank glowing damage-number popups burst around the impact.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "DIE! DIE! DIE!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-6  -6  -19 CRIT!"
+    }
+   ],
+   "sfx": "THWACK!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p09-03",
+   "aspect": "2:3",
+   "camera": "close-up, close action, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "tension-block",
+   "tess": {
+    "position": "lower left, arm raised high and driving down",
+    "pose": "swinging the rock down onto its mouth, body twisting into the blow",
+    "expression": "furious, teeth bared"
+   },
+   "hollow": {
+    "position": "right, rearing back under the blow",
+    "pose": "head snapping back, claws flailing",
+    "expression": "pained, thrashing"
+   },
+   "spatial_rules": [
+    "Tess: 1 hand swinging the rock, 1 hand bracing on the ground; Hollow: 2 hands flailing; total 4 hands"
+   ],
+   "lighting": "bright daylight with high contrast and impact flashes"
+  }
+ },
+ {
+  "panel_id": "p09-04",
+  "shot": {
+   "panel_id": "p09-04",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "wide shot from low ground, 24mm \u2014 composed for a 21:9 frame",
+   "action": "From low in the meadow, the dead Hollow's limp arm lies in the foreground while Tess stands over the body at right holding a green-slimed rock, chest heaving; blank glowing level-up panels hover nearby.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 DEAD"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+30 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL UP! \u2022 4 STAT POINTS"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Did I... did I just kill it? Those numbers went INTO me... I feel... stronger..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p09-04",
+   "aspect": "21:9",
+   "camera": "wide shot from low ground, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p09-04-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "tess": {
+    "position": "right midground, standing over the corpse",
+    "pose": "standing, shoulders heaving, rock held low in one hand",
+    "expression": "stunned, breathing hard"
+   },
+   "hollow": {
+    "position": "foreground, sprawled",
+    "pose": "lying dead, one arm stretched toward camera",
+    "expression": "lifeless"
+   },
+   "spatial_rules": [
+    "Tess: 1 hand holding the rock, 1 hand hanging; Hollow: 1 arm visible, limp; total 3 hands"
+   ],
+   "lighting": "clear daylight, mountains hazy in the distance"
+  }
+ },
+ {
+  "panel_id": "p10-01",
+  "shot": {
+   "panel_id": "p10-01",
+   "characters": [],
+   "location": "lake-island",
+   "camera": "wide establishing landscape, 35mm \u2014 composed for a 21:9 frame",
+   "action": "At dusk, a distant island in the middle of a lake holds ruins with a column of light rising from its centre; a blank glowing cyan interface panel floats at the top.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p07-04"
+   ],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TRAIT UNLOCKED: KEEN SIGHHT (PASSIVE)"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-01",
+   "aspect": "21:9",
+   "camera": "wide establishing landscape, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p10-01-nolines.jpg"
+  },
+  "staging": {
+   "lighting": "dusk sky, warm horizon glow, the column of light as a bright motivated source"
+  }
+ },
+ {
+  "panel_id": "p10-02",
+  "shot": {
+   "panel_id": "p10-02",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "close-up on the face, 85mm",
+   "action": "Against a flat green-lit backdrop, Tess narrows her eyes as she focuses on something far away.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-02",
+   "aspect": "16:9",
+   "camera": "close-up on the face, 85mm",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p10-02-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre frame",
+    "pose": "head level, gaze fixed into the distance",
+    "expression": "narrowed, focused eyes"
+   },
+   "lighting": "flat green backlight with soft front fill"
+  }
+ },
+ {
+  "panel_id": "p10-03",
+  "shot": {
+   "panel_id": "p10-03",
+   "characters": [],
+   "location": "lake-island",
+   "camera": "wide shot, foreground figure at right, 35mm \u2014 composed for a 21:9 frame",
+   "action": "A ruined temple and stairs stand on an island at dusk; in the right foreground a red-hooded figure with a gold bracelet stands still, watching the ruins.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p10-01"
+   ],
+   "dialogue": [],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-03",
+   "aspect": "21:9",
+   "camera": "wide shot, foreground figure at right, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p10-03-nolines.jpg"
+  },
+  "staging": {
+   "lighting": "dusk light on stone ruins, warm rim light on the hooded figure"
+  }
+ },
+ {
+  "panel_id": "p10-04",
+  "shot": {
+   "panel_id": "p10-04",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "close-up on the face, 85mm \u2014 composed for a 1:1 frame",
+   "action": "Against a flat green backdrop, Tess grimaces then grins in amazement, eyes wide as she stares into the distance.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Whoa... everything's so SHARP! I can see every crack in those ruins... and they're MILES away!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-04",
+   "aspect": "1:1",
+   "camera": "close-up on the face, 85mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p10-04-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre frame",
+    "pose": "head tilted slightly up, gazing far away",
+    "expression": "amazed, half grin"
+   },
+   "lighting": "flat green backlight with soft front fill"
+  }
+ },
+ {
+  "panel_id": "p10-05",
+  "shot": {
+   "panel_id": "p10-05",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "tall low-angle shot up at the sword, 24mm \u2014 composed for a 9:16 frame",
+   "action": "The spiked bone cleaver stands planted upright in a beam of light in the grass field, its hilt above Tess's head; Tess stares up at it. A blank glowing cyan interface panel floats beside it. Tess's height does NOT change.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "A loot drop! But MIGHT 8?!? I've only got 1! I can barely lift this stupid thing!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIRES MIGHT 8 / YOUR MIGHT: 1 / PENALTY: -80% ACCURACY"
+    }
+   ],
+   "sfx": "SHHMM",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-05",
+   "aspect": "9:16",
+   "camera": "tall low-angle shot up at the sword, 24mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "cleaver",
+    "hud"
+   ],
+   "layout": "source/panels/p10-05-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "tess": {
+    "position": "bottom of frame, small beside the sword",
+    "pose": "standing, head tilted up, one hand half raised",
+    "expression": "awestruck, then dismayed"
+   },
+   "lighting": "bright beam of light from above as the key light, soft daylight on grass"
+  }
+ },
+ {
+  "panel_id": "p10-06",
+  "shot": {
+   "panel_id": "p10-06",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "medium shot from behind, 50mm \u2014 composed for a 5:4 frame",
+   "action": "Against a flat green-lit backdrop, Tess stands at left seen from behind and taps a blank glowing cyan menu panel with one finger; a large cleaver rests at her hip.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Skills... Blessings... Shard slots? Why is all this stuff blurry?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MENU TESS ROURKE \u00b7 LV 3"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p10-06",
+   "aspect": "5:4",
+   "camera": "medium shot from behind, 50mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud",
+    "cleaver"
+   ],
+   "layout": "source/panels/p10-06-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "left of frame, back to camera",
+    "pose": "standing, one arm extended to tap the menu",
+    "expression": "determined, reading the panel"
+   },
+   "lighting": "green interface glow, soft cool fill"
+  }
+ },
+ {
+  "panel_id": "p10-07",
+  "shot": {
+   "panel_id": "p10-07",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "action": "Against a flat orange backdrop, Tess hoists the big cleaver onto her shoulder with one hand and flexes her other arm, testing the weight.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Oh! OH! My arms are getting bigger! I can actually lift it now! Well... sort of..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p10-07",
+   "aspect": "3:2",
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p10-07-nolines.jpg"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre frame, large in frame",
+    "pose": "one hand holding the cleaver on her shoulder, other arm flexed",
+    "expression": "delighted, surprised grin"
+   },
+   "lighting": "flat warm orange backlight with strong rim light"
+  }
+ },
+ {
+  "panel_id": "p11-01",
+  "shot": {
+   "panel_id": "p11-01",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium shot from a low angle, 28mm \u2014 composed for a 2:3 frame",
+   "action": "On rocky ground, Tess swings the cleaver wildly in a wide arc and slices through a Hollow's arm; green goo sprays. The Hollow looms over her.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Ha! I totally meant to do that!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+8 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-24"
+    }
+   ],
+   "sfx": "SWING",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p11-01",
+   "aspect": "2:3",
+   "camera": "medium shot from a low angle, 28mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "tension-block",
+   "tess": {
+    "position": "lower left, mid-swing",
+    "pose": "both hands on the cleaver hilt, torso twisting through the swing",
+    "expression": "wide-eyed, grinning"
+   },
+   "hollow": {
+    "position": "upper right, looming",
+    "pose": "severed arm flying, body recoiling",
+    "expression": "shrieking"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands on the cleaver; Hollow: 2 hands (one arm severed); total 4 hands"
+   ],
+   "lighting": "orange action glow with daylight on rocky ground"
+  }
+ },
+ {
+  "panel_id": "p11-02",
+  "shot": {
+   "panel_id": "p11-02",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium shot, front-high, 35mm \u2014 composed for a 2:3 frame",
+   "action": "Tess slams the cleaver into the rocky ground, shattering rubble that flies up; she grips her stinging hands while a hurt Hollow staggers behind her.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OWWW! YOU LITTLE BASTARD!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-3"
+    }
+   ],
+   "sfx": "SHUNK!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p11-02",
+   "aspect": "2:3",
+   "camera": "medium shot, front-high, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "foreground centre",
+    "pose": "cleaver buried in the ground, one hand shaking out",
+    "expression": "pained, angry"
+   },
+   "hollow": {
+    "position": "behind her, upper frame",
+    "pose": "staggering, clutching a wound",
+    "expression": "hurt, snarling"
+   },
+   "spatial_rules": [
+    "Tess: 1 hand on the cleaver hilt, 1 hand shaking out; Hollow: 2 hands clutching its body; total 4 hands"
+   ],
+   "lighting": "daylight with dust kicked up, warm orange tint"
+  }
+ },
+ {
+  "panel_id": "p11-03",
+  "shot": {
+   "panel_id": "p11-03",
+   "characters": [
+    "tess",
+    "hollow"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium shot from behind, wide arc, 35mm \u2014 composed for a 2:3 frame",
+   "action": "Seen from behind, Tess slices the cleaver in a wide arc through two Hollows at once, cutting both across the middle; goo sprays.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Two at once! Take THAT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 4 \u00b7 MIGHT +2"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+16 XP"
+    }
+   ],
+   "sfx": "SHHKK!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p11-03",
+   "aspect": "2:3",
+   "camera": "medium shot from behind, wide arc, 35mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "layout": "source/panels/p11-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "foreground, back to camera",
+    "pose": "both hands swinging the cleaver in a horizontal arc",
+    "expression": "triumphant, shouting"
+   },
+   "hollow": {
+    "position": "beyond her, one on each side of the arc",
+    "pose": "two Hollows lunging then cut in half",
+    "expression": "shrieking"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands on the cleaver; two Hollows: 4 hands raised and clawing; total 6 hands"
+   ],
+   "lighting": "daylight, orange action glow, goo flying"
+  }
+ },
+ {
+  "panel_id": "p11-04",
+  "shot": {
+   "panel_id": "p11-04",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "medium close-up, 50mm \u2014 composed for a 2:3 frame",
+   "action": "Against a black and orange backdrop, Tess grins and flexes a huge bicep, her shirt seams straining and splitting at the shoulders.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 5"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Level five! Look at these arms! I could get used to this!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+ 3 MUSCLE STRENGTH"
+    }
+   ],
+   "sfx": "TEAR / TEAR",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p11-04",
+   "aspect": "2:3",
+   "camera": "medium close-up, 50mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "source/panels/p11-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre frame",
+    "pose": "one arm flexed high, other hand on her hip",
+    "expression": "proud, delighted grin"
+   },
+   "lighting": "hard orange rim light on black"
+  }
+ },
+ {
+  "panel_id": "p12-01",
+  "shot": {
+   "panel_id": "p12-01",
+   "characters": [
+    "brood-mother",
+    "tess"
+   ],
+   "location": "lair",
+   "camera": "extreme wide high-angle looking down the canyon, 24mm \u2014 composed for a 4:3 frame",
+   "action": "Looking down a canyon from a cliff, an armoured spider-bodied boss squats on a nest of pale eggs and webbing before a ruined stone arch that guards a stairwell descending at lower left. Tess, tiny at top right, kneels on a ledge watching.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess (thought)",
+     "text": "There's the stairs... and THAT is sitting right on top of them..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "BROOD MOTHER \u2022 LV 15 \u2022 FLOOR BOSS"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "nudity"
+  },
+  "plan": {
+   "id": "p12-01",
+   "aspect": "4:3",
+   "camera": "extreme wide high-angle looking down the canyon, 24mm \u2014 composed for a 4:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "references/locations/lair/cams/p12-01.png"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "brood-mother": {
+    "position": "centre, in front of the arch",
+    "pose": "squatting on the nest, legs spread",
+    "expression": "watchful, brooding"
+   },
+   "tess": {
+    "position": "far top right on the cliff ledge, tiny",
+    "pose": "kneeling low, one hand on the rock",
+    "expression": "fearful, intent"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands on the ledge; Brood Mother: 2 hands cradling the eggs; total 4 hands"
+   ],
+   "lighting": "daylight in the purple rock canyon, long shadows, cool sky"
+  }
+ },
+ {
+  "panel_id": "p12-02",
+  "shot": {
+   "panel_id": "p12-02",
+   "characters": [
+    "warriors"
+   ],
+   "location": "lair",
+   "camera": "medium shot, dynamic low angle, slight slant, 24mm \u2014 composed for a 21:9 frame",
+   "action": "Exactly three warriors (Thul Khan, Kae'lic and Krom, as in the attached sheet; no one else) charge across the canyon floor toward an unseen boss off-frame: Kae'lic raises his blue energy blade high, Krom swings his double axe back, and Thul Khan in front thrusts his gold scimitar overhead, shouting a battle cry.",
+   "costume_state": "warriors: armour, cloak and harness as on reference",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "THUL KHAN \u2022 LV 10"
+    },
+    {
+     "speaker": "HUD",
+     "text": "KAE'LIC \u2022 LV 8"
+    },
+    {
+     "speaker": "HUD",
+     "text": "KROM \u2022 LV 9"
+    },
+    {
+     "speaker": "Thul Khan",
+     "text": "BROTHERS! THE STAIRWELL IS OURS! CHARGE!\""
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p12-02",
+   "aspect": "21:9",
+   "camera": "medium shot, dynamic low angle, slight slant, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "references/locations/lair/cams/p12-02.png"
+  },
+  "staging": {
+   "warriors": {
+    "position": "left to right across the canyon floor, charging",
+    "pose": "running, weapons raised, leader in the centre",
+    "expression": "fierce, shouting"
+   },
+   "lighting": "canyon daylight, hard sun glint on armour",
+   "spatial_rules": [
+    "Four warriors: 8 hands, each gripping or raising a weapon; total 8 hands"
+   ]
+  }
+ },
+ {
+  "panel_id": "p12-03",
+  "shot": {
+   "panel_id": "p12-03",
+   "characters": [
+    "brood-mother",
+    "warriors"
+   ],
+   "location": "lair",
+   "camera": "medium close-up from behind the boss, chaotic dutch tilt, 28mm \u2014 composed for a 3:2 frame",
+   "action": "The armoured boss rears and spits a burst of green acid into the charging warriors; a boulder slams down, debris flies and one warrior screams as acid eats his armour. Cartoon action violence, no gore detail.",
+   "costume_state": "warriors: armour as on reference",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "BROOD MOTHER \u2022 LV 15 \u2022 FLOOR BOSS"
+    },
+    {
+     "speaker": "Thul Khan",
+     "text": "AAAGGGHHH!!!"
+    }
+   ],
+   "sfx": "SPLURCH! SWUNK! CRUSH! PSSHH PSSHH",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p12-03",
+   "aspect": "3:2",
+   "camera": "medium close-up from behind the boss, chaotic dutch tilt, 28mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p12-03-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "brood-mother": {
+    "position": "foreground centre, seen from behind",
+    "pose": "rearing up, head thrown back, spitting",
+    "expression": "aggressive"
+   },
+   "warriors": {
+    "position": "beyond her, scattered",
+    "pose": "thrown back, weapons flying, one recoiling from acid",
+    "expression": "screaming"
+   },
+   "spatial_rules": [
+    "Brood Mother: 2 hands raised; warriors: 6 hands flailing; total 8 hands"
+   ],
+   "lighting": "canyon daylight, acid glow in vivid green"
+  }
+ },
+ {
+  "panel_id": "p12-04",
+  "shot": {
+   "panel_id": "p12-04",
+   "characters": [
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "medium shot, high angle, 35mm \u2014 composed for a 21:9 frame",
+   "action": "Back on the grassy cliff top, Tess has dropped flat and crawls on her belly toward the camera along the edge, staring back in horror at what she saw.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "If THEY couldn't beat it, what chance do I have?!? I am so dead..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "HUD 05:12:44"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p12-04",
+   "aspect": "21:9",
+   "camera": "medium shot, high angle, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p12-04.png"
+  },
+  "staging": {
+   "tess": {
+    "position": "centre, lying prone on the cliff edge",
+    "pose": "crawling on elbows toward the camera",
+    "expression": "wide-eyed, horrified"
+   },
+   "lighting": "sunlit grass plateau, clear daylight"
+  }
+ },
+ {
+  "panel_id": "p13-01",
+  "shot": {
+   "panel_id": "p13-01",
+   "characters": [
+    "tess",
+    "nyx"
+   ],
+   "location": "plateau",
+   "camera": "close-up profile, 85mm \u2014 composed for a 21:9 frame",
+   "action": "Tess starts, startled, as Nyx whispers right beside her; Nyx's chin and mouth intrude at the right frame edge.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Hey... you're not thinking of fighting that thing too, are you?",
+     "note": "dashed/whisper balloon"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p13-01",
+   "aspect": "21:9",
+   "camera": "close-up profile, 85mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0"
+   },
+   "props": [],
+   "layout": "source/panels/p13-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "tess": {
+    "position": "left of frame, profile facing right",
+    "pose": "head jerking toward the voice",
+    "expression": "startled"
+   },
+   "nyx": {
+    "position": "right edge, only chin and mouth in frame",
+    "pose": "leaning in close to whisper",
+    "expression": "conspiratorial"
+   },
+   "spatial_rules": [
+    "Tess: 0 hands visible; Nyx: 0 hands visible; total 0 hands"
+   ],
+   "lighting": "daylight grass plateau, soft shadow"
+  }
+ },
+ {
+  "panel_id": "p13-02",
+  "shot": {
+   "panel_id": "p13-02",
+   "characters": [
+    "nyx",
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "action": "Nyx lies prone on her elbows at centre-right looking toward camera-left as Tess's head, seen from behind in the left foreground, whips round; both scream in shock at each other.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "NYX \u2022 VELLARI \u2022 LV 3"
+    },
+    {
+     "speaker": "Nyx",
+     "text": "AAAAAAAHHH!!!"
+    },
+    {
+     "speaker": "Tess",
+     "text": "AAAAAAAHHH!!!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p13-02",
+   "aspect": "3:2",
+   "camera": "medium shot, low angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p13-02.png"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "nyx": {
+    "position": "centre right, prone on the grass",
+    "pose": "propped on elbows, head turned to Tess",
+    "expression": "shrieking in shock"
+   },
+   "tess": {
+    "position": "left foreground, partly cut off, seen from behind",
+    "pose": "head jerking back toward Nyx",
+    "expression": "shrieking in shock"
+   },
+   "spatial_rules": [
+    "Nyx: 2 hands on the grass; Tess: 2 hands on the grass; total 4 hands"
+   ],
+   "lighting": "daylight on the plateau"
+  }
+ },
+ {
+  "panel_id": "p13-03",
+  "shot": {
+   "panel_id": "p13-03",
+   "characters": [
+    "nyx",
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "close-up two-shot, 50mm \u2014 composed for a 4:5 frame",
+   "action": "Nyx puts a finger to her lips to shush Tess and introduces herself; Tess, startled, whispers her own name back.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Shhh! It'll hear us! I'm Nyx. What's your name?"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p13-03",
+   "aspect": "4:5",
+   "camera": "close-up two-shot, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "source/panels/p13-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "tension-block",
+   "tess": {
+    "position": "left foreground, in profile",
+    "pose": "head turned toward Nyx",
+    "expression": "startled, whispering"
+   },
+   "nyx": {
+    "position": "right, close",
+    "pose": "one finger raised to her lips",
+    "expression": "urgent, shushing"
+   },
+   "spatial_rules": [
+    "Nyx: 1 hand to her lips, 1 hand on the grass; Tess: 2 hands on the grass; total 4 hands"
+   ],
+   "lighting": "daylight, soft"
+  }
+ },
+ {
+  "panel_id": "p13-04",
+  "shot": {
+   "panel_id": "p13-04",
+   "characters": [
+    "tess",
+    "nyx"
+   ],
+   "location": "plateau",
+   "camera": "medium two-shot, high angle, 35mm",
+   "action": "Both lie prone on the grass, Tess at left and Nyx at right, trading stories; Nyx laughs and teases Tess, who protests. Nyx wears her one-piece black strapless leotard exactly as in her turnaround: it covers her whole torso, stomach, hips and buttocks with no bare midriff.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers; torn hole at the side of the tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "A planet called Vellar. I was waiting tables when I got zapped here."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p13-04",
+   "aspect": "16:9",
+   "camera": "medium two-shot, high angle, 35mm",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "references/locations/plateau/cams/p13-04.png"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "left, prone on elbows, angled toward Nyx",
+    "pose": "propped up, head turned to Nyx",
+    "expression": "indignant, half smiling"
+   },
+   "nyx": {
+    "position": "right, prone, angled toward Tess",
+    "pose": "chin on her hand, laughing",
+    "expression": "teasing, laughing"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands on the grass; Nyx: 1 hand under her chin, 1 on the grass; total 4 hands"
+   ],
+   "lighting": "sunlit plateau, clear daylight"
+  }
+ },
+ {
+  "panel_id": "p14-01",
+  "shot": {
+   "panel_id": "p14-01",
+   "characters": [
+    "brood-mother",
+    "tess",
+    "nyx"
+   ],
+   "location": "lair",
+   "camera": "wide shot, slightly high angle, 28mm \u2014 composed for a 21:9 frame",
+   "action": "The armoured boss sits at left under a ruined arch among eggs, cradling one. At right Tess crouches on a ledge and points at a fallen column above the boss; Nyx kneels small in the foreground.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Nyx, look at that column! If we knock it over, it'll land right on top of her!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "nudity"
+  },
+  "plan": {
+   "id": "p14-01",
+   "aspect": "21:9",
+   "camera": "wide shot, slightly high angle, 28mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": []
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "brood-mother": {
+    "position": "left, under the ruined arch",
+    "pose": "seated among the eggs, cradling one",
+    "expression": "calm, oblivious"
+   },
+   "tess": {
+    "position": "right midground, on a ledge",
+    "pose": "crouched, one arm pointing at the column",
+    "expression": "excited"
+   },
+   "nyx": {
+    "position": "foreground, small, kneeling",
+    "pose": "kneeling low, watching Tess",
+    "expression": "uneasy"
+   },
+   "spatial_rules": [
+    "Tess: 1 hand pointing, 1 on the ledge; Nyx: 2 hands on the ground; Brood Mother: 2 hands cradling the egg; total 7 hands"
+   ],
+   "lighting": "canyon daylight, purple rock shade"
+  }
+ },
+ {
+  "panel_id": "p14-02",
+  "shot": {
+   "panel_id": "p14-02",
+   "characters": [
+    "nyx",
+    "tess"
+   ],
+   "location": "lair",
+   "camera": "medium close-up, 50mm \u2014 composed for a 3:4 frame",
+   "action": "Against a pink radial burst, Nyx protests and tugs her top straight with both hands while Tess, shoulder in the left foreground, gestures toward a blank glowing cyan bonus panel.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Are you crazy, Tess?!? That thing just ate ten guys!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HUD ENVIRONMENTAL KILL BONUS: x3 XP"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p14-02",
+   "aspect": "3:4",
+   "camera": "medium close-up, 50mm \u2014 composed for a 3:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p14-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "foreground-occlusion",
+   "nyx": {
+    "position": "centre right, facing camera-left",
+    "pose": "both hands tugging her top straight",
+    "expression": "exasperated, protesting"
+   },
+   "tess": {
+    "position": "left foreground, shoulder and hand only, turned toward Nyx",
+    "pose": "one hand gesturing at the panel",
+    "expression": "eager"
+   },
+   "spatial_rules": [
+    "Nyx: 2 hands tugging her top; Tess: 1 hand gesturing; total 3 hands"
+   ],
+   "lighting": "pink burst backlight with canyon daylight"
+  }
+ },
+ {
+  "panel_id": "p14-03",
+  "shot": {
+   "panel_id": "p14-03",
+   "characters": [
+    "nyx",
+    "tess"
+   ],
+   "location": "lair",
+   "camera": "medium long shot, 35mm \u2014 composed for a 1:1 frame",
+   "action": "Nyx and Tess edge along a narrow ledge by a red rock wall; Nyx reluctantly nods, Tess cautions her to watch her step, and loose pebbles skitter down.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Okay, okay... but if I die, I'm blaming you, Tess Rourke."
+    }
+   ],
+   "sfx": "TIK! TIK!",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p14-03",
+   "aspect": "1:1",
+   "camera": "medium long shot, 35mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1",
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "layout": "source/panels/p14-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "left, ahead on the ledge, turned back",
+    "pose": "one hand on the rock wall, other pointing at the footing",
+    "expression": "cautious"
+   },
+   "nyx": {
+    "position": "right, behind Tess on the ledge",
+    "pose": "edging forward, one hand on the wall",
+    "expression": "reluctant, wary"
+   },
+   "spatial_rules": [
+    "Tess: 1 hand on the wall, 1 pointing; Nyx: 1 hand on the wall, 1 hand balancing; total 4 hands"
+   ],
+   "lighting": "canyon daylight, red rock bounce light"
+  }
+ },
+ {
+  "panel_id": "p14-04",
+  "shot": {
+   "panel_id": "p14-04",
+   "characters": [
+    "brood-mother"
+   ],
+   "location": "lair",
+   "camera": "extreme low-angle close-up from below, 24mm \u2014 composed for a 21:9 frame",
+   "action": "From far below, we see the boss's armoured chin, throat and horns; a tiny pebble drops onto her armoured chest and she goes still, alerted.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p14-01"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx (off-panel, likely)",
+     "text": "Oops... uh oh..."
+    }
+   ],
+   "sfx": "TIK!",
+   "source_flag": "nudity"
+  },
+  "plan": {
+   "id": "p14-04",
+   "aspect": "21:9",
+   "camera": "extreme low-angle close-up from below, 24mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": []
+  },
+  "staging": {
+   "brood-mother": {
+    "position": "filling frame, seen from below",
+    "pose": "head tilting down, horns framing the shot",
+    "expression": "alerted, eyes narrowing"
+   },
+   "lighting": "daylight from above, dark underside shadows"
+  }
+ }
+]

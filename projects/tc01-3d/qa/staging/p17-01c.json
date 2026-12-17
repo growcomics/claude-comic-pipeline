@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "thrilled, laughing shout, eyes wide with wonder"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible"
+ ],
+ "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+}

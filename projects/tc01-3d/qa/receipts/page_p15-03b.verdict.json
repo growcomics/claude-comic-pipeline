@@ -1,0 +1,76 @@
+{
+ "job": "page:p15-03b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "400117ad",
+ "winner_file": "_flow/page__p15-03b__a4x5/400117ad.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "97b11732",
+   "file": "_flow/page__p15-03b/97b11732.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good scream, raised arm"
+  },
+  {
+   "flow_id": "a6728bd7",
+   "file": "_flow/page__p15-03b/a6728bd7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, no arm context"
+  },
+  {
+   "flow_id": "c29cef5b",
+   "file": "_flow/page__p15-03b/c29cef5b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, pillar sliver at edge"
+  },
+  {
+   "flow_id": "eb92339a",
+   "file": "_flow/page__p15-03b/eb92339a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good raised arm"
+  },
+  {
+   "flow_id": "400117ad",
+   "file": "_flow/page__p15-03b__a4x5/400117ad.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best scream, eyes up, arm up, hanging story"
+  },
+  {
+   "flow_id": "5f7f3187",
+   "file": "_flow/page__p15-03b__a4x5/5f7f3187.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, bare shoulders, no arm"
+  },
+  {
+   "flow_id": "9870c9cc",
+   "file": "_flow/page__p15-03b__a4x5/9870c9cc.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "strong runner-up, tearful scream"
+  },
+  {
+   "flow_id": "d7b20931",
+   "file": "_flow/page__p15-03b__a4x5/d7b20931.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, partial pillar at edge"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Terrified upward scream, raised bandaged arm sells the hang."
+}

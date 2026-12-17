@@ -1,0 +1,50 @@
+{
+ "job": "sheet:brood-mother-sheet",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "f43c8c57",
+ "winner_file": "_flow/sheet__brood-mother-sheet/f43c8c57.jpg",
+ "ranked": [
+  {
+   "flow_id": "f43c8c57",
+   "file": "_flow/sheet__brood-mother-sheet/f43c8c57.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Two arms, black chitin bodice fully covers chest, 4 views, small grey mannequin at right, photoreal. Spider body smaller than 4x silhouette (soft). Humanoid legs plus spider legs slightly messy."
+  },
+  {
+   "flow_id": "98ef4738",
+   "file": "_flow/sheet__brood-mother-sheet/98ef4738.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "four arms (extra limbs)",
+    "mannequin is white outline not grey silhouette",
+    "only humanoid chest covered but extra arms fail"
+   ],
+   "notes": ""
+  },
+  {
+   "flow_id": "3af75ac7",
+   "file": "_flow/sheet__brood-mother-sheet/3af75ac7.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "four arms (extra limbs)"
+   ],
+   "notes": "Chest covered; humanoid legs plus 8 spider legs."
+  },
+  {
+   "flow_id": "d9ea00ff",
+   "file": "_flow/sheet__brood-mother-sheet/d9ea00ff.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "four arms (extra limbs)",
+    "only 3 views"
+   ],
+   "notes": "Chest covered by carapace; grid good; mannequin tiny."
+  }
+ ],
+ "tags": [
+  "coverage-ok-winner"
+ ],
+ "notes_main": "Winner chest fully covered by chitin bodice; no nudity. Three rejects have 4 arms."
+}

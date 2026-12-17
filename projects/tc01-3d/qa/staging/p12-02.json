@@ -1,0 +1,11 @@
+{
+ "warriors": {
+  "position": "left to right across the canyon floor, charging",
+  "pose": "running, weapons raised, leader in the centre",
+  "expression": "fierce, shouting"
+ },
+ "lighting": "canyon daylight, hard sun glint on armour",
+ "spatial_rules": [
+  "Four warriors: 8 hands, each gripping or raising a weapon; total 8 hands"
+ ]
+}

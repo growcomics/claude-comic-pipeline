@@ -1,0 +1,7 @@
+{
+ "staging_type": "single-subject",
+ "spatial_rules": [
+  "No characters in frame"
+ ],
+ "lighting": "Bright midday sun, hazy clouds, glowing banner as a secondary light."
+}

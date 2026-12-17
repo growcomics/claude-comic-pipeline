@@ -1,0 +1,41 @@
+{
+  "job": "scene:sky-islands:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "49fb7878",
+  "winner_file": "_flow/scene__sky-islands__wide/49fb7878.jpg",
+  "ranked": [
+    {
+      "flow_id": "49fb7878",
+      "file": "_flow/scene__sky-islands__wide/49fb7878.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin on near island, two suns, ice island, waterfalls, many islands, lake below."
+    },
+    {
+      "flow_id": "4602d0ef",
+      "file": "_flow/scene__sky-islands__wide/4602d0ef.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, two suns, ice island small; good."
+    },
+    {
+      "flow_id": "f73d8eb5",
+      "file": "_flow/scene__sky-islands__wide/f73d8eb5.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, big ice island, two suns."
+    },
+    {
+      "flow_id": "11e347e4",
+      "file": "_flow/scene__sky-islands__wide/11e347e4.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, ice island, two suns; mannequin small/distant-ish."
+    }
+  ],
+  "tags": [
+    "sky"
+  ],
+  "notes_main": "All pass."
+}

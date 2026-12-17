@@ -1,0 +1,18 @@
+{
+ "job": "sheet:nyx-t0",
+ "kind": "sheet",
+ "prompt_sha": "ca312973809a455771de637d1c5c8f03fc8ee52ed91830d2534bb5daf7222a92",
+ "attach": [
+  "references/characters/nyx/face-card.jpg",
+  "source/panels/p14-03-nolines.jpg",
+  "source/panels/p15-03-nolines.jpg",
+  "source/panels/p13-02-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "turnaround",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

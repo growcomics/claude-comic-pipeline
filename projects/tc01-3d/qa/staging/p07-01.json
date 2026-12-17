@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "foreground lower right, seen from behind",
+  "pose": "crouched low, one hand braced on the grass, head turned toward the fighters",
+  "expression": "wary, intent (barely visible)"
+ },
+ "crystalback-drifter": {
+  "position": "two creatures in the midground distance, Crystalback left, Drifter right, circling each other",
+  "pose": "both in fighting stances, fists raised, closing distance",
+  "expression": "snarling, hostile"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands (one on the grass, one on her knee); Crystalback: 2 hands (fists raised); Drifter: 2 hands (claws open); total 6 hands"
+ ],
+ "lighting": "bright sunlit clearing, twin suns, long shadows from the ruins"
+}

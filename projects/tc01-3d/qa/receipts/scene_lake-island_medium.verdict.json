@@ -1,0 +1,39 @@
+{
+  "job": "scene:lake-island:medium",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "a97987d7",
+  "winner_file": "_flow/scene__lake-island__medium/a97987d7.jpg",
+  "ranked": [
+    {
+      "flow_id": "a97987d7",
+      "file": "_flow/scene__lake-island__medium/a97987d7.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Same island, arch, leaning column, light beam, steps, one mannequin on steps."
+    },
+    {
+      "flow_id": "73949a7c",
+      "file": "_flow/scene__lake-island__medium/73949a7c.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin partly off-centre."
+    },
+    {
+      "flow_id": "c8a39756",
+      "file": "_flow/scene__lake-island__medium/c8a39756.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; slightly different sky."
+    },
+    {
+      "flow_id": "2cbc7a33",
+      "file": "_flow/scene__lake-island__medium/2cbc7a33.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin slightly occludes arch."
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

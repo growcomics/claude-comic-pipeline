@@ -1,0 +1,76 @@
+{
+ "job": "page:p14-02b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "c15ce7f4",
+ "winner_file": "_flow/page__p14-02b__a4x5/c15ce7f4.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "0eed129b",
+   "file": "_flow/page__p14-02b/0eed129b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, restrained smile"
+  },
+  {
+   "flow_id": "830e2657",
+   "file": "_flow/page__p14-02b/830e2657.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, strong rim light"
+  },
+  {
+   "flow_id": "b5857b1f",
+   "file": "_flow/page__p14-02b/b5857b1f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, less eager"
+  },
+  {
+   "flow_id": "eda72715",
+   "file": "_flow/page__p14-02b/eda72715.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, plain"
+  },
+  {
+   "flow_id": "5183fec2",
+   "file": "_flow/page__p14-02b__a4x5/5183fec2.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, cave lighting"
+  },
+  {
+   "flow_id": "8cef4d64",
+   "file": "_flow/page__p14-02b__a4x5/8cef4d64.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, tall, arch"
+  },
+  {
+   "flow_id": "a841cde0",
+   "file": "_flow/page__p14-02b__a4x5/a841cde0.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, profile"
+  },
+  {
+   "flow_id": "c15ce7f4",
+   "file": "_flow/page__p14-02b__a4x5/c15ce7f4.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best eager reckless grin, wide bright eyes"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Eager bright-eyed open-mouth grin, pink Nyx rim light matches parent."
+}

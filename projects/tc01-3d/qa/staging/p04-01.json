@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "right edge foreground, profile toward the TV at left",
+  "pose": "both hands on the controller, leaning toward the screen",
+  "expression": "startled, lips parted"
+ },
+ "spatial_rules": [],
+ "lighting": "strong flickering TV glow on her face, dark room, night window"
+}

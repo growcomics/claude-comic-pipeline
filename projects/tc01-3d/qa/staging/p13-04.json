@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "left, prone on elbows, angled toward Nyx",
+  "pose": "propped up, head turned to Nyx",
+  "expression": "indignant, half smiling"
+ },
+ "nyx": {
+  "position": "right, prone, angled toward Tess",
+  "pose": "chin on her hand, laughing",
+  "expression": "teasing, laughing"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands on the grass; Nyx: 1 hand under her chin, 1 on the grass; total 4 hands"
+ ],
+ "lighting": "sunlit plateau, clear daylight"
+}

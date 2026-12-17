@@ -1,0 +1,21 @@
+{
+ "job": "page:p14-01",
+ "kind": "page",
+ "prompt_sha": "3f5a51ea29b363f26d882c797c3015d7ab859645fb94ef322cd736694b50071a",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "turnaround:tess:turnaround_t1",
+  "turnaround:nyx:turnaround_t0b",
+  "scene:lair:wide",
+  "face:tess"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:nyx"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,79 @@
+{
+ "job": "page:p19-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "4324f175",
+ "winner_file": "_flow/page__p19-03__a9x16/4324f175.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "4324f175",
+   "file": "_flow/page__p19-03__a9x16/4324f175.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "2e4985f6",
+   "file": "_flow/page__p19-03__a9x16/2e4985f6.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up"
+  },
+  {
+   "flow_id": "9d83c20c",
+   "file": "_flow/page__p19-03/9d83c20c.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up"
+  },
+  {
+   "flow_id": "5e890336",
+   "file": "_flow/page__p19-03__a9x16/5e890336.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "8eaa6487",
+   "file": "_flow/page__p19-03__a9x16/8eaa6487.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "68bf6305",
+   "file": "_flow/page__p19-03/68bf6305.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "a76999a3",
+   "file": "_flow/page__p19-03/a76999a3.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "c3036032",
+   "file": "_flow/page__p19-03/c3036032.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  }
+ ],
+ "tags": [
+  "orient-tall"
+ ],
+ "notes_main": "tall looking-up pose matches original; full figure, spear, ledge",
+ "verified_fullres": true
+}

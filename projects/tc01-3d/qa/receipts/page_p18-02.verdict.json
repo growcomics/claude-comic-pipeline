@@ -1,0 +1,76 @@
+{
+ "job": "page:p18-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "33e553ef",
+ "winner_file": "_flow/page__p18-02__a9x16/33e553ef.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "33e553ef",
+   "file": "page__p18-02__a9x16/33e553ef.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "35fd0119",
+   "file": "page__p18-02__a9x16/35fd0119.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "aab60add",
+   "file": "page__p18-02__a9x16/aab60add.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "c021f485",
+   "file": "page__p18-02__a9x16/c021f485.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "6d7c19d4",
+   "file": "page__p18-02/6d7c19d4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "b38bc398",
+   "file": "page__p18-02/b38bc398.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "d1b3924c",
+   "file": "page__p18-02/d1b3924c.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "e2b424ee",
+   "file": "page__p18-02/e2b424ee.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall flex portrait, face and biceps dominate [winner re-checked at full resolution: all hard gates pass]"
+}

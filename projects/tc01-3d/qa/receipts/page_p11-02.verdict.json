@@ -1,0 +1,77 @@
+{
+  "job": "page:p11-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "c69111d4",
+  "winner_file": "_flow/page__p11-02__a2x3/c69111d4.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "c69111d4",
+      "file": "_flow/page__p11-02__a2x3/c69111d4.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: cleaver buried, rubble flying, Tess shakes stinging hand, hurt Hollow clutching wound behind"
+    },
+    {
+      "flow_id": "491f0bdb",
+      "file": "_flow/page__p11-02__a2x3/491f0bdb.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "9baf3701",
+      "file": "_flow/page__p11-02__a2x3/9baf3701.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "d13f2e34",
+      "file": "_flow/page__p11-02__a2x3/d13f2e34.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "020df96f",
+      "file": "_flow/page__p11-02/020df96f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "0c8914b2",
+      "file": "_flow/page__p11-02/0c8914b2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "6fdbf0b2",
+      "file": "_flow/page__p11-02/6fdbf0b2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "cd5264b9",
+      "file": "_flow/page__p11-02/cd5264b9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tall frame holds both figures large and legible with debris burst; Tess one hand on hilt, other shaking out.",
+  "verified_fullres": true
+}

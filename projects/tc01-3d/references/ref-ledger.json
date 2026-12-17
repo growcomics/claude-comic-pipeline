@@ -1,0 +1,529 @@
+{
+  "_note": "TC01 3D ref ledger \u2014 written only by qa/bank.py",
+  "characters": {
+    "brood-mother": {
+      "turnaround": {
+        "flow_id": "f43c8c57-15ae-47ea-a448-4dce5f4460d0",
+        "disk": "references/characters/brood-mother/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_brood-mother-sheet.receipt.json",
+          "audit": "qa/receipts/sheet_brood-mother-sheet.audit-pass",
+          "verdict": "qa/receipts/sheet_brood-mother-sheet.verdict.json",
+          "verdict_tags": [
+            "coverage-ok-winner"
+          ],
+          "prompt_sha": "f139efaa5142fb8bd8e37f98e0efa1aa8d0f782c274b82913566354722b3c977"
+        }
+      }
+    },
+    "cleaver": {
+      "turnaround_prop": {
+        "flow_id": "ff9a0d89-0ee2-4980-9982-6263b1cf35b5",
+        "disk": "references/props/cleaver/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_cleaver-prop.receipt.json",
+          "audit": "qa/receipts/sheet_cleaver-prop.audit-pass",
+          "verdict": "qa/receipts/sheet_cleaver-prop.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "11f604e85eb5bd3078ab0ec049094fb3b0cc8fc62400b67dd6039f23edda55f3"
+        }
+      }
+    },
+    "crystalback-drifter": {
+      "turnaround": {
+        "flow_id": "180447a7-fe7b-46f3-9906-8a1168b0285a",
+        "disk": "references/characters/crystalback-drifter/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_crystalback-drifter-sheet.receipt.json",
+          "audit": "qa/receipts/sheet_crystalback-drifter-sheet.audit-pass",
+          "verdict": "qa/receipts/sheet_crystalback-drifter-sheet.verdict.json",
+          "verdict_tags": [
+            "two-mannequins-others"
+          ],
+          "prompt_sha": "247f411e86e3f3cbf4ed270b9709df45e7ad1a9d04fc61c21cafb536055a2400"
+        }
+      }
+    },
+    "game-setup": {
+      "turnaround_prop": {
+        "flow_id": "1361124a-b32d-469b-a627-24d1432d13f7",
+        "disk": "references/props/game-setup/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_game-setup-prop.receipt.json",
+          "audit": "qa/receipts/sheet_game-setup-prop.audit-pass",
+          "verdict": "qa/receipts/sheet_game-setup-prop.verdict.json",
+          "verdict_tags": [
+            "soft:console-brand-lookalike"
+          ],
+          "prompt_sha": "3551f1d60709e792785c356f792c7d5307bdc38daa56545c6a342550a2d64d3b"
+        }
+      }
+    },
+    "hank": {
+      "face": {
+        "flow_id": "d138f346-69f3-41a4-b7c9-9195cc14e8ff",
+        "disk": "references/characters/hank/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_hank-face.receipt.json",
+          "audit": "qa/receipts/sheet_hank-face.audit-pass",
+          "verdict": "qa/receipts/sheet_hank-face.verdict.json",
+          "verdict_tags": [
+            "face",
+            "photoreal"
+          ],
+          "prompt_sha": "30d243710d665c710b3cca4c5ace35e8fb9f56cd47bd24d78b009f040e2d83fc"
+        }
+      },
+      "face_only": true
+    },
+    "hollow": {
+      "turnaround": {
+        "flow_id": "463f962a-4e12-4e0b-aa62-6c02b01fdb67",
+        "disk": "references/characters/hollow/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_hollow-sheet.receipt.json",
+          "audit": "qa/receipts/sheet_hollow-sheet.audit-pass",
+          "verdict": "qa/receipts/sheet_hollow-sheet.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "b6f0473db013c8ce7cdeb7c11bba58d71d90c8f0b6b703d910286e824909468c"
+        }
+      }
+    },
+    "hud": {
+      "turnaround_prop": {
+        "flow_id": "024e9a91-62d3-4965-a682-784c706c8dc1",
+        "disk": "references/props/hud/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_hud-prop.receipt.json",
+          "audit": "qa/receipts/sheet_hud-prop.audit-pass",
+          "verdict": "qa/receipts/sheet_hud-prop.verdict.json",
+          "verdict_tags": [
+            "soft:borderline-glyph:23890b84"
+          ],
+          "prompt_sha": "24e334ea15105ee9be0e76940c642736c6496a0e34da20c911865b5c023969c6"
+        }
+      }
+    },
+    "nyx": {
+      "face": {
+        "flow_id": "5c755a2e-1749-4a24-af39-2e65c97b394c",
+        "disk": "references/characters/nyx/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_nyx-face.receipt.json",
+          "audit": "qa/receipts/sheet_nyx-face.audit-pass",
+          "verdict": "qa/receipts/sheet_nyx-face.verdict.json",
+          "verdict_tags": [
+            "face",
+            "photoreal"
+          ],
+          "prompt_sha": "6f1b6b45034e9f1b5863f31ac2634deabc35b0e27e5d85176684a9ae83329b56"
+        }
+      },
+      "turnaround_t0": {
+        "flow_id": "06a9e1b6-ac05-4947-9688-c687a893fecb",
+        "disk": "references/characters/nyx/turnaround-t0.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_nyx-t0.receipt.json",
+          "audit": "qa/receipts/sheet_nyx-t0.audit-pass",
+          "verdict": "qa/receipts/sheet_nyx-t0.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "ca312973809a455771de637d1c5c8f03fc8ee52ed91830d2534bb5daf7222a92"
+        }
+      },
+      "turnaround_t1": {
+        "flow_id": "a92affb1",
+        "disk": "references/characters/nyx/turnaround-t1.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_nyx-t1.receipt.json",
+          "audit": "qa/receipts/sheet_nyx-t1.audit-pass",
+          "verdict": "qa/receipts/sheet_nyx-t1.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "28935736556cc8243adc6f073bde15529ea1fd0a4ca949cdd310b9a107a89500"
+        }
+      },
+      "turnaround_t0b": {
+        "flow_id": "df601790-e98c-47df-acf9-383c108fe188",
+        "disk": "references/characters/nyx/turnaround-t0b.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_nyx-t0b.receipt.json",
+          "audit": "qa/receipts/sheet_nyx-t0b.audit-pass",
+          "verdict": "qa/receipts/sheet_nyx-t0b.verdict.json",
+          "verdict_tags": [
+            "modest-back-ok",
+            "playsuit-shorts-cut"
+          ],
+          "prompt_sha": "2f0e13a6fd28c2478b1a329c7656f3ba6b3429cb8738cbea8243608e0b93038c"
+        }
+      },
+      "turnaround_t1b": {
+        "flow_id": "e03eb8a2",
+        "disk": "references/characters/nyx/turnaround-t1b.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_nyx-t1b.receipt.json",
+          "audit": "qa/receipts/sheet_nyx-t1b.audit-pass",
+          "verdict": "qa/receipts/sheet_nyx-t1b.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "21447b3e135a337d89658fdb94410b9d73dc63a17b800efbc840009f14fc49c3"
+        }
+      }
+    },
+    "regular": {
+      "face": {
+        "flow_id": "b26bb68f-5427-4567-8686-c272d808733f",
+        "disk": "references/characters/regular/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_regular-face.receipt.json",
+          "audit": "qa/receipts/sheet_regular-face.audit-pass",
+          "verdict": "qa/receipts/sheet_regular-face.verdict.json",
+          "verdict_tags": [
+            "face",
+            "photoreal"
+          ],
+          "prompt_sha": "041948609b9772c677570d3e5fc6247d43ff3a8a26664b58a606566a68d131eb"
+        }
+      },
+      "face_only": true
+    },
+    "sloane": {
+      "face": {
+        "flow_id": "d1e36088-d837-4f67-9dd5-7a067df532c0",
+        "disk": "references/characters/sloane/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_sloane-face.receipt.json",
+          "audit": "qa/receipts/sheet_sloane-face.audit-pass",
+          "verdict": "qa/receipts/sheet_sloane-face.verdict.json",
+          "verdict_tags": [
+            "face",
+            "photoreal"
+          ],
+          "prompt_sha": "40350c4d377f28049c6081eb01050289da7523b83d79e125a04e3eb40c828033"
+        }
+      },
+      "face_only": true
+    },
+    "tess": {
+      "face": {
+        "flow_id": "f9e3f02c-9dff-4eac-86a4-95111af9640c",
+        "disk": "references/characters/tess/face-card.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-face.receipt.json",
+          "audit": "qa/receipts/sheet_tess-face.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-face.verdict.json",
+          "verdict_tags": [
+            "face",
+            "photoreal"
+          ],
+          "prompt_sha": "4f5b6c46d3664dccf138e2f02e3e3651a4bb23dd15d1224a02725640bdb00806"
+        }
+      },
+      "turnaround_t0_plain": {
+        "flow_id": "58270763-d1a1-4673-888d-97f536a6f0c3",
+        "disk": "references/characters/tess/turnaround-t0-plain.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t0-plain.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t0-plain.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t0-plain.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "95ebd7ae310e725ebe5ba72aa9d15183e22277867db01e1d92271b25b1c43c1d"
+        }
+      },
+      "turnaround_t0_bar": {
+        "flow_id": "de19410a",
+        "disk": "references/characters/tess/turnaround-t0-bar.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t0-bar.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t0-bar.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t0-bar.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "c71af8e30bd926de0e5f0c9be6848caa239f824e7cea8cfe2bd92914edcf9bef"
+        }
+      },
+      "turnaround_t0_hoodie": {
+        "flow_id": "3a0adeca-0c80-4619-a616-ebfd3689b782",
+        "disk": "references/characters/tess/turnaround-t0-hoodie.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t0-hoodie.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t0-hoodie.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t0-hoodie.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "87b063a9220db3b9e47cba8906d92bedb35bc14ed702c150fc841d0db49723ec"
+        }
+      },
+      "turnaround_t1": {
+        "flow_id": "28e22e48",
+        "disk": "references/characters/tess/turnaround-t1.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t1.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t1.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t1.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "1d3ba73bed611ca59a56e2f61eb1baefe6749cbb409b7778b6774d38af0d465b"
+        }
+      },
+      "turnaround_t2": {
+        "flow_id": "774d1031-7e0a-4c00-b2be-c1fdb807b6e5",
+        "disk": "references/characters/tess/turnaround-t2.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t2.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t2.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t2.verdict.json",
+          "verdict_tags": [
+            "sleeve-side-right-not-left"
+          ],
+          "prompt_sha": "a937544ee7e991450f96e2923e7146fc75d44aa14496c364af1b7722ac0a2ed4"
+        }
+      },
+      "turnaround_t3": {
+        "flow_id": "123b471c-0f16-4dba-9d62-ff7653abaf64",
+        "disk": "references/characters/tess/turnaround-t3.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_tess-t3.receipt.json",
+          "audit": "qa/receipts/sheet_tess-t3.audit-pass",
+          "verdict": "qa/receipts/sheet_tess-t3.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "5e7d9b9938c9410e1b4823720259e2a87b130ec7d771ce67b6d2535032ff65d5"
+        }
+      }
+    },
+    "photo": {
+      "turnaround_prop": {
+        "flow_id": "c0cabb21-1d22-40b6-8067-82daaf3629f2",
+        "disk": "references/props/photo/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_photo-prop.receipt.json",
+          "audit": "qa/receipts/sheet_photo-prop.audit-pass",
+          "verdict": "qa/receipts/sheet_photo-prop.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "d2093b04d3d5d4fe0e5c1a7650b2b359bba0e23935ae0681ea840761c135902b"
+        }
+      }
+    },
+    "warriors": {
+      "turnaround": {
+        "flow_id": "2ee3db01-a8be-4301-a081-2488e72c0d64",
+        "disk": "references/characters/warriors/turnaround.jpg",
+        "chain": {
+          "receipt": "qa/receipts/sheet_warriors-sheet.receipt.json",
+          "audit": "qa/receipts/sheet_warriors-sheet.audit-pass",
+          "verdict": "qa/receipts/sheet_warriors-sheet.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "cd48f1754f55ee98f2c5e28fbbc517c9a772157fc49af029dfa25f6da511c662"
+        }
+      }
+    }
+  },
+  "scene_ladders": {
+    "apartment": {
+      "wide": {
+        "flow_id": "2432d435-006b-49d8-b143-00a7a94547d7",
+        "disk": "references/locations/apartment/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_apartment_wide.receipt.json",
+          "audit": "qa/receipts/scene_apartment_wide.audit-pass",
+          "verdict": "qa/receipts/scene_apartment_wide.verdict.json",
+          "verdict_tags": [
+            "apartment"
+          ],
+          "prompt_sha": "da05f9772af8f724a5bcb7888ad4f7507670334ed4ac53a4821a1e7fc21f80c9"
+        }
+      },
+      "medium": {
+        "flow_id": "ef8fb885-3ddb-4368-ad37-685550dc9811",
+        "disk": "references/locations/apartment/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_apartment_medium.receipt.json",
+          "audit": "qa/receipts/scene_apartment_medium.audit-pass",
+          "verdict": "qa/receipts/scene_apartment_medium.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "ca58f3b22cd2a1906cd420220a01b025e62c24afa7c279005214028a49e86dd0"
+        }
+      }
+    },
+    "floor1-hills": {
+      "wide": {
+        "flow_id": "4da3642c-89b8-4650-bf64-7737a30f7835",
+        "disk": "references/locations/floor1-hills/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_floor1-hills_wide.receipt.json",
+          "audit": "qa/receipts/scene_floor1-hills_wide.audit-pass",
+          "verdict": "qa/receipts/scene_floor1-hills_wide.verdict.json",
+          "verdict_tags": [
+            "hills"
+          ],
+          "prompt_sha": "d42fe2cbbd1202b8ff85efb2e17443c148e0f8b6ca4d374600c4b0bf664d05bc"
+        }
+      },
+      "medium": {
+        "flow_id": "47e89c53-395f-424a-8cce-620a97b70548",
+        "disk": "references/locations/floor1-hills/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_floor1-hills_medium.receipt.json",
+          "audit": "qa/receipts/scene_floor1-hills_medium.audit-pass",
+          "verdict": "qa/receipts/scene_floor1-hills_medium.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "c808f37b74299ca02fbd1bbad490f59735862c5d94ee65769c3c696046c56667"
+        }
+      }
+    },
+    "lake-island": {
+      "wide": {
+        "flow_id": "4ee2fd34-f31e-4535-a963-b29f90faea5a",
+        "disk": "references/locations/lake-island/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_lake-island_wide.receipt.json",
+          "audit": "qa/receipts/scene_lake-island_wide.audit-pass",
+          "verdict": "qa/receipts/scene_lake-island_wide.verdict.json",
+          "verdict_tags": [
+            "lake"
+          ],
+          "prompt_sha": "9db4dd8030f8a92e988da7dd4fe00080713777ce25e3ab851e53405821dc02dc"
+        }
+      },
+      "medium": {
+        "flow_id": "a97987d7-2b85-4936-adb7-f81e77668419",
+        "disk": "references/locations/lake-island/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_lake-island_medium.receipt.json",
+          "audit": "qa/receipts/scene_lake-island_medium.audit-pass",
+          "verdict": "qa/receipts/scene_lake-island_medium.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "a1c9b18d273051911e7a140ec81f361b9b91a3adbc0c5884a04d265e124127f7"
+        }
+      }
+    },
+    "plateau": {
+      "wide": {
+        "flow_id": "13e5ebfc-b32f-4ace-b875-0b67cd1d1d24",
+        "disk": "references/locations/plateau/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_plateau_wide.receipt.json",
+          "audit": "qa/receipts/scene_plateau_wide.audit-pass",
+          "verdict": "qa/receipts/scene_plateau_wide.verdict.json",
+          "verdict_tags": [
+            "plateau"
+          ],
+          "prompt_sha": "a1795e910e78208297def1d691ea67501db2401b10d09c34e7415c9968e0c9a8"
+        }
+      },
+      "medium": {
+        "flow_id": "87cce4be-06c8-445a-9a6c-f37919fc3eb7",
+        "disk": "references/locations/plateau/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_plateau_medium.receipt.json",
+          "audit": "qa/receipts/scene_plateau_medium.audit-pass",
+          "verdict": "qa/receipts/scene_plateau_medium.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "36d86f8822256dc61243a389aeea81178df331601cea5a031a79b4e7659a2df4"
+        }
+      }
+    },
+    "rustys-int": {
+      "wide": {
+        "flow_id": "7a413528-b39e-42d3-8bb9-ed4e6096c769",
+        "disk": "references/locations/rustys-int/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_rustys-int_wide.receipt.json",
+          "audit": "qa/receipts/scene_rustys-int_wide.audit-pass",
+          "verdict": "qa/receipts/scene_rustys-int_wide.verdict.json",
+          "verdict_tags": [
+            "bar",
+            "night"
+          ],
+          "prompt_sha": "00f4b601dd117deebe7fea7a64ac60de921801fffeb02f9627ada55518c37f43"
+        }
+      },
+      "medium": {
+        "flow_id": "45371d82-572e-44c4-999d-620bbd36dde2",
+        "disk": "references/locations/rustys-int/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_rustys-int_medium.receipt.json",
+          "audit": "qa/receipts/scene_rustys-int_medium.audit-pass",
+          "verdict": "qa/receipts/scene_rustys-int_medium.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "ee8090f1b93cf8a2edc8ee106ce276deb9737cdacd9205dd261e92fd3eb2b8db"
+        }
+      }
+    },
+    "sky-islands": {
+      "wide": {
+        "flow_id": "49fb7878-cd95-41cf-bcfd-02081516f7b0",
+        "disk": "references/locations/sky-islands/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_sky-islands_wide.receipt.json",
+          "audit": "qa/receipts/scene_sky-islands_wide.audit-pass",
+          "verdict": "qa/receipts/scene_sky-islands_wide.verdict.json",
+          "verdict_tags": [
+            "sky"
+          ],
+          "prompt_sha": "0ccdfaad643a10ad5bae559c854ff1aec2c4019385dc4f6cc41cd2d513322ba1"
+        }
+      }
+    },
+    "lair": {
+      "wide": {
+        "flow_id": "6539e601-55ab-40af-9473-8ccad28e0040",
+        "disk": "references/locations/lair/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_lair_wide.receipt.json",
+          "audit": "qa/receipts/scene_lair_wide.audit-pass",
+          "verdict": "qa/receipts/scene_lair_wide.verdict.json",
+          "verdict_tags": [
+            "lair",
+            "wide",
+            "all-takes-pass-hard-gates"
+          ],
+          "prompt_sha": "d9a1fa76ddc9c593274f9f0c982016c84e1ef36a6cf00a9e43505925335b797f"
+        }
+      },
+      "medium": {
+        "flow_id": "d01596a9-97d9-47c0-9c84-19106741c3ec",
+        "disk": "references/locations/lair/medium.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_lair_medium.receipt.json",
+          "audit": "qa/receipts/scene_lair_medium.audit-pass",
+          "verdict": "qa/receipts/scene_lair_medium.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "dc142e12389c166e5f59d08ed1e3e7ef0d7a86ec148d00abc5b2a94c9d9205af"
+        }
+      }
+    },
+    "lair-shattered": {
+      "wide": {
+        "flow_id": "9e667f24-4464-438e-9b77-49cd7a04a830",
+        "disk": "references/locations/lair-shattered/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_lair-shattered_wide.receipt.json",
+          "audit": "qa/receipts/scene_lair-shattered_wide.audit-pass",
+          "verdict": "qa/receipts/scene_lair-shattered_wide.verdict.json",
+          "verdict_tags": [
+            "pass"
+          ],
+          "prompt_sha": "6037669637c29d78ba0ba0c8db349dcbd5fed57ce54f1ad90a12ba3264cdadaa"
+        }
+      }
+    },
+    "rustys-ext": {
+      "wide": {
+        "flow_id": "b2f93406-3a3d-4e0b-973c-5e9d1432838b",
+        "disk": "references/locations/rustys-ext/wide.jpg",
+        "chain": {
+          "receipt": "qa/receipts/scene_rustys-ext_wide.receipt.json",
+          "audit": "qa/receipts/scene_rustys-ext_wide.audit-pass",
+          "verdict": "qa/receipts/scene_rustys-ext_wide.verdict.json",
+          "verdict_tags": [],
+          "prompt_sha": "a760a9466367dc1e121a745b4419b93d81ab71a4faac1ad7df8cdee567d6644c"
+        }
+      }
+    }
+  }
+}

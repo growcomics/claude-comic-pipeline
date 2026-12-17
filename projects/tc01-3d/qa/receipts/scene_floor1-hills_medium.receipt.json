@@ -1,0 +1,15 @@
+{
+ "job": "scene:floor1-hills:medium",
+ "kind": "scene",
+ "prompt_sha": "c808f37b74299ca02fbd1bbad490f59735862c5d94ee65769c3c696046c56667",
+ "attach": [
+  "PARENT PLATE floor1-hills:wide (references/locations/floor1-hills/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

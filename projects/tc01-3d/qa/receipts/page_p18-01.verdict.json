@@ -1,0 +1,77 @@
+{
+ "job": "page:p18-01",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "8dd746d7",
+ "winner_file": "_flow/page__p18-01/8dd746d7.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "8dd746d7",
+   "file": "page__p18-01/8dd746d7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Nyx covered, Tess smiling toward Nyx."
+  },
+  {
+   "flow_id": "412764db",
+   "file": "page__p18-01/412764db.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "c053e4ac",
+   "file": "page__p18-01/c053e4ac.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "e2d23d3a",
+   "file": "page__p18-01/e2d23d3a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "5faa3bba",
+   "file": "page__p18-01__a3x2/5faa3bba.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "af43762e",
+   "file": "page__p18-01__a3x2/af43762e.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "fa3462af",
+   "file": "page__p18-01__a3x2/fa3462af.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "fca7b9e4",
+   "file": "page__p18-01__a3x2/fca7b9e4.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Wide two-shot facing each other, vista, clear gestures. Nyx covered, Tess smiling toward Nyx.",
+ "verified_fullres": true
+}

@@ -1,0 +1,76 @@
+{
+ "job": "page:p15-06b",
+ "judge": "sonnet-fresh-closeup",
+ "winner": "7ae1cae4",
+ "winner_file": "_flow/page__p15-06b__a4x5/7ae1cae4.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "7ae1cae4",
+   "file": "_flow/page__p15-06b__a4x5/7ae1cae4.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "best: shouted open mouth, gritted teeth, cheek on column, one bandaged hand, strapless top covered, likeness good",
+   "pass": true
+  },
+  {
+   "flow_id": "945b6c2d",
+   "file": "_flow/page__p15-06b/945b6c2d.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "strong shout, teeth; 16:9 hand clipped at frame edge",
+   "pass": true
+  },
+  {
+   "flow_id": "b8030157",
+   "file": "_flow/page__p15-06b/b8030157.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "good shout, slightly flatter lighting",
+   "pass": true
+  },
+  {
+   "flow_id": "0f5a3766",
+   "file": "_flow/page__p15-06b__a4x5/0f5a3766.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "good, hand low and close, slightly less intense",
+   "pass": true
+  },
+  {
+   "flow_id": "bc6f8ea2",
+   "file": "_flow/page__p15-06b__a4x5/bc6f8ea2.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "mouth barely open, less shout, arm crosses bottom",
+   "pass": true
+  },
+  {
+   "flow_id": "7bedfc95",
+   "file": "_flow/page__p15-06b/7bedfc95.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "mouth open but face cropped by column, soft",
+   "pass": true
+  },
+  {
+   "flow_id": "39b73d13",
+   "file": "_flow/page__p15-06b/39b73d13.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "mild expression, mouth open small; not a shout",
+   "pass": true
+  },
+  {
+   "flow_id": "f5fcc707",
+   "file": "_flow/page__p15-06b__a4x5/f5fcc707.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "mouth open modest, hand wide; less intense",
+   "pass": true
+  }
+ ],
+ "tags": [],
+ "notes_main": "4:5 tall frame suits head-on-column push; shout reads clearly; subtitle zone clear (torso/stone only)",
+ "pass": true
+}

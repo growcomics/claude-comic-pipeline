@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "wistful half-smile turning brisk, eyes sliding away from the TV"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible"
+ ],
+ "lighting": "warm amber bar pendants and back-bar glow, soft shadows, night"
+}

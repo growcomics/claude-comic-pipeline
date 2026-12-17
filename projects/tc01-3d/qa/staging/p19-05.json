@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "nyx": {
+  "position": "left foreground, angled three-quarters toward Tess",
+  "pose": "head tilted up, one hand raised to shield her eyes",
+  "expression": "worried, curious"
+ },
+ "tess": {
+  "position": "right, slightly behind Nyx",
+  "pose": "chin raised, arms at her sides, eyes on the sky",
+  "expression": "uneasy, alert"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands, one shielding eyes, one at side; Tess: 2 hands at her sides; total 4 hands"
+ ],
+ "lighting": "Canyon daylight with dust haze and cool shadows."
+}

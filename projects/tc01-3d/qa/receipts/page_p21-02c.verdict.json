@@ -1,0 +1,79 @@
+{
+ "job": "page:p21-02c",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "6dbc0116",
+ "winner_file": "_flow/page__p21-02c/6dbc0116.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "6dbc0116",
+   "file": "_flow/page__p21-02c/6dbc0116.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: wary furrowed brows, mouth open mid-word, sunlit sky islands, torn tee matches parent"
+  },
+  {
+   "flow_id": "450d9d19",
+   "file": "_flow/page__p21-02c/450d9d19.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "grim, lips barely parted"
+  },
+  {
+   "flow_id": "b17ebc94",
+   "file": "_flow/page__p21-02c/b17ebc94.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, tighter"
+  },
+  {
+   "flow_id": "c289c385",
+   "file": "_flow/page__p21-02c/c289c385.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "calm, mouth near closed"
+  },
+  {
+   "flow_id": "0a6a6da6",
+   "file": "_flow/page__p21-02c__a4x5/0a6a6da6.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, tee holes dark"
+  },
+  {
+   "flow_id": "3eb87e23",
+   "file": "_flow/page__p21-02c__a4x5/3eb87e23.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, mouth barely open"
+  },
+  {
+   "flow_id": "61ae5934",
+   "file": "_flow/page__p21-02c__a4x5/61ae5934.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, face slightly off-model"
+  },
+  {
+   "flow_id": "7f3afd86",
+   "file": "_flow/page__p21-02c__a4x5/7f3afd86.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "face angular, tee holes near chest"
+  }
+ ],
+ "tags": [
+  "closeup",
+  "tess"
+ ],
+ "notes_main": "Single speaker, torn tee matches parent, mouth open."
+}

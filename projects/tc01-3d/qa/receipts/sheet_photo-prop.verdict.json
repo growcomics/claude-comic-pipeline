@@ -1,0 +1,45 @@
+{
+  "job": "sheet:photo-prop",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "c0cabb21",
+  "winner_file": "_flow/sheet__photo-prop/c0cabb21.jpg",
+  "ranked": [
+    {
+      "flow_id": "c0cabb21",
+      "file": "_flow/sheet__photo-prop/c0cabb21.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "No text, photographic selfie of two adult women, blonde scribbled out, 5 views plus mannequin."
+    },
+    {
+      "flow_id": "0ef0aafa",
+      "file": "_flow/sheet__photo-prop/0ef0aafa.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "photo is a 2D cartoon drawing with ink outlines"
+      ],
+      "notes": ""
+    },
+    {
+      "flow_id": "16311e8d",
+      "file": "_flow/sheet__photo-prop/16311e8d.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "legible view labels (FRONT VIEW, etc.)"
+      ],
+      "notes": ""
+    },
+    {
+      "flow_id": "a411d4f8",
+      "file": "_flow/sheet__photo-prop/a411d4f8.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "legible labels; inset shows cartoon drawing not photo"
+      ],
+      "notes": ""
+    }
+  ],
+  "tags": [],
+  "notes_main": "Only c0cabb21 clean."
+}

@@ -1,0 +1,41 @@
+{
+  "job": "scene:floor1-hills:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "4da3642c",
+  "winner_file": "_flow/scene__floor1-hills__wide/4da3642c.jpg",
+  "ranked": [
+    {
+      "flow_id": "4da3642c",
+      "file": "_flow/scene__floor1-hills__wide/4da3642c.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin in clearing, mossy ruins, red cliffs, lake, floating islands, two suns."
+    },
+    {
+      "flow_id": "b39c5b46",
+      "file": "_flow/scene__floor1-hills__wide/b39c5b46.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, ruins, red cliffs, lake, islands, two suns."
+    },
+    {
+      "flow_id": "faa33f42",
+      "file": "_flow/scene__floor1-hills__wide/faa33f42.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, ruins, lake, red cliffs, two suns; busy foreground."
+    },
+    {
+      "flow_id": "bbb36ddd",
+      "file": "_flow/scene__floor1-hills__wide/bbb36ddd.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin; three sun-like bright spots (extra flare), otherwise good."
+    }
+  ],
+  "tags": [
+    "hills"
+  ],
+  "notes_main": "All pass; bbb36ddd has a stray third sun."
+}

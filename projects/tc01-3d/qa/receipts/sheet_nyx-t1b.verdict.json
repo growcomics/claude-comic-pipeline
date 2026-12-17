@@ -1,0 +1,15 @@
+{
+ "job": "sheet:nyx-t1b",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "e03eb8a2",
+ "winner_file": "_flow/sheet__nyx-t1b/e03eb8a2.jpg",
+ "ranked": [
+  {"flow_id":"e03eb8a2","file":"_flow/sheet__nyx-t1b/e03eb8a2.jpg","pass":true,"blocking_defects":[],"notes":"Back: black fabric covers full buttocks to top of thighs, like T0b. Clearly more muscular than T0b (deltoids, biceps, defined back, strong thighs), toned not bulky. Clear torn holes on both thighs of boots, white fingerless gloves, one grey mannequin, no text, same face/height."},
+  {"flow_id":"dce15cd8","file":"_flow/sheet__nyx-t1b/dce15cd8.jpg","pass":true,"blocking_defects":[],"notes":"Back full coverage to thigh tops. Very muscular (slightly bulky shoulders/traps), holes visible but small. Face and height match."},
+  {"flow_id":"7bcfcc85","file":"_flow/sheet__nyx-t1b/7bcfcc85.jpg","pass":true,"blocking_defects":[],"notes":"Back full coverage. Build only mildly more muscular than T0b (arms improved, abs not visible); holes tiny. Weakest passing take."},
+  {"flow_id":"c288ba17","file":"_flow/sheet__nyx-t1b/c288ba17.jpg","pass":false,"blocking_defects":["BACK: high-cut leotard, lower buttock skin exposed below fabric (cheeky/high-cut); front/side also high-cut legs, not T0b full-coverage seat"],"notes":"Muscular with holes, but key coverage gate fails."}
+ ],
+ "tags": [],
+ "notes_main": "Three of four takes keep the T0b full-coverage shorts-style seat. e03eb8a2 chosen: best muscle definition without bulk, clearest thigh holes. c288ba17 fails the back-coverage gate."
+}

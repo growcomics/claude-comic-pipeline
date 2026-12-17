@@ -1,0 +1,47 @@
+{
+  "job": "scene:rustys-int:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "7a413528",
+  "winner_file": "_flow/scene__rustys-int__wide/7a413528.jpg",
+  "ranked": [
+    {
+      "flow_id": "7a413528",
+      "file": "_flow/scene__rustys-int__wide/7a413528.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, bar+tap tower, red booths, blank TV and frames, night windows. Faint reflection-like shape in door glass."
+    },
+    {
+      "flow_id": "813c0785",
+      "file": "_flow/scene__rustys-int__wide/813c0785.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, all landmarks, blank TV; faint figure-like reflection in window; mannequin slimmer."
+    },
+    {
+      "flow_id": "1d44ab73",
+      "file": "_flow/scene__rustys-int__wide/1d44ab73.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "TV shows blurry news-banner/ticker text-like graphics"
+      ],
+      "notes": "One mannequin, good layout; TV banner borderline legible"
+    },
+    {
+      "flow_id": "f3d51653",
+      "file": "_flow/scene__rustys-int__wide/f3d51653.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "TV shows blurry banner text-like graphics",
+        "mannequin cropped at right edge"
+      ],
+      "notes": "One mannequin"
+    }
+  ],
+  "tags": [
+    "bar",
+    "night"
+  ],
+  "notes_main": "Winner has blank TV. Windows contain faint reflection silhouettes; check no phantom person."
+}

@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "regular": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "impressed whistle-grin, eyebrows raised, eyes on the TV just off frame"
+ },
+ "spatial_rules": [
+  "Only the bar regular in frame; nobody else visible"
+ ],
+ "lighting": "warm amber bar pendants over the counter, cool flickering TV glow from the left, dark night windows"
+}

@@ -1,0 +1,16 @@
+{
+ "job": "sheet:crystalback-drifter-sheet",
+ "kind": "sheet",
+ "prompt_sha": "247f411e86e3f3cbf4ed270b9709df45e7ad1a9d04fc61c21cafb536055a2400",
+ "attach": [
+  "source/panels/p07-01-nolines.jpg",
+  "source/panels/p07-02-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "creature",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

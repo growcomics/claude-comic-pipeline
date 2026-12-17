@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "tess": {
+  "position": "left of frame, profile facing right",
+  "pose": "head jerking toward the voice",
+  "expression": "startled"
+ },
+ "nyx": {
+  "position": "right edge, only chin and mouth in frame",
+  "pose": "leaning in close to whisper",
+  "expression": "conspiratorial"
+ },
+ "spatial_rules": [
+  "Tess: 0 hands visible; Nyx: 0 hands visible; total 0 hands"
+ ],
+ "lighting": "daylight grass plateau, soft shadow"
+}

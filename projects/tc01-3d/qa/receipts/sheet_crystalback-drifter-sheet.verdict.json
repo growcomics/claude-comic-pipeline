@@ -1,0 +1,50 @@
+{
+ "job": "sheet:crystalback-drifter-sheet",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "180447a7",
+ "winner_file": "_flow/sheet__crystalback-drifter-sheet/180447a7.jpg",
+ "ranked": [
+  {
+   "flow_id": "180447a7",
+   "file": "_flow/sheet__crystalback-drifter-sheet/180447a7.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Single row, one mannequin; Crystalback ~1.4x, Drifter ~mannequin height; only 3 views per figure (front/profile/back-ish) - acceptable."
+  },
+  {
+   "flow_id": "410d4969",
+   "file": "_flow/sheet__crystalback-drifter-sheet/410d4969.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "two mannequins",
+    "Crystalback not 1.4x scale"
+   ],
+   "notes": "4 views each in two rows."
+  },
+  {
+   "flow_id": "7583af15",
+   "file": "_flow/sheet__crystalback-drifter-sheet/7583af15.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "two mannequins",
+    "Crystalback not 1.4x scale"
+   ],
+   "notes": "Crystal colour pale/dull."
+  },
+  {
+   "flow_id": "a10998f3",
+   "file": "_flow/sheet__crystalback-drifter-sheet/a10998f3.jpg",
+   "pass": false,
+   "blocking_defects": [
+    "two mannequins",
+    "Crystalback not 1.4x scale"
+   ],
+   "notes": "Good detail, crystals on back."
+  }
+ ],
+ "tags": [
+  "two-mannequins-others"
+ ],
+ "notes_main": "Winner is only take with a single mannequin and correct relative scale."
+}

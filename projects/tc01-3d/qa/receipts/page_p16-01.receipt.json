@@ -1,0 +1,18 @@
+{
+ "job": "page:p16-01",
+ "kind": "page",
+ "prompt_sha": "60c83a9fbc9f2064f994186d40edb0fabb02eb982b0635f82909dfcdc42474d9",
+ "attach": [
+  "turnaround:nyx:turnaround_t0",
+  "scene:lair:medium",
+  "layout:source/panels/p16-01-nolines.jpg",
+  "face:nyx"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "centre of the couch, midground",
+  "pose": "seated, leaning slightly forward, both hands on the controller",
+  "expression": "wry fond smile"
+ },
+ "spatial_rules": [],
+ "lighting": "cool blue TV glow from the front-left, warm lamp glow at the wall, night"
+}

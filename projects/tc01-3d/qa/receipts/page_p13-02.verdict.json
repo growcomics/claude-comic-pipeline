@@ -1,0 +1,80 @@
+{
+  "job": "page:p13-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "1488057c",
+  "winner_file": "_flow/page__p13-02__a3x2/1488057c.jpg",
+  "winner_aspect": "3:2",
+  "ranked": [
+    {
+      "flow_id": "1488057c",
+      "file": "_flow/page__p13-02__a3x2/1488057c.jpg",
+      "aspect": "3:2",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "70351bb9",
+      "file": "_flow/page__p13-02/70351bb9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "strong 16:9 alt; Nyx smaller, Tess rear in jeans dominates"
+    },
+    {
+      "flow_id": "99f35060",
+      "file": "_flow/page__p13-02__a3x2/99f35060.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level read: Tess crouched, face hidden; weaker"
+    },
+    {
+      "flow_id": "06657c4d",
+      "file": "_flow/page__p13-02/06657c4d.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess prone from behind, face turned; ok"
+    },
+    {
+      "flow_id": "651ed3ae",
+      "file": "_flow/page__p13-02/651ed3ae.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: similar, Nyx small"
+    },
+    {
+      "flow_id": "ef4030b7",
+      "file": "_flow/page__p13-02/ef4030b7.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess head blocks cliff, Nyx small"
+    },
+    {
+      "flow_id": "0454a6f1",
+      "file": "_flow/page__p13-02__a3x2/0454a6f1.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess crouching, Nyx distant"
+    },
+    {
+      "flow_id": "2f7c025a",
+      "file": "_flow/page__p13-02__a3x2/2f7c025a.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess partial, face hidden"
+    }
+  ],
+  "tags": [
+    "nyx-full-coverage-ok",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Tess left foreground whipping round, Nyx prone shrieking; 3:2 matches original; Nyx black one-piece seat/hips covered, purple band = thigh above boots as in turnaround.",
+  "verified_fullres": true
+}

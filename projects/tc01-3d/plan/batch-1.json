@@ -1,0 +1,1018 @@
+[
+ {
+  "panel_id": "p01-01",
+  "shot": {
+   "panel_id": "p01-01",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "extreme low-angle worm's-eye wide shot, 24mm, grass blades blurred in foreground \u2014 composed for a 2:3 frame",
+   "action": "Tess stands tall above the camera and tilts her head up and to her right toward the sky, hands hanging loose at her sides. A faint huge silhouette looms in the clouds behind her; small pebbles drift upward in the air.",
+   "costume_state": "tess: black fitted tee, blue jeans, belt, hair in bun",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "TITLE",
+     "text": "THE CULL"
+    },
+    {
+     "speaker": "CREDIT",
+     "text": "Art by Boogie / Story by Growgetter / GrowGetterComics.com"
+    }
+   ],
+   "sfx": "none",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p01-01",
+   "aspect": "2:3",
+   "camera": "extreme low-angle worm's-eye wide shot, 24mm, grass blades blurred in foreground \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "layout": "source/panels/p01-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "centre frame, standing on the meadow, camera far below her",
+    "pose": "upright, weight on both feet, arms relaxed, head tilted up and right",
+    "expression": "lips parted, awed"
+   },
+   "spatial_rules": [],
+   "lighting": "twin suns high behind her creating rim light, warm clear daylight"
+  }
+ },
+ {
+  "panel_id": "p02-01",
+  "shot": {
+   "panel_id": "p02-01",
+   "characters": [],
+   "location": "rustys-ext",
+   "camera": "wide establishing shot, low angle, 28mm, looking down the sidewalk toward the storefront \u2014 composed for a 21:9 frame",
+   "action": "Night city street: a warmly lit brick-fronted corner bar with glowing yellow windows and a neon-style blank sign, wet dark pavement, dark skyline of buildings to the left under a night sky. Camera looks down the sidewalk toward the door; nobody in frame.",
+   "costume_state": "none",
+   "continuity_refs": [
+    "p02-02"
+   ],
+   "dialogue": [],
+   "sfx": "none",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p02-01",
+   "aspect": "21:9",
+   "camera": "wide establishing shot, low angle, 28mm, looking down the sidewalk toward the storefront \u2014 composed for a 21:9 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p02-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "environment-only",
+   "spatial_rules": [],
+   "lighting": "warm yellow window glow spilling onto the sidewalk, neon sign, cool blue night sky and street lamps"
+  }
+ },
+ {
+  "panel_id": "p02-02",
+  "shot": {
+   "panel_id": "p02-02",
+   "characters": [
+    "tess",
+    "hank",
+    "sloane",
+    "regular"
+   ],
+   "location": "rustys-int",
+   "camera": "medium shot, eye-level across the bar from the customer side, 35mm, TV at left",
+   "action": "Behind the bar Tess pulls a beer from the tap with a small hiss of foam. Hank and the Regular sit at the counter turned toward the wall TV at left, where Sloane poses on a yacht; Hank gestures at the screen with one hand.",
+   "costume_state": "tess: black tee, green waist apron, jeans, hair in bun; hank: white trucker cap, red plaid vest over white tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "TV",
+     "text": "LEVEL UP YOUR LIFE."
+    },
+    {
+     "speaker": "Hank",
+     "text": "Hey Tess, isn't that your old buddy Sloane on the TV?"
+    }
+   ],
+   "sfx": "PSHHH...",
+   "source_flag": "suggestive"
+  },
+  "plan": {
+   "id": "p02-02",
+   "aspect": "16:9",
+   "camera": "medium shot, eye-level across the bar from the customer side, 35mm, TV at left",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "layout": "source/panels/p02-02-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "behind the bar, right-centre midground, at the tap",
+    "pose": "one hand on tap handle, other holding a glass under it, body angled toward the customers",
+    "expression": "warm smile, amused"
+   },
+   "hank": {
+    "position": "seated on a stool at the counter, left-centre foreground",
+    "pose": "turned toward the TV, one forearm on the bar, other hand pointing at the screen",
+    "expression": "curious, grinning"
+   },
+   "sloane": {
+    "position": "on the wall TV at far left, background screen",
+    "pose": "posing on a yacht deck, hand on hip",
+    "expression": "confident smile"
+   },
+   "spatial_rules": [
+    "The Regular: 2 hands as posed; recount every hand including the Regular's"
+   ],
+   "lighting": "warm amber bar pendants over the counter, cool flickering TV glow from the left, dark night windows",
+   "regular": {
+    "position": "seated at the counter beside Hank, nearer the TV",
+    "pose": "elbows on the bar, head turned up toward the wall TV",
+    "expression": "slack-jawed, entranced"
+   }
+  }
+ },
+ {
+  "panel_id": "p02-03",
+  "shot": {
+   "panel_id": "p02-03",
+   "characters": [
+    "hank",
+    "tess"
+   ],
+   "location": "rustys-int",
+   "camera": "medium two-shot, eye-level, 50mm, Tess foreground right, Hank background left \u2014 composed for a 4:5 frame",
+   "action": "Hank grins and leans on the bar beside a full beer glass. In the foreground Tess, eyes closed with a smirk, glances down at a phone she holds and wipes the counter with her other hand while calling last call.",
+   "costume_state": "tess: black tee, green waist apron, jeans; hank: white trucker cap, red plaid vest",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Didn't you two used to be joined at the hip?"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p02-03",
+   "aspect": "4:5",
+   "camera": "medium two-shot, eye-level, 50mm, Tess foreground right, Hank background left \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "layout": "source/panels/p02-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "hank": {
+    "position": "background left behind the tap, leaning on the bar",
+    "pose": "both forearms on the counter, leaning forward toward Tess",
+    "expression": "broad teasing grin"
+   },
+   "tess": {
+    "position": "foreground right, three-quarter turned toward Hank",
+    "pose": "one hand holding a phone at chest height, other hand wiping the counter with a rag",
+    "expression": "eyes closed, wry smirk"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands (phone, rag); Hank: 2 hands (both resting on the bar); total 4 hands"
+   ],
+   "lighting": "warm amber bar pendants and back-bar glow, soft shadows, night"
+  }
+ },
+ {
+  "panel_id": "p02-04",
+  "shot": {
+   "panel_id": "p02-04",
+   "characters": [
+    "hank",
+    "regular"
+   ],
+   "location": "rustys-int",
+   "camera": "medium over-the-shoulder shot from behind the two men, 35mm, toward a wall TV \u2014 composed for a 4:5 frame",
+   "action": "Seen from behind, Hank and the Regular throw both arms up in protest at the wall TV, which now shows a blank glowing infomercial screen with a presenter in glasses and a pink blouse. The channel has just changed.",
+   "costume_state": "hank: white trucker cap, red plaid vest over white tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Aw, come on Tess, we were watching that!"
+    }
+   ],
+   "sfx": "CLICK!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p02-04",
+   "aspect": "4:5",
+   "camera": "medium over-the-shoulder shot from behind the two men, 35mm, toward a wall TV \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p02-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "hank": {
+    "position": "foreground left, back to camera, seated at the bar",
+    "pose": "both arms thrown up, shoulders raised, head turned up toward the TV",
+    "expression": "not visible, back of head"
+   },
+   "spatial_rules": [
+    "The Regular: 2 hands as posed; recount every hand including the Regular's"
+   ],
+   "lighting": "cool TV glow on the men's silhouettes from the front, warm amber bar light behind",
+   "regular": {
+    "position": "nearer the camera at the right end of the counter, seen from behind; Hank further along the bar",
+    "pose": "both arms thrown up in protest",
+    "expression": "outraged (seen from behind)"
+   }
+  }
+ },
+ {
+  "panel_id": "p03-01",
+  "shot": {
+   "panel_id": "p03-01",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "wide profile tracking shot, side-on, 35mm \u2014 composed for a 3:2 frame",
+   "action": "Rainy city street at 2:40 AM beside a brick wall under an industrial skyline, wet pavement and lamplight. Tess trudges left to right in the rain, hood up, balled-up apron in one hand, tilting her head up to look at the sky.",
+   "costume_state": "tess: purple hoodie hood up over black tee, jeans, sneakers; green apron in hand",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "CAPTION",
+     "text": "2:40 A.M."
+    },
+    {
+     "speaker": "Tess (thought)",
+     "text": "Another night, another forty bucks in tips..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p03-01",
+   "aspect": "3:2",
+   "camera": "wide profile tracking shot, side-on, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_hoodie"
+   },
+   "props": [],
+   "layout": "source/panels/p03-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "midground, moving left to right along the sidewalk",
+    "pose": "walking, shoulders slumped, one hand clutching the apron, head tilted up",
+    "expression": "weary, resigned"
+   },
+   "spatial_rules": [],
+   "lighting": "night rain, cold sodium street lamps, blue-grey skyline glow, wet reflections"
+  }
+ },
+ {
+  "panel_id": "p03-02",
+  "shot": {
+   "panel_id": "p03-02",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "medium close-up from behind and beside, over her shoulder at the door, 50mm, tall framing \u2014 composed for a 9:16 frame",
+   "action": "A dim apartment hallway at night: Tess pulls a blank door-hanger notice off her door handle with one hand, apron still in the other hand, reading it with alarm.",
+   "costume_state": "tess: purple hoodie hood up, jeans",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OH COME ON! THIRTY DAYS?!?"
+    },
+    {
+     "speaker": "HANGER",
+     "text": "EVICTION NOTICE"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p03-02",
+   "aspect": "9:16",
+   "camera": "medium close-up from behind and beside, over her shoulder at the door, 50mm, tall framing \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_hoodie"
+   },
+   "props": [],
+   "layout": "source/panels/p03-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "foreground left, turned toward the door at right",
+    "pose": "one hand lifting the hanger from the handle, other hand holding the balled apron",
+    "expression": "aghast, mouth open"
+   },
+   "spatial_rules": [],
+   "lighting": "flat overhead hallway light, cool and dim, night"
+  }
+ },
+ {
+  "panel_id": "p03-03",
+  "shot": {
+   "panel_id": "p03-03",
+   "characters": [
+    "tess"
+   ],
+   "location": "apartment",
+   "camera": "medium shot, high angle from beside the TV looking back toward the couch, 35mm \u2014 composed for a 5:4 frame",
+   "action": "Tess sits on the red couch holding a game controller, looking at the TV off-frame. Two beer cans and a bag of chips sit on the coffee table; a hoodie is draped over the couch arm.",
+   "costume_state": "tess: black tee, jeans, hair in bun; hoodie off on couch arm",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Well hello, old friend... Let's see if I still remember how to play you."
+    },
+    {
+     "speaker": "TV",
+     "text": "CONTINUE? SAVE FILE: 11 YEARS AGO"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p03-03",
+   "aspect": "5:4",
+   "camera": "medium shot, high angle from beside the TV looking back toward the couch, 35mm \u2014 composed for a 5:4 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "game-setup"
+   ],
+   "layout": "references/locations/apartment/cams/p03-03.png"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "centre of the couch, midground",
+    "pose": "seated, leaning slightly forward, both hands on the controller",
+    "expression": "wry fond smile"
+   },
+   "spatial_rules": [],
+   "lighting": "cool blue TV glow from the front-left, warm lamp glow at the wall, night"
+  }
+ },
+ {
+  "panel_id": "p03-04",
+  "shot": {
+   "panel_id": "p03-04",
+   "characters": [],
+   "location": "apartment",
+   "camera": "close-up, slightly tilted, 50mm, on framed photos on a TV stand \u2014 composed for a 5:4 frame",
+   "action": "Close-up of the framed photo on the TV stand: an old selfie of two laughing friends, the second friend's face scribbled out in white marker.",
+   "costume_state": "tess in photo: blue sweater, hair loose",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "PHOTO WRITING",
+     "text": "L.A. or bust!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p03-04",
+   "aspect": "5:4",
+   "camera": "close-up, slightly tilted, 50mm, on framed photos on a TV stand \u2014 composed for a 5:4 frame",
+   "props": [
+    "photo"
+   ],
+   "layout": "source/panels/p03-04-nolines.jpg"
+  },
+  "staging": {
+   "lighting": "soft TV glow from one side, warm dim shelf light, shallow depth of field"
+  }
+ },
+ {
+  "panel_id": "p04-01",
+  "shot": {
+   "panel_id": "p04-01",
+   "characters": [
+    "tess"
+   ],
+   "location": "apartment",
+   "camera": "medium shot, over Tess's shoulder with her at the right edge, 35mm, slight Dutch tilt \u2014 composed for a 21:9 frame",
+   "action": "Tess grips a controller and leans toward a widescreen TV showing a glitching glowing blast over green hills. Photos, an envelope and beer cans sit on the stand and table; the screen flickers with static.",
+   "costume_state": "tess: black tee, hair in bun",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Huh? Don't you dare crash on me..."
+    }
+   ],
+   "sfx": "KRZZZT",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p04-01",
+   "aspect": "21:9",
+   "camera": "medium shot, over Tess's shoulder with her at the right edge, 35mm, slight Dutch tilt \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "game-setup"
+   ],
+   "layout": "source/panels/p04-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "right edge foreground, profile toward the TV at left",
+    "pose": "both hands on the controller, leaning toward the screen",
+    "expression": "startled, lips parted"
+   },
+   "spatial_rules": [],
+   "lighting": "strong flickering TV glow on her face, dark room, night window"
+  }
+ },
+ {
+  "panel_id": "p04-02",
+  "shot": {
+   "panel_id": "p04-02",
+   "characters": [],
+   "location": "apartment",
+   "camera": "close-up straight on at the TV screen, 50mm \u2014 composed for a 4:5 frame",
+   "action": "The TV screen flashes blank white and a blank glowing cyan interface panel pops up in the centre of it.",
+   "costume_state": "none",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CONTESTANT LOCATED: TESS ROURKE - HUMAN (RARE)"
+    }
+   ],
+   "sfx": "THWUP!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p04-02",
+   "aspect": "4:5",
+   "camera": "close-up straight on at the TV screen, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p04-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "environment-only",
+   "spatial_rules": [],
+   "lighting": "blown-out white screen glow, dark surrounding room"
+  }
+ },
+ {
+  "panel_id": "p04-03",
+  "shot": {
+   "panel_id": "p04-03",
+   "characters": [
+    "tess"
+   ],
+   "location": "apartment",
+   "camera": "medium close-up, profile, 50mm, Tess at right facing a TV at left \u2014 composed for a 1:1 frame",
+   "action": "Tess holding a beer can in one hand stares at the TV screen while frost and static creep across it from the edges and a blank glowing cyan interface panel hovers.",
+   "costume_state": "tess: black tee, hair in bun",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "What the... how does it know my name?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "THE CULL WELCOMES YOU"
+    }
+   ],
+   "sfx": "THWUP!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p04-03",
+   "aspect": "1:1",
+   "camera": "medium close-up, profile, 50mm, Tess at right facing a TV at left \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p04-03-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "right of frame in profile, TV at left",
+    "pose": "holding a beer can at chest height, leaning slightly forward",
+    "expression": "confused, wide-eyed"
+   },
+   "spatial_rules": [],
+   "lighting": "cold blue-white TV glow on her face, dark room"
+  }
+ },
+ {
+  "panel_id": "p04-04",
+  "shot": {
+   "panel_id": "p04-04",
+   "characters": [],
+   "location": "apartment",
+   "camera": "wide shot, high angle into the corner of the room, washed out in white, 24mm \u2014 composed for a 3:2 frame",
+   "action": "A burst of white light floods the room. Tess has vanished; one beer can hangs in mid-air, a controller and a can sit on the table, a hoodie lies on the couch.",
+   "costume_state": "none",
+   "continuity_refs": [
+    "p04-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess (off-panel)",
+     "text": "WHAAA...!?!"
+    }
+   ],
+   "sfx": "FWOOSH!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p04-04",
+   "aspect": "3:2",
+   "camera": "wide shot, high angle into the corner of the room, washed out in white, 24mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {},
+   "props": [],
+   "layout": "source/panels/p04-04-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "environment-only",
+   "spatial_rules": [],
+   "lighting": "overexposed white flash filling the room, bleaching shadows"
+  }
+ },
+ {
+  "panel_id": "p05-01",
+  "shot": {
+   "panel_id": "p05-01",
+   "characters": [
+    "tess"
+   ],
+   "location": "sky-islands",
+   "camera": "wide splash, high-angle from above looking down on her, 24mm \u2014 composed for a 2:3 frame",
+   "action": "Tess free-falls head-down through the sky, arms flailing, past floating green islands and a crystal-ice island, with water far below and light beams. Her bun is coming loose.",
+   "costume_state": "tess: black tee, jeans, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "AAAAAAAHHHHH!!! WHAT IS HAPPENING?!?\""
+    },
+    {
+     "speaker": "CAPTION",
+     "text": "GLOBAL BROADCAST: WELCOME TO THE CULL. CYCLE 9,412. CONTESTANTS: 1,204,889. FLOOR 1 OF 100"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p05-01",
+   "aspect": "2:3",
+   "camera": "wide splash, high-angle from above looking down on her, 24mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p05-01-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "upper centre, tumbling, camera above looking down",
+    "pose": "head-down, arms and legs flailing, hair streaming",
+    "expression": "screaming, panicked"
+   },
+   "spatial_rules": [],
+   "lighting": "bright daylight, sun-lit clouds and light beams, clear blue sky"
+  }
+ },
+ {
+  "panel_id": "p06-01",
+  "shot": {
+   "panel_id": "p06-01",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium-wide shot, high angle, 35mm \u2014 composed for a 3:2 frame",
+   "action": "Tess crash-lands face-first on the grassy hillside with her legs up in the air, wincing and holding her nose with one hand. A blank glowing cyan interface panel hovers nearby.",
+   "costume_state": "tess: black tee, jeans, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TUTORIAL: YOU HAVE A HUD. TRY BLINKING TWICE."
+    },
+    {
+     "speaker": "Tess",
+     "text": "Ow... ow ow ow..."
+    }
+   ],
+   "sfx": "THUD!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p06-01",
+   "aspect": "3:2",
+   "camera": "medium-wide shot, high angle, 35mm \u2014 composed for a 3:2 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "centre of the hillside, camera above",
+    "pose": "face-down in the grass, legs up behind her, one hand clutching her nose",
+    "expression": "wincing in pain"
+   },
+   "spatial_rules": [],
+   "lighting": "bright sunlit hills, twin suns, soft shadows"
+  }
+ },
+ {
+  "panel_id": "p06-02",
+  "shot": {
+   "panel_id": "p06-02",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium shot from behind her right shoulder, low angle, tilted frame, 35mm \u2014 composed for a 9:16 frame",
+   "action": "Tess sits in the grass and reaches one hand toward a floating blank glowing cyan interface panel hovering in front of her.",
+   "costume_state": "tess: black tee, jeans",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Tess Rourke... that's me! It's like one of those game menus... but it's floating in the AIR!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRAGILE) / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIGOR 1 / ODDS OF SURVIVING FLOOR 1: 0.04%"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p06-02",
+   "aspect": "9:16",
+   "camera": "medium shot from behind her right shoulder, low angle, tilted frame, 35mm \u2014 composed for a 9:16 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-02-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "left foreground, seated in the grass, camera behind her right shoulder",
+    "pose": "seated, one hand reaching forward to the panel, other hand braced on the grass",
+    "expression": "amazed, curious"
+   },
+   "spatial_rules": [],
+   "lighting": "sunlit hillside with cyan panel glow on her hand"
+  }
+ },
+ {
+  "panel_id": "p06-03",
+  "shot": {
+   "panel_id": "p06-03",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "close-up from behind the translucent panel, 50mm \u2014 composed for a 4:5 frame",
+   "action": "Tess pokes the hovering blank glowing cyan interface panel with one finger, eyes wide, seen through the translucent panel.",
+   "costume_state": "tess: black tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "And I can touch it?!? This is crazy..."
+    },
+    {
+     "speaker": "HUD (mirrored)",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRA... / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIG... / ODDS OF SURVIVING FLOOR 1: 0..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p06-03",
+   "aspect": "4:5",
+   "camera": "close-up from behind the translucent panel, 50mm \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p06-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "behind the translucent panel, filling the frame",
+    "pose": "one finger touching the panel",
+    "expression": "shocked, eyes wide"
+   },
+   "spatial_rules": [],
+   "lighting": "daylight with cyan glow from the panel across her face"
+  }
+ },
+ {
+  "panel_id": "p06-04",
+  "shot": {
+   "panel_id": "p06-04",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "close-up on face and hand, slightly low angle, 50mm \u2014 composed for a 1:1 frame",
+   "action": "Tess presses her palm flat to her forehead and grimaces in disbelief.",
+   "costume_state": "tess: black tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Point zero four percent?!? Either I'm dead, or I hit my head REALLY hard..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p06-04",
+   "aspect": "1:1",
+   "camera": "close-up on face and hand, slightly low angle, 50mm \u2014 composed for a 1:1 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p06-04-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "filling the frame against blue sky",
+    "pose": "palm pressed to forehead, head slightly bowed",
+    "expression": "grimacing, disbelieving"
+   },
+   "spatial_rules": [],
+   "lighting": "clear bright daylight, blue sky behind"
+  }
+ },
+ {
+  "panel_id": "p07-01",
+  "shot": {
+   "panel_id": "p07-01",
+   "characters": [
+    "tess",
+    "crystalback-drifter"
+   ],
+   "location": "floor1-hills",
+   "camera": "wide shot, from behind and above Tess at lower right, 35mm \u2014 composed for a 21:9 frame",
+   "action": "In a rocky grassy clearing among ruins, a blue crystalline brute and a red lizard-man in a loincloth square off in the distance. Tess crouches in the grass at lower right and watches. Blank floating cyan interface plates hover above each of them.",
+   "costume_state": "tess: black tee, jeans, sneakers",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CRYSTALBACK \u2022 LV 9"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE \u2022 LV 1"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p07-01",
+   "aspect": "21:9",
+   "camera": "wide shot, from behind and above Tess at lower right, 35mm \u2014 composed for a 21:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-01-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "depth-staged",
+   "tess": {
+    "position": "foreground lower right, seen from behind",
+    "pose": "crouched low, one hand braced on the grass, head turned toward the fighters",
+    "expression": "wary, intent (barely visible)"
+   },
+   "crystalback-drifter": {
+    "position": "two creatures in the midground distance, Crystalback left, Drifter right, circling each other",
+    "pose": "both in fighting stances, fists raised, closing distance",
+    "expression": "snarling, hostile"
+   },
+   "spatial_rules": [
+    "Tess: 2 hands (one on the grass, one on her knee); Crystalback: 2 hands (fists raised); Drifter: 2 hands (claws open); total 6 hands"
+   ],
+   "lighting": "bright sunlit clearing, twin suns, long shadows from the ruins"
+  }
+ },
+ {
+  "panel_id": "p07-02",
+  "shot": {
+   "panel_id": "p07-02",
+   "characters": [
+    "crystalback-drifter"
+   ],
+   "location": "floor1-hills",
+   "camera": "close-up action shot, dynamic low angle, 35mm, slanted frame \u2014 composed for a 1:1 frame",
+   "action": "Crystalback punches Drifter square in the chest with a huge crystal fist, sending out a burst of debris and dust; a blank floating cyan interface number rises above him.",
+   "costume_state": "none",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Crystalback",
+     "text": "Weak! Too weak! Who's next?!?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+40 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6 (empty red bar)"
+    }
+   ],
+   "sfx": "THOOM!",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p07-02",
+   "aspect": "1:1",
+   "camera": "close-up action shot, dynamic low angle, 35mm, slanted frame \u2014 composed for a 1:1 frame",
+   "turnarounds": {},
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-02-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "crystalback-drifter": {
+    "position": "Crystalback left foreground striking toward Drifter right midground",
+    "pose": "Crystalback's right fist driving into Drifter's chest, Drifter reeling backward off his feet",
+    "expression": "Crystalback roaring with contempt, Drifter grimacing in pain"
+   },
+   "spatial_rules": [],
+   "lighting": "hard sunlight, dust burst backlit, sharp rim light on the crystal"
+  }
+ },
+ {
+  "panel_id": "p07-03",
+  "shot": {
+   "panel_id": "p07-03",
+   "characters": [
+    "tess"
+   ],
+   "location": "floor1-hills",
+   "camera": "medium close-up, low angle, slanted frame, 50mm \u2014 composed for a 2:3 frame",
+   "action": "Tess crouches in the grass and stares up wide-eyed at the fight off-frame.",
+   "costume_state": "tess: black tee",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Holy shit... those numbers went right INTO him! I can actually SEE the experience points!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p07-03",
+   "aspect": "2:3",
+   "camera": "medium close-up, low angle, slanted frame, 50mm \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "layout": "source/panels/p07-03-nolines.jpg",
+   "orig_aspect": "9:16"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "centre frame, crouched low in tall grass",
+    "pose": "crouched, hands on the grass, head tilted up toward the fight",
+    "expression": "wide-eyed, stunned"
+   },
+   "spatial_rules": [],
+   "lighting": "bright daylight with flickering burst light from off-frame"
+  }
+ },
+ {
+  "panel_id": "p07-04",
+  "shot": {
+   "panel_id": "p07-04",
+   "characters": [
+    "tess"
+   ],
+   "location": "lake-island",
+   "camera": "extreme wide shot, 24mm, Tess tiny lower-left foreground",
+   "action": "A wide valley with a lake and floating islands under a stormy sky. Tess, tiny in the lower left foreground, throws her arms out in dismay while a colossal horned armoured robot stomps in the far distance at right; a blank glowing cyan interface panel hovers in the air.",
+   "costume_state": "tess: black tee, jeans",
+   "continuity_refs": [],
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "71:59:58 / STAIRWELL \u2192 41 MI"
+    },
+    {
+     "speaker": "Tess",
+     "text": "FORTY-ONE MILES?!? OH COME ON!!!"
+    }
+   ],
+   "sfx": "TAGUUM",
+   "source_flag": "none"
+  },
+  "plan": {
+   "id": "p07-04",
+   "aspect": "16:9",
+   "camera": "extreme wide shot, 24mm, Tess tiny lower-left foreground",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [
+    "hud"
+   ],
+   "layout": "source/panels/p07-04-nolines.jpg"
+  },
+  "staging": {
+   "staging_type": "single",
+   "tess": {
+    "position": "lower left foreground, tiny against the valley",
+    "pose": "standing, arms thrown out to the sides, head back",
+    "expression": "exasperated, shouting"
+   },
+   "spatial_rules": [],
+   "lighting": "stormy overcast sky with shafts of daylight on the lake, dark clouds"
+  }
+ }
+]

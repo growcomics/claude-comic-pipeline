@@ -1,0 +1,17 @@
+{
+ "job": "page:p21-01",
+ "kind": "page",
+ "prompt_sha": "e48647e06b56b032b2331fc8463f6ecef91ede9103de7337aa2b6405777a94cf",
+ "attach": [
+  "scene:sky-islands:wide",
+  "prop:hud",
+  "layout:source/panels/p21-01-nolines.jpg"
+ ],
+ "aspect": "1:1",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

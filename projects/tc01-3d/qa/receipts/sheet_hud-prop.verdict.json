@@ -1,0 +1,41 @@
+{
+ "job": "sheet:hud-prop",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "024e9a91",
+ "winner_file": "_flow/sheet__hud-prop/024e9a91.jpg",
+ "ranked": [
+  {
+   "flow_id": "024e9a91",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Blank glowing panels, header bar, placeholder bars and icons, no glyphs; flat silhouette mannequin; clean",
+   "file": "_flow/sheet__hud-prop/024e9a91.jpg"
+  },
+  {
+   "flow_id": "14630396",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Blank, no glyphs; landscape panel; faint, low-contrast against grey bg",
+   "file": "_flow/sheet__hud-prop/14630396.jpg"
+  },
+  {
+   "flow_id": "23890b84",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "No readable letters but tiny triangle/'A'-like glyph in header and icon marks; borderline text risk; good glow",
+   "file": "_flow/sheet__hud-prop/23890b84.jpg"
+  },
+  {
+   "flow_id": "703730f8",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Blank, but mannequin is sculpted 3D figure with visible anatomy not flat silhouette; panel overly empty, header barely present",
+   "file": "_flow/sheet__hud-prop/703730f8.jpg"
+  }
+ ],
+ "tags": [
+  "soft:borderline-glyph:23890b84"
+ ],
+ "notes_main": "No candidate has legible letters/numbers; 23890b84 has tiny glyph-like icons."
+}

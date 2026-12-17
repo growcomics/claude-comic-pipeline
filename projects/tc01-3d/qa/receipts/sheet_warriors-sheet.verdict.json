@@ -1,0 +1,41 @@
+{
+  "job": "sheet:warriors-sheet",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "2ee3db01",
+  "winner_file": "_flow/sheet__warriors-sheet/2ee3db01.jpg",
+  "ranked": [
+    {
+      "flow_id": "2ee3db01",
+      "file": "_flow/sheet__warriors-sheet/2ee3db01.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Six figures, each two arms/legs, one clear solid mannequin, no text; mannequin shorter than figures (scale soft)."
+    },
+    {
+      "flow_id": "986a1af7",
+      "file": "_flow/sheet__warriors-sheet/986a1af7.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin partly overlapped by Krom's axe/body, faint tick marks at edge."
+    },
+    {
+      "flow_id": "47b30358",
+      "file": "_flow/sheet__warriors-sheet/47b30358.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin outline overlapped by axe, scale small."
+    },
+    {
+      "flow_id": "97fc08c2",
+      "file": "_flow/sheet__warriors-sheet/97fc08c2.jpg",
+      "pass": false,
+      "blocking_defects": [
+        "Krom front: extra axe head/second haft at lower left reads as extra weapon/limb-like clutter, scale reads wrong"
+      ],
+      "notes": ""
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

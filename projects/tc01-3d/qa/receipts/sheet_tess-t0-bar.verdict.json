@@ -1,0 +1,41 @@
+{
+ "job": "sheet:tess-t0-bar",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "de19410a",
+ "winner_file": "_flow/sheet__tess-t0-bar/de19410a.jpg",
+ "ranked": [
+  {
+   "flow_id": "de19410a",
+   "file": "_flow/sheet__tess-t0-bar/de19410a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Face matches card; green apron with tie, belt+buckle visible, jeans, red/white sneakers; one outline mannequin; proportions match T0."
+  },
+  {
+   "flow_id": "cf8a3300",
+   "file": "_flow/sheet__tess-t0-bar/cf8a3300.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; apron front tie, belt barely visible."
+  },
+  {
+   "flow_id": "a2e1ea09",
+   "file": "_flow/sheet__tess-t0-bar/a2e1ea09.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; belt hidden by apron, apron slightly low; legs a bit short."
+  },
+  {
+   "flow_id": "8a62789d",
+   "file": "_flow/sheet__tess-t0-bar/8a62789d.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; no belt visible, apron plain."
+  }
+ ],
+ "tags": [
+  "pass"
+ ],
+ "notes_main": "All four take consistent identity; picked for visible belt/buckle and apron tie."
+}

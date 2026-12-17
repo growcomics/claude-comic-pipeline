@@ -1,0 +1,79 @@
+{
+  "job": "page:p03-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "164264d0",
+  "winner_file": "_flow/page__p03-02__a9x16/164264d0.jpg",
+  "winner_aspect": "9:16",
+  "ranked": [
+    {
+      "flow_id": "164264d0",
+      "file": "_flow/page__p03-02__a9x16/164264d0.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "9:16, hood up, aghast face large, hanger with hole at door, apron in hand, matches original"
+    },
+    {
+      "flow_id": "62b26f0b",
+      "file": "_flow/page__p03-02__a9x16/62b26f0b.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "9:16, hood up, notice taped, face smaller"
+    },
+    {
+      "flow_id": "ee3b6dd7",
+      "file": "_flow/page__p03-02__a9x16/ee3b6dd7.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "9:16, hood down bun; faces away"
+    },
+    {
+      "flow_id": "d97f32ff",
+      "file": "_flow/page__p03-02__a9x16/d97f32ff.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "9:16, hood down bun, okay"
+    },
+    {
+      "flow_id": "ee1255cc",
+      "file": "_flow/page__p03-02/ee1255cc.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, hood up, aghast; good"
+    },
+    {
+      "flow_id": "66acf221",
+      "file": "_flow/page__p03-02/66acf221.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, hood up, good"
+    },
+    {
+      "flow_id": "69956494",
+      "file": "_flow/page__p03-02/69956494.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, hood up, good, notice not on handle"
+    },
+    {
+      "flow_id": "9f67fe5f",
+      "file": "_flow/page__p03-02/9f67fe5f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, hood down, back view"
+    }
+  ],
+  "tags": [
+    "orientation:tall"
+  ],
+  "notes_main": "Original is a tall strip. 9:16 shows hood-up Tess aghast, door and notice, matching original; notice blank (faint blurry lines only).",
+  "verified_fullres": true
+}

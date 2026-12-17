@@ -1,0 +1,1117 @@
+{
+ "panels": [
+  {
+   "id": "p01-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Grassy mountain meadow, daytime, twin suns, floating rocks",
+   "characters": "Tess",
+   "camera": "Splash, extreme low angle looking up (worm's-eye) from grass level, Tess MS-to-WS, looking up and to her right",
+   "action": "Tess stands tall over the camera, gazing up at the sky with parted lips, hands loose at her sides, a faint huge silhouette in the clouds behind her, two bright suns, pebbles floating, blurred grass in foreground.",
+   "wardrobe_changes": "Debut. Black fitted short-sleeve tee, blue high-waist jeans, black belt with silver buckle, brown hair in loose bun. Visibly more muscular/curvy build (forearms, biceps) than at start of story - this cover shows her grown state.",
+   "dialogue": [
+    {
+     "speaker": "TITLE",
+     "text": "THE CULL"
+    },
+    {
+     "speaker": "CREDIT",
+     "text": "Art by Boogie / Story by Growgetter / GrowGetterComics.com"
+    }
+   ],
+   "sfx": "none",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p02-01",
+   "box": [
+    0.018,
+    0.012,
+    0.982,
+    0.3
+   ],
+   "location": "Exterior of Rusty's Tap bar, city street, night",
+   "characters": "none",
+   "camera": "WS establishing, low angle, down the sidewalk toward the storefront",
+   "action": "Warmly lit bar facade with glowing yellow windows and a neon-style 'Rusty's Tap' sign; dark city skyline at left.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [],
+   "sfx": "none",
+   "content_flag": "none"
+  },
+  {
+   "id": "p02-02",
+   "box": [
+    0.018,
+    0.308,
+    0.982,
+    0.614
+   ],
+   "location": "Interior of Rusty's Tap, bar counter, night",
+   "characters": "Tess (bartender), Hank, bald bearded man in white tank top",
+   "camera": "MS/MLS, across the bar from customer side, TV at left",
+   "action": "Tess pulls a beer from the tap with a smile while two regulars sit at the bar. A TV on the wall shows a blonde woman in a pink bikini posing on a yacht. Hank asks about it.",
+   "wardrobe_changes": "Tess (introduction as bartender): black tee, green waist apron, jeans, hair in bun. Hank: white trucker cap, ginger beard, red plaid vest over white tee. Bald man: white tank, gray goatee.",
+   "dialogue": [
+    {
+     "speaker": "TV",
+     "text": "LEVEL UP YOUR LIFE."
+    },
+    {
+     "speaker": "Hank",
+     "text": "Hey Tess, isn't that your old buddy Sloane on the TV?"
+    },
+    {
+     "speaker": "Bald man",
+     "text": "Damn! She looks like a million bucks!"
+    }
+   ],
+   "sfx": "PSHHH...",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p02-03",
+   "box": [
+    0.018,
+    0.621,
+    0.495,
+    0.986
+   ],
+   "location": "Rusty's Tap bar counter, night",
+   "characters": "Hank, Tess",
+   "camera": "MS two-shot, Hank left behind tap, Tess right in foreground",
+   "action": "Hank grins, leaning on the bar beside a full beer. Tess, eyes closed with a smirk, wipes/looks at a phone in hand while telling them last call.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Didn't you two used to be joined at the hip?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "That was a long time ago, Hank... Last call, guys!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p02-04",
+   "box": [
+    0.508,
+    0.621,
+    0.982,
+    0.986
+   ],
+   "location": "Rusty's Tap, night",
+   "characters": "Hank (back), bald man (back), TV commercial presenter",
+   "camera": "MS over-the-shoulder from behind the two men toward a wall TV",
+   "action": "Tess has just switched the TV off/changed it (a 'CALL NOW' infomercial with a blue-haired woman in glasses and pink blouse shows). Both men throw up their arms in protest, facing away from camera.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Hank",
+     "text": "Aw, come on Tess, we were watching that!"
+    }
+   ],
+   "sfx": "CLICK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-01",
+   "box": [
+    0.021,
+    0.014,
+    0.979,
+    0.413
+   ],
+   "location": "Rainy city street beside a wall, industrial skyline, 2:40 AM",
+   "characters": "Tess",
+   "camera": "WS profile, side-on tracking, Tess walking left to right",
+   "action": "Tess trudges through the rain, hood up, carrying her balled-up green apron, looking up at the sky; thought bubble.",
+   "wardrobe_changes": "Wearing purple hoodie (hood up) over black tee, blue jeans, white/red New Balance-style sneakers; green apron in hand.",
+   "dialogue": [
+    {
+     "speaker": "CAPTION",
+     "text": "2:40 A.M."
+    },
+    {
+     "speaker": "Tess (thought)",
+     "text": "Another night, another forty bucks in tips..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-02",
+   "box": [
+    0.014,
+    0.417,
+    0.462,
+    0.99
+   ],
+   "location": "Apartment door / hallway, night",
+   "characters": "Tess",
+   "camera": "MCU-MS from behind-side, over her shoulder at door; tall vertical panel",
+   "action": "Tess, hood still up, pulls an EVICTION NOTICE hanger from her door handle, aghast, apron still in the other hand.",
+   "wardrobe_changes": "same hoodie, hood up",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OH COME ON! THIRTY DAYS?!?"
+    },
+    {
+     "speaker": "HANGER",
+     "text": "EVICTION NOTICE"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-03",
+   "box": [
+    0.462,
+    0.423,
+    0.979,
+    0.689
+   ],
+   "location": "Tess's small living room/apartment, night",
+   "characters": "Tess",
+   "camera": "MS high-ish angle from the left of the TV looking back toward the couch",
+   "action": "Tess sits on a red couch with a game controller; the TV shows a 'GG' logo and 'CONTINUE? SAVE FILE: 11 YEARS AGO'. Two cans of beer and a bag of chips on the coffee table; framed photos on the TV stand; her purple hoodie draped on the couch arm.",
+   "wardrobe_changes": "Hoodie off; black tee, blue jeans, hair in bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Well hello, old friend... Let's see if I still remember how to play you."
+    },
+    {
+     "speaker": "TV",
+     "text": "CONTINUE? SAVE FILE: 11 YEARS AGO"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p03-04",
+   "box": [
+    0.462,
+    0.703,
+    0.979,
+    0.981
+   ],
+   "location": "Tess's living room, shelf, night",
+   "characters": "Tess and Sloane (in photo)",
+   "camera": "CU of framed photos on TV stand, slightly tilted",
+   "action": "Framed selfie of young Tess and blonde Sloane laughing; Sloane's face is scribbled over with white marker and red handwriting 'L.A. or bust!' A second photo beside it shows a blonde woman in red bikini top (Sloane).",
+   "wardrobe_changes": "Young Tess in blue sweater, hair loose.",
+   "dialogue": [
+    {
+     "speaker": "PHOTO WRITING",
+     "text": "L.A. or bust!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-01",
+   "box": [
+    0.023,
+    0.011,
+    0.976,
+    0.318
+   ],
+   "location": "Tess's living room, night",
+   "characters": "Tess",
+   "camera": "MS, over Tess's shoulder (she is at right edge) looking at a widescreen TV, slightly Dutch",
+   "action": "Tess plays a game; the screen shows a blonde fighter in a glowing blast over green hills, glitching. The photos, envelope and beer cans sit on the stand/table.",
+   "wardrobe_changes": "Black tee, bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Huh? Don't you dare crash on me..."
+    }
+   ],
+   "sfx": "KRZZZT",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-02",
+   "box": [
+    0.014,
+    0.318,
+    0.425,
+    0.648
+   ],
+   "location": "Living room, night",
+   "characters": "none (TV screen only)",
+   "camera": "CU on the TV screen, straight on",
+   "action": "Screen turns blank white with a HUD pop-up addressing her by name.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CONTESTANT LOCATED: TESS ROURKE - HUMAN (RARE)"
+    }
+   ],
+   "sfx": "THWUP!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-03",
+   "box": [
+    0.44,
+    0.318,
+    0.986,
+    0.648
+   ],
+   "location": "Living room, night",
+   "characters": "Tess",
+   "camera": "MCU, Tess at right in profile facing a TV screen at left",
+   "action": "Tess, holding a beer can, stares at the screen; frost/static creeps over the screen.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "What the... how does it know my name?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "THE CULL WELCOMES YOU"
+    }
+   ],
+   "sfx": "THWUP!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p04-04",
+   "box": [
+    0.023,
+    0.648,
+    0.976,
+    0.987
+   ],
+   "location": "Living room, overexposed white flash",
+   "characters": "none (empty room)",
+   "camera": "WS, high angle into the corner of the room, washed out in white",
+   "action": "Tess has vanished in a flash of light; a can hangs in mid-air, the controller and a can sit on the table, her purple hoodie lies on the couch.",
+   "wardrobe_changes": "Tess absent.",
+   "dialogue": [
+    {
+     "speaker": "Tess (off-panel)",
+     "text": "WHAAA...!?!"
+    }
+   ],
+   "sfx": "FWOOSH!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p05-01",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "location": "Open sky above a floating-islands world (Floor 1), daytime",
+   "characters": "Tess",
+   "camera": "Full-page splash, high-angle from above looking down on Tess, who tumbles head-down, arms flailing",
+   "action": "Tess free-falls through the sky past floating green islands, a crystal-ice island, water and light beams; a yellow 'Global Broadcast' banner at bottom.",
+   "wardrobe_changes": "Black tee, blue jeans, white/red sneakers; hair coming loose from bun.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "AAAAAAAHHHHH!!! WHAT IS HAPPENING?!?\""
+    },
+    {
+     "speaker": "CAPTION",
+     "text": "GLOBAL BROADCAST: WELCOME TO THE CULL. CYCLE 9,412. CONTESTANTS: 1,204,889. FLOOR 1 OF 100"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-01",
+   "box": [
+    0.032,
+    0.029,
+    0.971,
+    0.359
+   ],
+   "location": "Grassy hillside, Floor 1, day",
+   "characters": "Tess",
+   "camera": "MS/WS high angle, Tess face-down in grass, legs up",
+   "action": "Tess crash-lands face-first on the hill, wincing and holding her nose. A HUD tutorial pop-up hovers.",
+   "wardrobe_changes": "Black tee, jeans, sneakers.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TUTORIAL: YOU HAVE A HUD. TRY BLINKING TWICE."
+    },
+    {
+     "speaker": "Tess",
+     "text": "Ow... ow ow ow..."
+    }
+   ],
+   "sfx": "THUD!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-02",
+   "box": [
+    0.012,
+    0.32,
+    0.574,
+    0.994
+   ],
+   "location": "Grassy hillside, day",
+   "characters": "Tess",
+   "camera": "MS from behind Tess's right shoulder, low, tilted frame",
+   "action": "Tess sits in the grass, reaching toward a floating blue HUD stat screen.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Tess Rourke... that's me! It's like one of those game menus... but it's floating in the AIR!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRAGILE) / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIGOR 1 / ODDS OF SURVIVING FLOOR 1: 0.04%"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-03",
+   "box": [
+    0.563,
+    0.339,
+    0.986,
+    0.674
+   ],
+   "location": "Grassy hillside, day",
+   "characters": "Tess",
+   "camera": "CU, from behind the translucent HUD so the text is mirrored",
+   "action": "Tess pokes the hovering HUD panel, eyes wide with shock.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "And I can touch it?!? This is crazy..."
+    },
+    {
+     "speaker": "HUD (mirrored)",
+     "text": "TESS ROURKE / SPECIES: HUMAN (RARE. FRA... / CLASS: NONE / MIGHT 1 \u00b7 BULK 1 \u00b7 GRACE 1 \u00b7 VIG... / ODDS OF SURVIVING FLOOR 1: 0..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p06-04",
+   "box": [
+    0.52,
+    0.657,
+    0.986,
+    0.987
+   ],
+   "location": "Outdoors, blue sky",
+   "characters": "Tess",
+   "camera": "CU face and hand, slightly low",
+   "action": "Tess presses her palm to her forehead, grimacing in disbelief.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Point zero four percent?!? Either I'm dead, or I hit my head REALLY hard..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-01",
+   "box": [
+    0.026,
+    0.019,
+    0.973,
+    0.268
+   ],
+   "location": "Rocky grassy clearing among ruins, Floor 1, day",
+   "characters": "Tess, Crystalback, Drifter",
+   "camera": "WS, from behind and above Tess at lower right; two creatures face off in the distance",
+   "action": "Crystalback (blue crystalline humanoid) and Drifter (red lizard-man with loincloth) square off; Tess crouches and watches from the grass. Floating HUD name/level plates above each.",
+   "wardrobe_changes": "Tess unchanged.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "CRYSTALBACK \u2022 LV 9"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6"
+    },
+    {
+     "speaker": "HUD",
+     "text": "TESS ROURKE \u2022 LV 1"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-02",
+   "box": [
+    0.014,
+    0.269,
+    0.709,
+    0.704
+   ],
+   "location": "Same clearing, action burst",
+   "characters": "Crystalback, Drifter",
+   "camera": "CU action, dynamic angle, slanted panel",
+   "action": "Crystalback punches Drifter in the chest with a huge crystal fist and a debris burst; XP number floats.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Crystalback",
+     "text": "Weak! Too weak! Who's next?!?"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+40 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "DRIFTER \u2022 LV 6 (empty red bar)"
+    }
+   ],
+   "sfx": "THOOM!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-03",
+   "box": [
+    0.541,
+    0.269,
+    0.983,
+    0.704
+   ],
+   "location": "Grass clearing",
+   "characters": "Tess",
+   "camera": "MCU low, slanted panel; Tess crouching, looking up",
+   "action": "Tess, crouched in grass, stares wide-eyed at the fight.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Holy shit... those numbers went right INTO him! I can actually SEE the experience points!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p07-04",
+   "box": [
+    0.026,
+    0.704,
+    0.973,
+    0.979
+   ],
+   "location": "Wide valley with lake and floating islands, stormy sky, day",
+   "characters": "Tess (tiny), giant armored robot silhouette",
+   "camera": "EWS, Tess tiny in lower left foreground, giant humanoid robot far right",
+   "action": "HUD countdown shows 71:59:58 and a stairwell 41 miles away; a colossal mech with horns stomps in the distance.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "71:59:58 / STAIRWELL \u2192 41 MI"
+    },
+    {
+     "speaker": "Tess",
+     "text": "FORTY-ONE MILES?!? OH COME ON!!!"
+    }
+   ],
+   "sfx": "TAGUUM",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-01",
+   "box": [
+    0.027,
+    0.014,
+    0.417,
+    0.298
+   ],
+   "location": "Cliffside lakeshore, night with two crescent moons",
+   "characters": "none",
+   "camera": "WS landscape",
+   "action": "Calm lake with distant mountains under two crescent moons; red mushrooms in the grass.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-02",
+   "box": [
+    0.417,
+    0.014,
+    0.992,
+    0.312
+   ],
+   "location": "Red rock cliff face, night/dusk",
+   "characters": "Tess",
+   "camera": "MS, side-on from slightly above",
+   "action": "Tess edges sideways along the cliff, arms spread against the rock.",
+   "wardrobe_changes": "none",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-03",
+   "box": [
+    0.014,
+    0.295,
+    0.44,
+    0.981
+   ],
+   "location": "Rocky outcrop, grass",
+   "characters": "Hollow (pale monster)",
+   "camera": "Tall vertical panel, low angle on monster",
+   "action": "A hunched pale Hollow with a toothed circular mouth where its face should be creeps from behind a rock; HUD plate shows it hostile.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 HOSTILE"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-04",
+   "box": [
+    0.441,
+    0.312,
+    0.977,
+    0.631
+   ],
+   "location": "Green-tinted background (alarm state)",
+   "characters": "Tess",
+   "camera": "MCU, three-quarter back view, looking over her shoulder",
+   "action": "Tess glances behind her as a red warning HUD pops up.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOSTILE BEHIND YOU"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Behind me...? Oh no..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p08-05",
+   "box": [
+    0.431,
+    0.639,
+    0.979,
+    0.991
+   ],
+   "location": "Grassy hillside by red cliffs",
+   "characters": "Tess, Hollow",
+   "camera": "MLS, Tess running toward camera, Hollow chasing behind",
+   "action": "Tess sprints away in terror with the Hollow loping on all fours behind.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "NOPE NOPE NOPE! SOMEBODY HELP ME!!!"
+    }
+   ],
+   "sfx": "SKRRT / SKRRT",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-01",
+   "box": [
+    0.032,
+    0.027,
+    0.552,
+    0.664
+   ],
+   "location": "Forest-edge meadow, day",
+   "characters": "Tess, Hollow",
+   "camera": "Tall panel, high angle on Hollow looming over a downed Tess",
+   "action": "The Hollow pins Tess on her back in the grass, claws on her shirt, mouth open; her HP bar is nearly empty.",
+   "wardrobe_changes": "Black tee slightly clawed/torn at the shoulder.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "GET OFF ME, YOU UGLY... THING!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HP (nearly empty bar)"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-02",
+   "box": [
+    0.538,
+    0.019,
+    0.977,
+    0.238
+   ],
+   "location": "Grass",
+   "characters": "Tess (hand only)",
+   "camera": "ECU on hand",
+   "action": "Her hand gropes through the grass and closes on a blue-gray rock.",
+   "wardrobe_changes": "none",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-03",
+   "box": [
+    0.538,
+    0.244,
+    0.977,
+    0.675
+   ],
+   "location": "Grass",
+   "characters": "Tess, Hollow",
+   "camera": "CU, close action",
+   "action": "Tess smashes the rock into the Hollow's toothed maw; damage numbers pop.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "DIE! DIE! DIE!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-6  -6  -19 CRIT!"
+    }
+   ],
+   "sfx": "THWACK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p09-04",
+   "box": [
+    0.012,
+    0.671,
+    0.988,
+    0.989
+   ],
+   "location": "Meadow by mountains, day",
+   "characters": "Tess, dead Hollow",
+   "camera": "WS from low ground, dead Hollow's arm foreground, Tess standing at right",
+   "action": "Tess stands over the dead Hollow holding a green-slimed rock, breathing hard.",
+   "wardrobe_changes": "Black tee torn along neckline.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "HOLLOW \u2022 LV 2 \u2022 DEAD"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+30 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL UP! \u2022 4 STAT POINTS"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Did I... did I just kill it? Those numbers went INTO me... I feel... stronger..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-01",
+   "box": [
+    0.021,
+    0.021,
+    0.683,
+    0.203
+   ],
+   "location": "Lake with island, dusk, tower of light",
+   "characters": "none",
+   "camera": "WS landscape",
+   "action": "A distant island with ruins and a column of light in the middle of a lake.",
+   "wardrobe_changes": "n/a",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "TRAIT UNLOCKED: KEEN SIGHHT (PASSIVE)"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-02",
+   "box": [
+    0.685,
+    0.018,
+    0.991,
+    0.207
+   ],
+   "location": "Green-lit backdrop",
+   "characters": "Tess",
+   "camera": "CU face",
+   "action": "Tess narrows her eyes, now pale blue.",
+   "wardrobe_changes": "Eyes pale blue; keen-sight trait.",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-03",
+   "box": [
+    0.021,
+    0.219,
+    0.683,
+    0.401
+   ],
+   "location": "Lake island with ruins, dusk",
+   "characters": "Red-hooded figure",
+   "camera": "WS, foreground red-cloaked figure watching at right",
+   "action": "Ruined temple and stairs on the island; a red hooded figure with a gold bracelet watches from the right.",
+   "wardrobe_changes": "new character",
+   "dialogue": [],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-04",
+   "box": [
+    0.685,
+    0.216,
+    0.991,
+    0.403
+   ],
+   "location": "Green backdrop",
+   "characters": "Tess",
+   "camera": "CU face",
+   "action": "Tess grimaces/grins in amazement.",
+   "wardrobe_changes": "Eyes pale blue.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Whoa... everything's so SHARP! I can see every crack in those ruins... and they're MILES away!"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-05",
+   "box": [
+    0.027,
+    0.408,
+    0.392,
+    0.985
+   ],
+   "location": "Grass field, beam of light",
+   "characters": "Tess",
+   "camera": "Tall panel, low angle on enormous sword",
+   "action": "A giant spiked bone cleaver rises in a beam of light; Tess stares.",
+   "wardrobe_changes": "none",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "A loot drop! But MIGHT 8?!? I've only got 1! I can barely lift this stupid thing!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIRES MIGHT 8 / YOUR MIGHT: 1 / PENALTY: -80% ACCURACY"
+    }
+   ],
+   "sfx": "SHHMM",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-06",
+   "box": [
+    0.404,
+    0.408,
+    0.971,
+    0.729
+   ],
+   "location": "Green-lit backdrop",
+   "characters": "Tess",
+   "camera": "MS back view, to the left of a HUD menu",
+   "action": "Tess taps MIGHT on the menu to allocate stat points.",
+   "wardrobe_changes": "Larger sword at hip.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Skills... Blessings... Shard slots? Why is all this stuff blurry?"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Fine. If MIGHT makes you stronger, then everything goes into MIGHT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MENU TESS ROURKE \u00b7 LV 3"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MIGHT 1 \u2192 5"
+    }
+   ],
+   "sfx": "",
+   "content_flag": "none"
+  },
+  {
+   "id": "p10-07",
+   "box": [
+    0.404,
+    0.738,
+    0.971,
+    0.985
+   ],
+   "location": "Orange backdrop",
+   "characters": "Tess",
+   "camera": "MS low angle, Tess holding the cleaver on her shoulder",
+   "action": "Tess hoists the cleaver and flexes her newly bigger right arm.",
+   "wardrobe_changes": "Visibly more muscular arms; black tee tighter over bust and shoulders.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Oh! OH! My arms are getting bigger! I can actually lift it now! Well... sort of..."
+    }
+   ],
+   "sfx": "",
+   "content_flag": "suggestive"
+  },
+  {
+   "id": "p11-01",
+   "box": [
+    0.017,
+    0.011,
+    0.491,
+    0.479
+   ],
+   "location": "Rocky ground, orange action",
+   "characters": "Tess, Hollow",
+   "camera": "MS from low angle, Tess mid-swing with the cleaver, Hollow looming",
+   "action": "Tess swings the cleaver wildly; it slices a Hollow's arm and green goo flies.",
+   "wardrobe_changes": "Arms very muscular; sword now larger.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Ha! I totally meant to do that!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+8 XP"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-24"
+    }
+   ],
+   "sfx": "SWING",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-02",
+   "box": [
+    0.508,
+    0.011,
+    0.98,
+    0.479
+   ],
+   "location": "Rocky ground",
+   "characters": "Tess, Hollow",
+   "camera": "MS, front-high",
+   "action": "Tess slams the cleaver into the ground; rubble and a hurt Hollow behind.",
+   "wardrobe_changes": "Arms muscular.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OWWW! YOU LITTLE BASTARD!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "-3"
+    }
+   ],
+   "sfx": "SHUNK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-03",
+   "box": [
+    0.017,
+    0.487,
+    0.491,
+    0.981
+   ],
+   "location": "Rocky ground",
+   "characters": "Tess, two Hollows",
+   "camera": "MS from behind, wide cleaver arc through two Hollows",
+   "action": "Tess slices two Hollows at once.",
+   "wardrobe_changes": "Arms bigger, shirt tight.",
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Two at once! Take THAT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 4 \u00b7 MIGHT +2"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+16 XP"
+    }
+   ],
+   "sfx": "SHHKK!",
+   "content_flag": "none"
+  },
+  {
+   "id": "p11-04",
+   "box": [
+    0.508,
+    0.487,
+    0.98,
+    0.981
+   ],
+   "location": "Black/orange backdrop",
+   "characters": "Tess",
+   "camera": "MCU, Tess flexes her bicep",
+   "action": "Tess grins, flexing a huge bicep, shirt tearing at shoulders and stretching over a larger bust.",
+   "wardrobe_changes": "Level 5: much larger arms; black tee tearing.",
+   "dialogue": [
+    {
+     "speaker": "HUD",
+     "text": "LEVEL 5"
+    },
+    {
+     "speaker": "Tess",
+     "text": "Level five! Look at these arms! I could get used to this!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "+ 3 MUSCLE STRENGTH"
+    }
+   ],
+   "sfx": "TEAR / TEAR",
+   "content_flag": "suggestive"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Tess Rourke",
+   "age": "late 20s-30",
+   "hair": "medium brown, usually in a bun with loose bangs",
+   "build": "starts average, becomes muscular from pg 10",
+   "outfit": "black fitted tee, blue jeans, black belt; purple hoodie and red/white sneakers on pg 3-4",
+   "first_page": 1
+  },
+  {
+   "name": "Hank",
+   "age": "40s",
+   "hair": "ginger beard, white trucker cap",
+   "build": "stocky",
+   "outfit": "red plaid vest over white tee",
+   "first_page": 2
+  },
+  {
+   "name": "Bald bearded regular",
+   "age": "60s",
+   "hair": "bald, gray goatee",
+   "build": "heavy",
+   "outfit": "white tank top",
+   "first_page": 2
+  },
+  {
+   "name": "Sloane",
+   "age": "late 20s",
+   "hair": "blonde",
+   "build": "slim",
+   "outfit": "pink bikini (TV)",
+   "first_page": 2
+  },
+  {
+   "name": "Crystalback",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "large blue crystalline humanoid",
+   "outfit": "black tank and pants",
+   "first_page": 7
+  },
+  {
+   "name": "Drifter",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "red lizard-man",
+   "outfit": "loincloth, wrist bands",
+   "first_page": 7
+  },
+  {
+   "name": "Hollow",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "pale sandy lanky monster with circular toothed mouth",
+   "outfit": "none",
+   "first_page": 8
+  },
+  {
+   "name": "Red-hooded figure",
+   "age": "unknown",
+   "hair": "unseen",
+   "build": "unknown",
+   "outfit": "red hooded cloak, gold bracelet",
+   "first_page": 10
+  },
+  {
+   "name": "Giant robot",
+   "age": "n/a",
+   "hair": "n/a",
+   "build": "colossal horned mech",
+   "outfit": "armor",
+   "first_page": 7
+  }
+ ],
+ "locations": [
+  "Rusty's Tap exterior (night)",
+  "Rusty's Tap interior",
+  "Tess's apartment hallway and living room",
+  "Floating-island sky",
+  "Floor 1 grassy hills",
+  "Red-rock cliffs",
+  "Lake island ruins"
+ ]
+}

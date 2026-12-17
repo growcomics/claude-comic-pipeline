@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "teasing grin, one eyebrow cocked, playful"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible"
+ ],
+ "lighting": "sunlit plateau, clear daylight"
+}

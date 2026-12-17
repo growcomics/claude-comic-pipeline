@@ -1,0 +1,76 @@
+{
+ "job": "page:p14-03b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "0198f5be",
+ "winner_file": "_flow/page__p14-03b__a4x5/0198f5be.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "35c378ff",
+   "file": "_flow/page__p14-03b/35c378ff.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, mouth slightly open"
+  },
+  {
+   "flow_id": "82102666",
+   "file": "_flow/page__p14-03b/82102666.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, quiet"
+  },
+  {
+   "flow_id": "b8ea4bbd",
+   "file": "_flow/page__p14-03b/b8ea4bbd.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, mouth barely open"
+  },
+  {
+   "flow_id": "d22fbe52",
+   "file": "_flow/page__p14-03b/d22fbe52.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, arch warm light"
+  },
+  {
+   "flow_id": "0198f5be",
+   "file": "_flow/page__p14-03b__a4x5/0198f5be.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best focused smirk-whisper, canyon context"
+  },
+  {
+   "flow_id": "0b8bd642",
+   "file": "_flow/page__p14-03b__a4x5/0b8bd642.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "gaze near lens, intense"
+  },
+  {
+   "flow_id": "22c5acce",
+   "file": "_flow/page__p14-03b__a4x5/22c5acce.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "mouth barely parted"
+  },
+  {
+   "flow_id": "2db78b79",
+   "file": "_flow/page__p14-03b__a4x5/2db78b79.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, mouth barely parted"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Focused whisper, ledge-ahead gaze, red-rock canyon lighting matches parent."
+}

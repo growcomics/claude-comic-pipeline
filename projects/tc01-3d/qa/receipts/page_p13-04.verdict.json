@@ -1,0 +1,80 @@
+{
+  "job": "page:p13-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "82dee4f0",
+  "winner_file": "_flow/page__p13-04/82dee4f0.jpg",
+  "winner_aspect": "16:9",
+  "ranked": [
+    {
+      "flow_id": "82dee4f0",
+      "file": "_flow/page__p13-04/82dee4f0.jpg",
+      "aspect": "16:9",
+      "blocking_defects": [],
+      "notes": "winner; verified full-res: all hard gates pass",
+      "pass": true
+    },
+    {
+      "flow_id": "54a456d8",
+      "file": "_flow/page__p13-04/54a456d8.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good; Nyx smile less open, Tess feet raised"
+    },
+    {
+      "flow_id": "ba7b335b",
+      "file": "_flow/page__p13-04/ba7b335b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: ok, tighter"
+    },
+    {
+      "flow_id": "e1e7f4e8",
+      "file": "_flow/page__p13-04/e1e7f4e8.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess looks away from Nyx"
+    },
+    {
+      "flow_id": "2095f4d2",
+      "file": "_flow/page__p13-04__a1x1/2095f4d2.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: figures small"
+    },
+    {
+      "flow_id": "169c4ac2",
+      "file": "_flow/page__p13-04__a1x1/169c4ac2.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: figures small"
+    },
+    {
+      "flow_id": "39505c10",
+      "file": "_flow/page__p13-04__a1x1/39505c10.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess rear dominates"
+    },
+    {
+      "flow_id": "b24dfa77",
+      "file": "_flow/page__p13-04__a1x1/b24dfa77.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "sheet-level: Tess rear dominates"
+    }
+  ],
+  "tags": [
+    "prone-nyx-covered",
+    "nyx-t0b-fullcoverage-checked"
+  ],
+  "notes_main": "Both prone facing each other, Nyx laughing chin on hand, Tess teasing reply; wide shows prone Nyx fully; black seat covers buttocks, no bare hip.",
+  "verified_fullres": true
+}

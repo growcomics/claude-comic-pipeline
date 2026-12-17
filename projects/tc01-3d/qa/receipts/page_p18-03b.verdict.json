@@ -1,0 +1,78 @@
+{
+ "job": "page:p18-03b",
+ "judge": "sonnet-fresh-closeup",
+ "winner": "886a6758",
+ "winner_file": "_flow/page__p18-03b__a4x5/886a6758.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "886a6758",
+   "file": "_flow/page__p18-03b__a4x5/886a6758.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "best: fierce eager grin, teeth, cleaver on shoulder with hand gripping, likeness good",
+   "pass": true
+  },
+  {
+   "flow_id": "fd1af144",
+   "file": "_flow/page__p18-03b__a4x5/fd1af144.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "good open shout, hilt behind shoulder; slightly less fierce",
+   "pass": true
+  },
+  {
+   "flow_id": "daa09d6f",
+   "file": "_flow/page__p18-03b__a4x5/daa09d6f.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "good, cleaver prominent, mild expression",
+   "pass": true
+  },
+  {
+   "flow_id": "a2d57405",
+   "file": "_flow/page__p18-03b__a4x5/a2d57405.jpg",
+   "aspect": "4:5",
+   "blocking_defects": [],
+   "notes": "cleaver oddly clipped/blade fragment behind head, mild",
+   "pass": true
+  },
+  {
+   "flow_id": "90dc2873",
+   "file": "_flow/page__p18-03b/90dc2873.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "mouth slightly open, cleaver odd and large, subdued",
+   "pass": true
+  },
+  {
+   "flow_id": "e1109ee5",
+   "file": "_flow/page__p18-03b/e1109ee5.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "subdued, sword hilt only, mouth barely open",
+   "pass": true
+  },
+  {
+   "flow_id": "f1c082c5",
+   "file": "_flow/page__p18-03b/f1c082c5.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "hand gripping, mouth barely open, calm",
+   "pass": true
+  },
+  {
+   "flow_id": "ef911a98",
+   "file": "_flow/page__p18-03b/ef911a98.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [
+    "C1: second person (Nyx hair/shoulder) enters frame edges"
+   ],
+   "notes": "good expression but second figure in frame",
+   "pass": false
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall frame, grin mid-word, hand on cleaver on shoulder; no HUD text; chest covered",
+ "pass": true
+}

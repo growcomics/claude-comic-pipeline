@@ -1,0 +1,80 @@
+{
+  "job": "page:p12-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "f6d2049f",
+  "winner_file": "_flow/page__p12-02__a21x9/f6d2049f.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "f6d2049f",
+      "file": "_flow/page__p12-02__a21x9/f6d2049f.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Exactly three warriors; Thul scimitar overhead, Kae lic saber raised, Krom axe back, all shouting"
+    },
+    {
+      "flow_id": "5102c8a6",
+      "file": "_flow/page__p12-02__a21x9/5102c8a6.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three warriors, passes"
+    },
+    {
+      "flow_id": "5454b46d",
+      "file": "_flow/page__p12-02__a21x9/5454b46d.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three warriors, passes"
+    },
+    {
+      "flow_id": "76405a0e",
+      "file": "_flow/page__p12-02__a21x9/76405a0e.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three; Thul sword forward not overhead"
+    },
+    {
+      "flow_id": "30edf5e5",
+      "file": "_flow/page__p12-02/30edf5e5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three, passes"
+    },
+    {
+      "flow_id": "44ddf83a",
+      "file": "_flow/page__p12-02/44ddf83a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three, passes"
+    },
+    {
+      "flow_id": "987ead74",
+      "file": "_flow/page__p12-02/987ead74.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three, strong runner-up"
+    },
+    {
+      "flow_id": "b38ad99c",
+      "file": "_flow/page__p12-02/b38ad99c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Three, passes"
+    }
+  ],
+  "tags": [
+    "wide-wins",
+    "three-warriors-confirmed"
+  ],
+  "notes_main": "All 8 takes show exactly three warriors; no fourth knight.",
+  "verified_fullres": true
+}

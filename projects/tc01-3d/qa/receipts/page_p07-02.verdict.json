@@ -1,0 +1,77 @@
+{
+ "job": "page:p07-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "237c4c36",
+ "winner_file": "_flow/page__p07-02__a1x1/237c4c36.jpg",
+ "winner_aspect": "1:1",
+ "ranked": [
+  {
+   "flow_id": "237c4c36",
+   "file": "_flow/page__p07-02__a1x1/237c4c36.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "clear chest punch, roaring face, debris, blank HUD"
+  },
+  {
+   "flow_id": "3d4fe222",
+   "file": "_flow/page__p07-02/3d4fe222.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "ok"
+  },
+  {
+   "flow_id": "810b8d01",
+   "file": "_flow/page__p07-02/810b8d01.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "clear punch"
+  },
+  {
+   "flow_id": "15ab29ab",
+   "file": "_flow/page__p07-02__a1x1/15ab29ab.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good, Crystalback face hidden"
+  },
+  {
+   "flow_id": "c75315db",
+   "file": "_flow/page__p07-02__a1x1/c75315db.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "good"
+  },
+  {
+   "flow_id": "e30f19d0",
+   "file": "_flow/page__p07-02__a1x1/e30f19d0.jpg",
+   "aspect": "1:1",
+   "pass": true,
+   "blocking_defects": "",
+   "notes": "looming, hit lands on shoulder"
+  },
+  {
+   "flow_id": "428668c2",
+   "file": "_flow/page__p07-02/428668c2.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": "Drifter limbs tangled/ambiguous",
+   "notes": "messy"
+  },
+  {
+   "flow_id": "9bea8117",
+   "file": "_flow/page__p07-02/9bea8117.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": "Drifter extra hand / tangled arms",
+   "notes": "messy"
+  }
+ ],
+ "tags": [],
+ "notes_main": "square tight on punch impact, both faces readable",
+ "verified_fullres": true
+}

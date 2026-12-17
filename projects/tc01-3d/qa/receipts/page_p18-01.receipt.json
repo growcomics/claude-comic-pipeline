@@ -1,0 +1,21 @@
+{
+ "job": "page:p18-01",
+ "kind": "page",
+ "prompt_sha": "c7190d242a6edb16184b16f41b3b45254edda9c93116de5cb84cc7af7d502e19",
+ "attach": [
+  "turnaround:nyx:turnaround_t1b",
+  "turnaround:tess:turnaround_t3",
+  "scene:sky-islands:wide",
+  "layout:source/panels/p18-01-nolines.jpg",
+  "face:nyx"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

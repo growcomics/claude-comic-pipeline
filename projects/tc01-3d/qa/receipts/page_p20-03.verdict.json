@@ -1,0 +1,79 @@
+{
+  "job": "page:p20-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "c2e99baf",
+  "winner_file": "_flow/page__p20-03__a5x4/c2e99baf.jpg",
+  "winner_aspect": "5:4",
+  "ranked": [
+    {
+      "flow_id": "c2e99baf",
+      "file": "_flow/page__p20-03__a5x4/c2e99baf.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner"
+    },
+    {
+      "flow_id": "11450b29",
+      "file": "_flow/page__p20-03/11450b29.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "3ed6a4e9",
+      "file": "_flow/page__p20-03__a5x4/3ed6a4e9.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "cb3b2ed3",
+      "file": "_flow/page__p20-03__a5x4/cb3b2ed3.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "f77d6aad",
+      "file": "_flow/page__p20-03__a5x4/f77d6aad.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "736ae6bf",
+      "file": "_flow/page__p20-03/736ae6bf.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "a5a1a767",
+      "file": "_flow/page__p20-03/a5a1a767.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "d607e1ea",
+      "file": "_flow/page__p20-03/d607e1ea.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    }
+  ],
+  "tags": [
+    "orient-5x4"
+  ],
+  "notes_main": "5:4 head-and-shoulders, wry smile, gaze off-lens",
+  "verified_fullres": true
+}

@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "foreground left, turned toward the door at right",
+  "pose": "one hand lifting the hanger from the handle, other hand holding the balled apron",
+  "expression": "aghast, mouth open"
+ },
+ "spatial_rules": [],
+ "lighting": "flat overhead hallway light, cool and dim, night"
+}

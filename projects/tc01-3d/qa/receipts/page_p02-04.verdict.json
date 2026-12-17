@@ -1,0 +1,81 @@
+{
+  "job": "page:p02-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "95b17b7e",
+  "winner_file": "_flow/page__p02-04__a4x5/95b17b7e.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "95b17b7e",
+      "file": "_flow/page__p02-04__a4x5/95b17b7e.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "4:5, both men from behind, four hands raised, TV woman in pink blouse glasses clear, no text"
+    },
+    {
+      "flow_id": "3cba962a",
+      "file": "_flow/page__p02-04__a4x5/3cba962a.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "4:5, good, TV drawing stylised"
+    },
+    {
+      "flow_id": "9130db63",
+      "file": "_flow/page__p02-04__a4x5/9130db63.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "4:5, good, TV woman stylised"
+    },
+    {
+      "flow_id": "97d34ad2",
+      "file": "_flow/page__p02-04__a4x5/97d34ad2.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "4:5, good, arms overlap, TV cartoon"
+    },
+    {
+      "flow_id": "3a47914d",
+      "file": "_flow/page__p02-04/3a47914d.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, four hands, TV woman photoreal; good"
+    },
+    {
+      "flow_id": "749f7ebc",
+      "file": "_flow/page__p02-04/749f7ebc.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, four hands, good, Regular very bulky"
+    },
+    {
+      "flow_id": "40cd5132",
+      "file": "_flow/page__p02-04/40cd5132.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, TV shows 2D illustration"
+    },
+    {
+      "flow_id": "eaee773c",
+      "file": "_flow/page__p02-04/eaee773c.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible text: CALL NOW on TV"
+      ],
+      "notes": "TV text legible"
+    }
+  ],
+  "tags": [
+    "orientation:tall"
+  ],
+  "notes_main": "Original is tall. 95b17b7e frames both men's backs and raised arms big, TV presenter legible as a person with glasses and pink blouse. eaee773c fails TEXT gate.",
+  "verified_fullres": true
+}

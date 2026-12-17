@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "brood-mother": {
+  "position": "right of frame, head filling most of it",
+  "pose": "head thrown back in profile, jaws wide, acid streaming to frame left",
+  "expression": "furious roar"
+ },
+ "spatial_rules": [
+  "Brood Mother alone in frame; acid stream is the only motion line"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+}

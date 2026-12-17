@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "brood-mother": {
+  "position": "center, among boulders beneath the stone arch",
+  "pose": "rearing up, arms raised high, legs clawing for purchase",
+  "expression": "snarling rage"
+ },
+ "spatial_rules": [
+  "Brood Mother alone: 2 raised arms, no other characters"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+}

@@ -1,0 +1,87 @@
+{
+  "job": "page:p19-06",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "411cb1a0",
+  "winner_file": "_flow/page__p19-06__a21x9/411cb1a0.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "411cb1a0",
+      "file": "_flow/page__p19-06__a21x9/411cb1a0.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner"
+    },
+    {
+      "flow_id": "ff6af131",
+      "file": "_flow/page__p19-06/ff6af131.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "ea824b0e",
+      "file": "_flow/page__p19-06__a21x9/ea824b0e.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "f0f67129",
+      "file": "_flow/page__p19-06__a21x9/f0f67129.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "a5667e29",
+      "file": "_flow/page__p19-06__a21x9/a5667e29.jpg",
+      "aspect": "21:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible text and numbers"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "05675f13",
+      "file": "_flow/page__p19-06/05675f13.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible HUD text"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "0b9aa7f1",
+      "file": "_flow/page__p19-06/0b9aa7f1.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible FLOOR 1 COMPLETE text"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "1102d09e",
+      "file": "_flow/page__p19-06/1102d09e.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible text and numbers"
+      ],
+      "notes": "fails hard gate"
+    }
+  ],
+  "tags": [
+    "orient-ultrawide"
+  ],
+  "notes_main": "ultrawide vista with blank banner; no readable glyphs",
+  "verified_fullres": true
+}

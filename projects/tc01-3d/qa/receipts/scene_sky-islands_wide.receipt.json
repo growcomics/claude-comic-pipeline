@@ -1,0 +1,16 @@
+{
+ "job": "scene:sky-islands:wide",
+ "kind": "scene",
+ "prompt_sha": "0ccdfaad643a10ad5bae559c854ff1aec2c4019385dc4f6cc41cd2d513322ba1",
+ "attach": [
+  "source/panels/p05-01-nolines.jpg",
+  "source/panels/p18-01-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

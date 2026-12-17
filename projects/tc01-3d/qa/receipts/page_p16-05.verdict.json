@@ -1,0 +1,76 @@
+{
+ "job": "page:p16-05",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "7f6cfce3",
+ "winner_file": "_flow/page__p16-05__a9x16/7f6cfce3.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "7f6cfce3",
+   "file": "page__p16-05__a9x16/7f6cfce3.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "404ffc82",
+   "file": "page__p16-05__a9x16/404ffc82.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "5e83095a",
+   "file": "page__p16-05__a9x16/5e83095a.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "8b2ed6dc",
+   "file": "page__p16-05__a9x16/8b2ed6dc.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "002d2e29",
+   "file": "page__p16-05/002d2e29.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "704b474b",
+   "file": "page__p16-05/704b474b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "e74fae63",
+   "file": "page__p16-05/e74fae63.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "fed488ac",
+   "file": "page__p16-05/fed488ac.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall dust column echoes original; no cast, clean [winner re-checked at full resolution: all hard gates pass]"
+}

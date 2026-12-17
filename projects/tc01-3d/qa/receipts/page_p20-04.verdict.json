@@ -1,0 +1,77 @@
+{
+ "job": "page:p20-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "bc1e7578",
+ "winner_file": "_flow/page__p20-04__a5x4/bc1e7578.jpg",
+ "winner_aspect": "5:4",
+ "verified_fullres": true,
+ "ranked": [
+  {
+   "flow_id": "bc1e7578",
+   "file": "_flow/page__p20-04__a5x4/bc1e7578.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER; verified full-res. Near-square low-angle stairwell, starry cyan void, Nyx hand on wall, Tess striding."
+  },
+  {
+   "flow_id": "afe94a69",
+   "file": "_flow/page__p20-04/afe94a69.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "d9dbbab7",
+   "file": "_flow/page__p20-04/d9dbbab7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "e1e5aec4",
+   "file": "_flow/page__p20-04/e1e5aec4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "f28bfac3",
+   "file": "_flow/page__p20-04/f28bfac3.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "594680c7",
+   "file": "_flow/page__p20-04__a5x4/594680c7.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "9603c472",
+   "file": "_flow/page__p20-04__a5x4/9603c472.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "dbebbff4",
+   "file": "_flow/page__p20-04__a5x4/dbebbff4.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Near-square low-angle stairwell, starry cyan void, Nyx hand on wall, Tess striding. Nyx t1b leotard full coverage confirmed at full res (no bare hip/buttock, no thong, no split two-piece)."
+}

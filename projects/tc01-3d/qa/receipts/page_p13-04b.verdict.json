@@ -1,0 +1,80 @@
+{
+ "job": "page:p13-04b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "42276930",
+ "winner_file": "_flow/page__p13-04b__a4x5/42276930.jpg",
+ "winner_aspect": "4x5",
+ "ranked": [
+  {
+   "flow_id": "26b1ce33",
+   "file": "_flow/page__p13-04b/26b1ce33.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, laughing mid-word, 16:9"
+  },
+  {
+   "flow_id": "32ba9fad",
+   "file": "_flow/page__p13-04b/32ba9fad.jpg",
+   "aspect": "16x9",
+   "pass": false,
+   "blocking_defects": [
+    "FAIL C1 risk: dark partial figure at right edge"
+   ],
+   "notes": "FAIL C1 risk: dark partial figure at right edge"
+  },
+  {
+   "flow_id": "94febfc9",
+   "file": "_flow/page__p13-04b/94febfc9.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, collar tear, smile"
+  },
+  {
+   "flow_id": "d9a4ac1a",
+   "file": "_flow/page__p13-04b/d9a4ac1a.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, warm light"
+  },
+  {
+   "flow_id": "325d1473",
+   "file": "_flow/page__p13-04b__a4x5/325d1473.jpg",
+   "aspect": "4x5",
+   "pass": false,
+   "blocking_defects": [
+    "FAIL wardrobe: shirt has no tears (parent T1 torn)"
+   ],
+   "notes": "FAIL wardrobe: shirt has no tears (parent T1 torn)"
+  },
+  {
+   "flow_id": "3bcaf247",
+   "file": "_flow/page__p13-04b__a4x5/3bcaf247.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, smile, torn shirt"
+  },
+  {
+   "flow_id": "42276930",
+   "file": "_flow/page__p13-04b__a4x5/42276930.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: delighted laughing mid-word, torn tee, eyes off-frame, sunlight match"
+  },
+  {
+   "flow_id": "eb193575",
+   "file": "_flow/page__p13-04b__a4x5/eb193575.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, laughing, slightly less open eyes"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tess T1 torn tee; delighted laughter; passes C1-C5 and all story hard gates"
+}

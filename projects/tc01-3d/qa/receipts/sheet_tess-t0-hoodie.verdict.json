@@ -1,0 +1,41 @@
+{
+ "job": "sheet:tess-t0-hoodie",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "3a0adeca",
+ "winner_file": "_flow/sheet__tess-t0-hoodie/3a0adeca.jpg",
+ "ranked": [
+  {
+   "flow_id": "3a0adeca",
+   "file": "_flow/sheet__tess-t0-hoodie/3a0adeca.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Dark purple hoodie hood down, black tee at collar, belt+buckle visible front/3q, jeans; face matches."
+  },
+  {
+   "flow_id": "a0f68209",
+   "file": "_flow/sheet__tess-t0-hoodie/a0f68209.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; belt visible 3q only, face slightly broader."
+  },
+  {
+   "flow_id": "56f618b3",
+   "file": "_flow/sheet__tess-t0-hoodie/56f618b3.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; belt only in 3q."
+  },
+  {
+   "flow_id": "3faa3ec1",
+   "file": "_flow/sheet__tess-t0-hoodie/3faa3ec1.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; lighter purple, belt barely visible."
+  }
+ ],
+ "tags": [
+  "pass"
+ ],
+ "notes_main": ""
+}

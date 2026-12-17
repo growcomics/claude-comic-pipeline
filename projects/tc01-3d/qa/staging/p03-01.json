@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "midground, moving left to right along the sidewalk",
+  "pose": "walking, shoulders slumped, one hand clutching the apron, head tilted up",
+  "expression": "weary, resigned"
+ },
+ "spatial_rules": [],
+ "lighting": "night rain, cold sodium street lamps, blue-grey skyline glow, wet reflections"
+}

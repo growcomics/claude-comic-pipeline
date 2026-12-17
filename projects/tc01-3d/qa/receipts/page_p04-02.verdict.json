@@ -1,0 +1,77 @@
+{
+  "job": "page:p04-02",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "a75036b1",
+  "winner_file": "_flow/page__p04-02__a4x5/a75036b1.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "a75036b1",
+      "file": "_flow/page__p04-02__a4x5/a75036b1.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "blank cyan frame centered, brief match"
+    },
+    {
+      "flow_id": "2729213b",
+      "file": "_flow/page__p04-02/2729213b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "HUD ok, wide, TV small"
+    },
+    {
+      "flow_id": "8995a18a",
+      "file": "_flow/page__p04-02/8995a18a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "clean, centered HUD"
+    },
+    {
+      "flow_id": "dffabab1",
+      "file": "_flow/page__p04-02/dffabab1.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "HUD small, couch visible"
+    },
+    {
+      "flow_id": "5c36cee4",
+      "file": "_flow/page__p04-02__a4x5/5c36cee4.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "strong, HUD with glare"
+    },
+    {
+      "flow_id": "8f6e1b59",
+      "file": "_flow/page__p04-02__a4x5/8f6e1b59.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "angled, HUD wide"
+    },
+    {
+      "flow_id": "dec69a06",
+      "file": "_flow/page__p04-02__a4x5/dec69a06.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "blank panel, tiny tick glyph-like marks"
+    },
+    {
+      "flow_id": "3fa9a7ad",
+      "file": "_flow/page__p04-02/3fa9a7ad.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": "inset pasted image rectangle in HUD, not blank",
+      "notes": "window distracts"
+    }
+  ],
+  "tags": [],
+  "notes_main": "blank glowing panel best fills tall frame like the original",
+  "verified_fullres": true
+}

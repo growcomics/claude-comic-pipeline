@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "top right, prone on the ledge edge",
+  "pose": "belly-down, both hands locked around Nyx's wrist, arms straining",
+  "expression": "gritted teeth, determined"
+ },
+ "nyx": {
+  "position": "below Tess, dangling over the drop",
+  "pose": "hanging from one hand held by Tess, legs swinging, free hand reaching upward",
+  "expression": "terrified, pleading"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands both gripping Nyx's wrist; Nyx: 1 hand held by Tess, 1 free hand reaching up; total 4 hands"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Webbed eggs below catch the green glow."
+}

@@ -1,0 +1,79 @@
+{
+ "job": "page:p02-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "a375d81f",
+ "winner_file": "_flow/page__p02-03__a4x5/a375d81f.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "a375d81f",
+   "file": "_flow/page__p02-03__a4x5/a375d81f.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "4:5, big Hank grin, Tess eyes closed smirk, phone+rag, full beer; wiping hand above subtitle zone"
+  },
+  {
+   "flow_id": "f8485f2e",
+   "file": "_flow/page__p02-03__a4x5/f8485f2e.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "4:5, good; Hank shirt stained, one arm on bar"
+  },
+  {
+   "flow_id": "3edb5439",
+   "file": "_flow/page__p02-03__a4x5/3edb5439.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "4:5, good; wiping hand and cloth in subtitle zone"
+  },
+  {
+   "flow_id": "f5356810",
+   "file": "_flow/page__p02-03__a4x5/f5356810.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "4:5, good; dusk window instead of night"
+  },
+  {
+   "flow_id": "fe716081",
+   "file": "_flow/page__p02-03/fe716081.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, Tess large, beer glass; Hank smaller"
+  },
+  {
+   "flow_id": "e4f67589",
+   "file": "_flow/page__p02-03/e4f67589.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, good; beer on bar"
+  },
+  {
+   "flow_id": "581c0443",
+   "file": "_flow/page__p02-03/581c0443.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, good"
+  },
+  {
+   "flow_id": "2a48af8a",
+   "file": "_flow/page__p02-03/2a48af8a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, Tess small"
+  }
+ ],
+ "tags": [
+  "orientation:tall"
+ ],
+ "notes_main": "All pass. Original is a tall panel; 4:5 gives both faces enough size (Hank grin, Tess closed-eye smirk) with phone, rag and full glass; hand counts are four.",
+ "verified_fullres": true
+}

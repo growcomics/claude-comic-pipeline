@@ -1,0 +1,79 @@
+{
+ "job": "page:p12-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "94bbe6a3",
+ "winner_file": "_flow/page__p12-04__a21x9/94bbe6a3.jpg",
+ "winner_aspect": "21:9",
+ "ranked": [
+  {
+   "flow_id": "94bbe6a3",
+   "file": "_flow/page__p12-04__a21x9/94bbe6a3.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Prone crawl, horrified look back over shoulder, not at lens"
+  },
+  {
+   "flow_id": "76ed4971",
+   "file": "_flow/page__p12-04__a21x9/76ed4971.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; looks near lens"
+  },
+  {
+   "flow_id": "9d8b6dd7",
+   "file": "_flow/page__p12-04__a21x9/9d8b6dd7.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; gaze near lens"
+  },
+  {
+   "flow_id": "b989fb64",
+   "file": "_flow/page__p12-04__a21x9/b989fb64.jpg",
+   "aspect": "21:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; expression weaker"
+  },
+  {
+   "flow_id": "0b8fae71",
+   "file": "_flow/page__p12-04/0b8fae71.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  },
+  {
+   "flow_id": "200a87ce",
+   "file": "_flow/page__p12-04/200a87ce.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; gaze near lens"
+  },
+  {
+   "flow_id": "c4c800ac",
+   "file": "_flow/page__p12-04/c4c800ac.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  },
+  {
+   "flow_id": "ed951b88",
+   "file": "_flow/page__p12-04/ed951b88.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes"
+  }
+ ],
+ "tags": [
+  "wide-wins"
+ ],
+ "notes_main": "Cliff-edge vista suits wide frame.",
+ "verified_fullres": true
+}

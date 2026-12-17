@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "brood-mother": {
+  "position": "diagonal across frame, leg tip at lower center",
+  "pose": "leg descending steeply, tip embedded in cracking rock",
+  "expression": "n/a, limb only"
+ },
+ "spatial_rules": [
+  "Only the spider leg is in frame; no hands"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+}

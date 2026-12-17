@@ -1,0 +1,18 @@
+{
+ "job": "page:p20-03",
+ "kind": "page",
+ "prompt_sha": "7b5a296b45b012879de86a917be2290925efe7cd3d41c08b741e58179c3557f4",
+ "attach": [
+  "turnaround:nyx:turnaround_t1",
+  "prop:hud",
+  "layout:source/panels/p20-03-nolines.jpg",
+  "face:nyx"
+ ],
+ "aspect": "5:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

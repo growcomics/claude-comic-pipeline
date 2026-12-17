@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "foreground, back to camera",
+  "pose": "both hands swinging the cleaver in a horizontal arc",
+  "expression": "triumphant, shouting"
+ },
+ "hollow": {
+  "position": "beyond her, one on each side of the arc",
+  "pose": "two Hollows lunging then cut in half",
+  "expression": "shrieking"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands on the cleaver; two Hollows: 4 hands raised and clawing; total 6 hands"
+ ],
+ "lighting": "daylight, orange action glow, goo flying"
+}

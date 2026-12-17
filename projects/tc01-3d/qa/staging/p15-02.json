@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "center-right midground, upper body",
+  "pose": "one arm thrust toward Nyx, torso twisted, shoulder toward camera",
+  "expression": "urgent shout, mouth wide"
+ },
+ "nyx": {
+  "position": "foreground left edge, face partly cropped",
+  "pose": "head turning away from Tess toward the escape route, body angling out of frame",
+  "expression": "alarmed"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands, one reaching toward Nyx, one clenched; Nyx: 2 hands, both out of frame; total 4 hands"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Dust haze in the air."
+}

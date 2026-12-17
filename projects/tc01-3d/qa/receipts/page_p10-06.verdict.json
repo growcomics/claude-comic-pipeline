@@ -1,0 +1,79 @@
+{
+  "job": "page:p10-06",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "7ac64af3",
+  "winner_file": "_flow/page__p10-06__a5x4/7ac64af3.jpg",
+  "winner_aspect": "5:4",
+  "ranked": [
+    {
+      "flow_id": "7ac64af3",
+      "file": "_flow/page__p10-06__a5x4/7ac64af3.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: back view, finger taps blank panel, cleaver at hip, build matches turnaround"
+    },
+    {
+      "flow_id": "54c46d42",
+      "file": "_flow/page__p10-06__a5x4/54c46d42.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good but hips exaggerated vs turnaround"
+    },
+    {
+      "flow_id": "d2fc68a1",
+      "file": "_flow/page__p10-06__a5x4/d2fc68a1.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "d916a178",
+      "file": "_flow/page__p10-06__a5x4/d916a178.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good but hips exaggerated vs turnaround"
+    },
+    {
+      "flow_id": "4e802cb6",
+      "file": "_flow/page__p10-06/4e802cb6.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "73210290",
+      "file": "_flow/page__p10-06/73210290.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "74d60e3a",
+      "file": "_flow/page__p10-06/74d60e3a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "c904f9aa",
+      "file": "_flow/page__p10-06/c904f9aa.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [
+    "soft:backdrop_dark"
+  ],
+  "notes_main": "All pass; 5:4 chosen for the most turnaround-true proportions and cleaver truly at the hip. Backdrop darker than flat green (minor).",
+  "verified_fullres": true
+}

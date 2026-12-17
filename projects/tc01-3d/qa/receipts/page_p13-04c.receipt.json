@@ -1,0 +1,18 @@
+{
+ "job": "page:p13-04c",
+ "kind": "page",
+ "prompt_sha": "e3e4ab7059e0e55c18e21354869cfad3a63e06910d2f3a906f6feac95a1373d1",
+ "attach": [
+  "turnaround:nyx:turnaround_t0b",
+  "scene:plateau:medium",
+  "prior:p13-04",
+  "face:nyx"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

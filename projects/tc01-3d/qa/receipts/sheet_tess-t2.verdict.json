@@ -1,0 +1,15 @@
+{
+ "job": "sheet:tess-t2",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "774d1031",
+ "winner_file": "_flow/sheet__tess-t2/774d1031.jpg",
+ "ranked": [
+  {"flow_id": "774d1031", "file": "_flow/sheet__tess-t2/774d1031.jpg", "pass": true, "blocking_defects": [], "notes": "Most muscular of the four: biggest biceps/shoulders, fullest glutes and thighs straining the jeans. Face, bun and tan skin match face card and T1; same height as T1; four consistent full-body views; one grey mannequin; photoreal; no text; chest and hips covered. Front figure sits slightly right of the others (minor). Note: the torn-off sleeve is on the figure's right arm (viewer's left in front view), the opposite of the prompt's 'left sleeve'; all four takes share this."},
+  {"flow_id": "5366d331", "file": "_flow/sheet__tess-t2/5366d331.jpg", "pass": true, "blocking_defects": [], "notes": "Passes all hard gates. Good arms and glutes; thighs a bit less heavy than 774d1031. Back-view shoulder tear is somewhat large but still at the seam. Same sleeve-side caveat."},
+  {"flow_id": "3d0da82e", "file": "_flow/sheet__tess-t2/3d0da82e.jpg", "pass": true, "blocking_defects": [], "notes": "Passes. Thighs and glutes are only a modest step up from T1. Same sleeve-side caveat."},
+  {"flow_id": "229a1b7c", "file": "_flow/sheet__tess-t2/229a1b7c.jpg", "pass": true, "blocking_defects": [], "notes": "Passes. Arms strong but the lower body is the slimmest and least straining; weakest muscularity increase. Same sleeve-side caveat."}
+ ],
+ "tags": ["sleeve-side-right-not-left"],
+ "notes_main": "All four takes are near-identical. They show the sleeve removed on her right arm (viewer's left in the front view) with the short sleeve and split seam on the other arm, while the prompt says left sleeve off. Verify against the panel reference whether this is acceptable. 774d1031 chosen for the most pronounced glutes and thighs."
+}

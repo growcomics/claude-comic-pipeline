@@ -1,0 +1,17 @@
+{
+ "job": "page:p03-02",
+ "kind": "page",
+ "prompt_sha": "10449441f07c41a5e9bc138e1a308cd9f88afc5ad693a94bb1b570827ab3caed",
+ "attach": [
+  "turnaround:tess:turnaround_t0_hoodie",
+  "layout:source/panels/p03-02-nolines.jpg",
+  "face:tess"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

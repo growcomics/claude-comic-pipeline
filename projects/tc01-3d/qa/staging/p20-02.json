@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "center, head and shoulders",
+  "pose": "chin raised, one fist clenched near her chest",
+  "expression": "outraged, shouting"
+ },
+ "spatial_rules": [
+  "Tess: 1 visible fist, other hand out of frame"
+ ],
+ "lighting": "Cool teal ambient glow with soft starlight rim."
+}

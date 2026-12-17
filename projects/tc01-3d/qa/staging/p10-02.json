@@ -1,0 +1,8 @@
+{
+ "tess": {
+  "position": "centre frame",
+  "pose": "head level, gaze fixed into the distance",
+  "expression": "narrowed, focused eyes"
+ },
+ "lighting": "flat green backlight with soft front fill"
+}

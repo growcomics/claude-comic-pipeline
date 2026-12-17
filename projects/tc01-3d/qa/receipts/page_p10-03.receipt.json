@@ -1,0 +1,17 @@
+{
+ "job": "page:p10-03",
+ "kind": "page",
+ "prompt_sha": "d1d00e99febc860b399e5efc35ec67ee7e83b72c0fe66d1fb902e9e86609895d",
+ "attach": [
+  "scene:lake-island:wide",
+  "layout:source/panels/p10-03-nolines.jpg",
+  "prior:p10-01"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "nyx": {
+  "position": "upper half, mid-air, higher in frame",
+  "pose": "leaping upward and across, both arms spread, legs tucked",
+  "expression": "thrilled, exhilarated"
+ },
+ "tess": {
+  "position": "lower half, nearer the lens",
+  "pose": "one hand gripping the cleaver, blade laid across her thighs, other hand on hip",
+  "expression": "proud grin, looking up at Nyx"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands spread wide; Tess: 1 hand on the cleaver, 1 on hip; total 4 hands"
+ ],
+ "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+}

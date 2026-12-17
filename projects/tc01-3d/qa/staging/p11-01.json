@@ -1,0 +1,17 @@
+{
+ "staging_type": "tension-block",
+ "tess": {
+  "position": "lower left, mid-swing",
+  "pose": "both hands on the cleaver hilt, torso twisting through the swing",
+  "expression": "wide-eyed, grinning"
+ },
+ "hollow": {
+  "position": "upper right, looming",
+  "pose": "severed arm flying, body recoiling",
+  "expression": "shrieking"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands on the cleaver; Hollow: 2 hands (one arm severed); total 4 hands"
+ ],
+ "lighting": "orange action glow with daylight on rocky ground"
+}

@@ -1,0 +1,77 @@
+{
+  "job": "page:p04-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "9a68bbb1",
+  "winner_file": "_flow/page__p04-04__a3x2/9a68bbb1.jpg",
+  "winner_aspect": "3:2",
+  "ranked": [
+    {
+      "flow_id": "9a68bbb1",
+      "file": "_flow/page__p04-04__a3x2/9a68bbb1.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "high corner angle, one can+controller+hoodie, floating can"
+    },
+    {
+      "flow_id": "3e706352",
+      "file": "_flow/page__p04-04/3e706352.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "burst good, 3 cans on table + floating"
+    },
+    {
+      "flow_id": "85722ba4",
+      "file": "_flow/page__p04-04/85722ba4.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "over-washed, no hoodie"
+    },
+    {
+      "flow_id": "89757bac",
+      "file": "_flow/page__p04-04/89757bac.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "nice, hoodie, TV frost"
+    },
+    {
+      "flow_id": "f8dacbe8",
+      "file": "_flow/page__p04-04/f8dacbe8.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "very washed, no hoodie"
+    },
+    {
+      "flow_id": "2577f26d",
+      "file": "_flow/page__p04-04__a3x2/2577f26d.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "strong burst, hoodie, extra table can"
+    },
+    {
+      "flow_id": "4a6eb28a",
+      "file": "_flow/page__p04-04__a3x2/4a6eb28a.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "washed, hoodie"
+    },
+    {
+      "flow_id": "ea27fdfa",
+      "file": "_flow/page__p04-04__a3x2/ea27fdfa.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "great light burst, extra table can"
+    }
+  ],
+  "tags": [],
+  "notes_main": "high-angle corner view; item counts match beat",
+  "verified_fullres": true
+}

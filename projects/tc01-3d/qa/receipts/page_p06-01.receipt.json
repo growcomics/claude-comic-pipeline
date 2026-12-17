@@ -1,0 +1,19 @@
+{
+ "job": "page:p06-01",
+ "kind": "page",
+ "prompt_sha": "29cbca31a3eee34acabc4bd3d1154b91539fdf69426ec699b415a546676b9df4",
+ "attach": [
+  "turnaround:tess:turnaround_t0_plain",
+  "scene:floor1-hills:wide",
+  "prop:hud",
+  "layout:source/panels/p06-01-nolines.jpg",
+  "face:tess"
+ ],
+ "aspect": "3:2",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

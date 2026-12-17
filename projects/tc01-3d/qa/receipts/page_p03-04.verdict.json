@@ -1,0 +1,81 @@
+{
+  "job": "page:p03-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "240ab8cf",
+  "winner_file": "_flow/page__p03-04__a5x4/240ab8cf.jpg",
+  "winner_aspect": "5:4",
+  "ranked": [
+    {
+      "flow_id": "240ab8cf",
+      "file": "_flow/page__p03-04__a5x4/240ab8cf.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "5:4, tilted close-up, photo with scribbled friend, lamp bokeh; photo above subtitle zone"
+    },
+    {
+      "flow_id": "8d8dc7cb",
+      "file": "_flow/page__p03-04__a5x4/8d8dc7cb.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "5:4, big framed photo, scribble clear; frame edge in subtitle zone"
+    },
+    {
+      "flow_id": "50033ef3",
+      "file": "_flow/page__p03-04__a5x4/50033ef3.jpg",
+      "aspect": "5:4",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "5:4, smaller frame, clean"
+    },
+    {
+      "flow_id": "2de2161b",
+      "file": "_flow/page__p03-04/2de2161b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, clear photo, frame edge touches subtitle zone"
+    },
+    {
+      "flow_id": "32166c4c",
+      "file": "_flow/page__p03-04/32166c4c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    },
+    {
+      "flow_id": "756ad046",
+      "file": "_flow/page__p03-04/756ad046.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    },
+    {
+      "flow_id": "d0cf4bb4",
+      "file": "_flow/page__p03-04/d0cf4bb4.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, TV glare"
+    },
+    {
+      "flow_id": "06f8e491",
+      "file": "_flow/page__p03-04__a5x4/06f8e491.jpg",
+      "aspect": "5:4",
+      "pass": false,
+      "blocking_defects": [
+        "legible text: L.A. or bust! scrawled on photo"
+      ],
+      "notes": "handwritten text legible"
+    }
+  ],
+  "tags": [
+    "orientation:wide"
+  ],
+  "notes_main": "Two adult women, one face scribbled out, photoreal. 06f8e491 fails TEXT gate. 240ab8cf wins for the slight tilt and room in the bottom sixth.",
+  "verified_fullres": true
+}

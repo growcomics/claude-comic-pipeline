@@ -1,0 +1,77 @@
+{
+ "job": "page:p10-03",
+ "judge": "sonnet-fresh-orient",
+ "winner": "447a7042",
+ "winner_file": "_flow/page__p10-03__a21x9/447a7042.jpg",
+ "winner_aspect": "21:9",
+ "verified_fullres": true,
+ "ranked": [
+  {
+   "flow_id": "447a7042",
+   "file": "page__p10-03__a21x9/447a7042.jpg",
+   "aspect": "21:9",
+   "blocking_defects": [],
+   "notes": "Hand at hood chin, gold bracelet visible, faces ruins, beam reflected in water; best match to original; wide pano suits vista",
+   "pass": true
+  },
+  {
+   "flow_id": "1cf6a336",
+   "file": "page__p10-03__a21x9/1cf6a336.jpg",
+   "aspect": "21:9",
+   "blocking_defects": [],
+   "notes": "Clean but bracelet/hand barely visible, beam weaker",
+   "pass": true
+  },
+  {
+   "flow_id": "0613139c",
+   "file": "page__p10-03__a21x9/0613139c.jpg",
+   "aspect": "21:9",
+   "blocking_defects": [],
+   "notes": "Good, figure turned away, hand not holding hood",
+   "pass": true
+  },
+  {
+   "flow_id": "06723479",
+   "file": "page__p10-03__a21x9/06723479.jpg",
+   "aspect": "21:9",
+   "blocking_defects": [],
+   "notes": "Close profile, dim beam, bracelet but hand not at hood",
+   "pass": true
+  },
+  {
+   "flow_id": "02e0becd",
+   "file": "page__p10-03/02e0becd.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "Hand at hood, small figure, bracelet small",
+   "pass": true
+  },
+  {
+   "flow_id": "9e24aa4a",
+   "file": "page__p10-03/9e24aa4a.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "Figure cropped at bottom, subtitle zone covered by cloak",
+   "pass": true
+  },
+  {
+   "flow_id": "76b65777",
+   "file": "page__p10-03/76b65777.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "Large figure, hand at hood, but cloak fills bottom sixth and ruins less central",
+   "pass": true
+  },
+  {
+   "flow_id": "c5ae95ab",
+   "file": "page__p10-03/c5ae95ab.jpg",
+   "aspect": "16:9",
+   "blocking_defects": [],
+   "notes": "Ragged cloak differs from original smooth, gaze toward camera-ish",
+   "pass": true
+  }
+ ],
+ "tags": [],
+ "notes_main": "21:9 matches original shape; figure at right holding hood, watching ruins, good subtitle room. No text/cast issues.",
+ "pass": true
+}

@@ -1,0 +1,15 @@
+{
+ "job": "scene:plateau:medium",
+ "kind": "scene",
+ "prompt_sha": "36d86f8822256dc61243a389aeea81178df331601cea5a031a79b4e7659a2df4",
+ "attach": [
+  "PARENT PLATE plateau:wide (references/locations/plateau/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

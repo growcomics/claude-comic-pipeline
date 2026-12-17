@@ -1,0 +1,18 @@
+{
+ "job": "page:p18-03b",
+ "kind": "page",
+ "prompt_sha": "408ebfc9e9834d411621f1265cde0c4c1ed8ab941d29171ae38094feef27f4ed",
+ "attach": [
+  "turnaround:tess:turnaround_t3",
+  "scene:sky-islands:wide",
+  "prior:p18-03",
+  "face:tess"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

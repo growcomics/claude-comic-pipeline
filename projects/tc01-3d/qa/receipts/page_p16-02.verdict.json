@@ -1,0 +1,76 @@
+{
+ "job": "page:p16-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "72324502",
+ "winner_file": "_flow/page__p16-02__a9x16/72324502.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "72324502",
+   "file": "page__p16-02__a9x16/72324502.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "133476c5",
+   "file": "page__p16-02__a9x16/133476c5.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "400024d4",
+   "file": "page__p16-02__a9x16/400024d4.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "87b087f3",
+   "file": "page__p16-02__a9x16/87b087f3.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "240e9ca4",
+   "file": "page__p16-02/240e9ca4.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "4b5f3936",
+   "file": "page__p16-02/4b5f3936.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "92268f41",
+   "file": "page__p16-02/92268f41.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "e4aa3f02",
+   "file": "page__p16-02/e4aa3f02.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "tall suits low-angle lever heave; clean face, full sword [winner re-checked at full resolution: all hard gates pass]"
+}

@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "nyx": {
+  "position": "left foreground, angled toward Tess",
+  "pose": "one hand raised pointing upward, head tilted up",
+  "expression": "puzzled"
+ },
+ "tess": {
+  "position": "right, slightly behind Nyx",
+  "pose": "arms folded, chin up, eyes on the sky",
+  "expression": "uneasy, frowning"
+ },
+ "spatial_rules": [
+  "Nyx: 1 hand pointing up, 1 at her side; Tess: 2 hands folded across her chest; total 4 hands"
+ ],
+ "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+}

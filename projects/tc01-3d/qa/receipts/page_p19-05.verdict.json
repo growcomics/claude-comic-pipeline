@@ -1,0 +1,79 @@
+{
+ "job": "page:p19-05",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "19c8fcbd",
+ "winner_file": "_flow/page__p19-05__a2x3/19c8fcbd.jpg",
+ "winner_aspect": "2:3",
+ "verified_fullres": true,
+ "ranked": [
+  {
+   "flow_id": "19c8fcbd",
+   "file": "_flow/page__p19-05__a2x3/19c8fcbd.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER; verified full-res. Tall two-shot: both faces and Nyx's eye-shield pose clear; ruins plate matches."
+  },
+  {
+   "flow_id": "01731bc6",
+   "file": "_flow/page__p19-05/01731bc6.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "4eb25022",
+   "file": "_flow/page__p19-05/4eb25022.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "5380a4e7",
+   "file": "_flow/page__p19-05/5380a4e7.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "Tess wardrobe drift: cropped tee with bare midriff"
+   ],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "7cec110e",
+   "file": "_flow/page__p19-05/7cec110e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "4155cd64",
+   "file": "_flow/page__p19-05__a2x3/4155cd64.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "873851b2",
+   "file": "_flow/page__p19-05__a2x3/873851b2.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "ea405032",
+   "file": "_flow/page__p19-05__a2x3/ea405032.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall two-shot: both faces and Nyx's eye-shield pose clear; ruins plate matches. Nyx t1b leotard full coverage confirmed at full res (no bare hip/buttock, no thong, no split two-piece)."
+}

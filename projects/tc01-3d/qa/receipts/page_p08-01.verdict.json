@@ -1,0 +1,85 @@
+{
+  "job": "page:p08-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "4b669205",
+  "winner_file": "_flow/page__p08-01__a4x5/4b669205.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "4b669205",
+      "file": "page__p08-01__a4x5/4b669205.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: tall frame shows lake island, two moons, mushrooms"
+    },
+    {
+      "flow_id": "5693424e",
+      "file": "page__p08-01/5693424e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "5bd60861",
+      "file": "page__p08-01__a4x5/5bd60861.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "da4f8a3b",
+      "file": "page__p08-01__a4x5/da4f8a3b.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "31d4293a",
+      "file": "page__p08-01/31d4293a.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "no lake-island ruin from attached scene plate (PLACE)"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "81b6f522",
+      "file": "page__p08-01/81b6f522.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "no lake-island ruin from attached scene plate (PLACE)"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "be149b54",
+      "file": "page__p08-01/be149b54.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "no lake-island ruin from attached scene plate (PLACE)"
+      ],
+      "notes": "fails hard gate"
+    },
+    {
+      "flow_id": "6f1d519d",
+      "file": "page__p08-01__a4x5/6f1d519d.jpg",
+      "aspect": "4:5",
+      "pass": false,
+      "blocking_defects": [
+        "no lake-island ruin from attached scene plate (PLACE)"
+      ],
+      "notes": "fails hard gate"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Empty-landscape beat; island ruin with beam matches attached lake-island plate; two crescents + red mushrooms foreground.",
+  "verified_fullres": true
+}

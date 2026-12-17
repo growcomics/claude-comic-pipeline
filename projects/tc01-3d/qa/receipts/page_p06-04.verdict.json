@@ -1,0 +1,77 @@
+{
+  "job": "page:p06-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "b12ea278",
+  "winner_file": "_flow/page__p06-04__a1x1/b12ea278.jpg",
+  "winner_aspect": "1:1",
+  "ranked": [
+    {
+      "flow_id": "b12ea278",
+      "file": "_flow/page__p06-04__a1x1/b12ea278.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "grimace, hand on forehead, no lens gaze"
+    },
+    {
+      "flow_id": "3f9c7df1",
+      "file": "_flow/page__p06-04/3f9c7df1.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "495ab05e",
+      "file": "_flow/page__p06-04/495ab05e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok, eyes down"
+    },
+    {
+      "flow_id": "63d1695e",
+      "file": "_flow/page__p06-04/63d1695e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "aac28f40",
+      "file": "_flow/page__p06-04/aac28f40.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "looks near lens"
+    },
+    {
+      "flow_id": "ab30e51e",
+      "file": "_flow/page__p06-04__a1x1/ab30e51e.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "gaze at lens"
+    },
+    {
+      "flow_id": "bbe37968",
+      "file": "_flow/page__p06-04__a1x1/bbe37968.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "gaze at lens"
+    },
+    {
+      "flow_id": "c8ca4b1b",
+      "file": "_flow/page__p06-04__a1x1/c8ca4b1b.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "gaze at lens"
+    }
+  ],
+  "tags": [],
+  "notes_main": "square close-up fills frame; grimace reads, eyes off-lens",
+  "verified_fullres": true
+}

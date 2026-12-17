@@ -1,0 +1,39 @@
+{
+  "job": "scene:plateau:medium",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "87cce4be",
+  "winner_file": "_flow/scene__plateau__medium/87cce4be.jpg",
+  "ranked": [
+    {
+      "flow_id": "87cce4be",
+      "file": "_flow/scene__plateau__medium/87cce4be.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Chalk cliff edge, canyon, flowers, one mannequin, fully framed."
+    },
+    {
+      "flow_id": "57582408",
+      "file": "_flow/scene__plateau__medium/57582408.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin at frame edge, back view."
+    },
+    {
+      "flow_id": "953bd26d",
+      "file": "_flow/scene__plateau__medium/953bd26d.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin head close to top edge."
+    },
+    {
+      "flow_id": "9bc4202c",
+      "file": "_flow/scene__plateau__medium/9bc4202c.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin head close to top edge."
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

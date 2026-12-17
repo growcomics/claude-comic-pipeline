@@ -1,0 +1,17 @@
+{
+ "staging_type": "foreground-occlusion",
+ "nyx": {
+  "position": "centre right, prone on the grass",
+  "pose": "propped on elbows, head turned to Tess",
+  "expression": "shrieking in shock"
+ },
+ "tess": {
+  "position": "left foreground, partly cut off, seen from behind",
+  "pose": "head jerking back toward Nyx",
+  "expression": "shrieking in shock"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands on the grass; Tess: 2 hands on the grass; total 4 hands"
+ ],
+ "lighting": "daylight on the plateau"
+}

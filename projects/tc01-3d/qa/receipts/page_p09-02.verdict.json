@@ -1,0 +1,77 @@
+{
+ "job": "page:p09-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "f7fe7e1c",
+ "winner_file": "_flow/page__p09-02/f7fe7e1c.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "f7fe7e1c",
+   "file": "page__p09-02/f7fe7e1c.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner: hand grip on rock reads best, clean fingers"
+  },
+  {
+   "flow_id": "4793ac4b",
+   "file": "page__p09-02/4793ac4b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "a716b14a",
+   "file": "page__p09-02/a716b14a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "f40aa007",
+   "file": "page__p09-02/f40aa007.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "02109bc2",
+   "file": "page__p09-02__a4x3/02109bc2.jpg",
+   "aspect": "4:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "25ebaed6",
+   "file": "page__p09-02__a4x3/25ebaed6.jpg",
+   "aspect": "4:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "4c1bf4c0",
+   "file": "page__p09-02__a4x3/4c1bf4c0.jpg",
+   "aspect": "4:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  },
+  {
+   "flow_id": "c0687915",
+   "file": "page__p09-02__a4x3/c0687915.jpg",
+   "aspect": "4:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes hard gates; not selected"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Hand closing around blue-grey rock, tense knuckles, grass at bottom; hand-only shot works in either ratio.",
+ "verified_fullres": true
+}

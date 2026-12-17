@@ -1,0 +1,77 @@
+{
+ "job": "page:p15-06",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "7df6d914",
+ "winner_file": "_flow/page__p15-06__a3x2/7df6d914.jpg",
+ "winner_aspect": "3:2",
+ "ranked": [
+  {
+   "flow_id": "7df6d914",
+   "file": "page__p15-06__a3x2/7df6d914.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Nyx side view, black seat covered."
+  },
+  {
+   "flow_id": "643a8ee3",
+   "file": "page__p15-06/643a8ee3.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "6ad9bffd",
+   "file": "page__p15-06/6ad9bffd.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "7885f76f",
+   "file": "page__p15-06/7885f76f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "fb12b376",
+   "file": "page__p15-06/fb12b376.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "6291baf4",
+   "file": "page__p15-06__a3x2/6291baf4.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "b125ccef",
+   "file": "page__p15-06__a3x2/b125ccef.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "c424c35d",
+   "file": "page__p15-06__a3x2/c424c35d.jpg",
+   "aspect": "3:2",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Both push column in clear profile; full-seat Nyx rear covered. Nyx side view, black seat covered.",
+ "verified_fullres": true
+}

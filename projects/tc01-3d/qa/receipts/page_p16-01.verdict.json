@@ -1,0 +1,77 @@
+{
+  "job": "page:p16-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "1f2a4a22",
+  "winner_file": "_flow/page__p16-01__a9x16/1f2a4a22.jpg",
+  "winner_aspect": "9:16",
+  "ranked": [
+    {
+      "flow_id": "1f2a4a22",
+      "file": "page__p16-01__a9x16/1f2a4a22.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER. Nyx shouting upward, one hand on column, other arm swinging, blurred dark shape above."
+    },
+    {
+      "flow_id": "925510ea",
+      "file": "page__p16-01__a9x16/925510ea.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Runner-up. Close shout, both hands on column."
+    },
+    {
+      "flow_id": "4e740abc",
+      "file": "page__p16-01__a9x16/4e740abc.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Both hands on column, fist at chest."
+    },
+    {
+      "flow_id": "ca130dc4",
+      "file": "page__p16-01__a9x16/ca130dc4.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Good, Tess shape clear leg, one hand swinging."
+    },
+    {
+      "flow_id": "7aad744a",
+      "file": "page__p16-01/7aad744a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, Nyx fine, wider."
+    },
+    {
+      "flow_id": "1f521889",
+      "file": "page__p16-01/1f521889.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, fist at chest."
+    },
+    {
+      "flow_id": "83a17032",
+      "file": "page__p16-01/83a17032.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, hand swinging, good."
+    },
+    {
+      "flow_id": "abb10ca2",
+      "file": "page__p16-01/abb10ca2.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, Tess boot visible."
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tall frame matches original: close Nyx shouting up, dark blur above, column beside.",
+  "verified_fullres": true
+}

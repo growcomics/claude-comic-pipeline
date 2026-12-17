@@ -1,0 +1,81 @@
+{
+  "job": "page:p02-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "00c7f265",
+  "winner_file": "_flow/page__p02-01__a21x9/00c7f265.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "00c7f265",
+      "file": "_flow/page__p02-01__a21x9/00c7f265.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, blank glowing sign, deep street perspective, skyline; no people"
+    },
+    {
+      "flow_id": "74fca2d1",
+      "file": "_flow/page__p02-01__a21x9/74fca2d1.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, blank ornate sign, rich skyline, good"
+    },
+    {
+      "flow_id": "442b293f",
+      "file": "_flow/page__p02-01__a21x9/442b293f.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, blank sign, good, lamp touches sign"
+    },
+    {
+      "flow_id": "d3bcdbd7",
+      "file": "_flow/page__p02-01__a21x9/d3bcdbd7.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "21:9, blank sign, slightly darker"
+    },
+    {
+      "flow_id": "28431794",
+      "file": "_flow/page__p02-01/28431794.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9 blank sign, good"
+    },
+    {
+      "flow_id": "a4a727ba",
+      "file": "_flow/page__p02-01/a4a727ba.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9 blank ornate sign, good"
+    },
+    {
+      "flow_id": "fd92cbc3",
+      "file": "_flow/page__p02-01/fd92cbc3.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9 blank red neon sign, good"
+    },
+    {
+      "flow_id": "e804091f",
+      "file": "_flow/page__p02-01/e804091f.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "legible text: sign reads Rusty's Tap"
+      ],
+      "notes": "sign lettering legible"
+    }
+  ],
+  "tags": [
+    "orientation:wide"
+  ],
+  "notes_main": "Establishing storefront, no cast. Panel is a wide strip; 21:9 shows more street and skyline. e804091f fails TEXT gate (sign lettering).",
+  "verified_fullres": true
+}

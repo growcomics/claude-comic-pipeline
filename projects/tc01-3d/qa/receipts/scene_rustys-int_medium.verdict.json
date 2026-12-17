@@ -1,0 +1,39 @@
+{
+  "job": "scene:rustys-int:medium",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "45371d82",
+  "winner_file": "_flow/scene__rustys-int__medium/45371d82.jpg",
+  "ranked": [
+    {
+      "flow_id": "45371d82",
+      "file": "_flow/scene__rustys-int__medium/45371d82.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Same bar, tap tower, wall TV high right, bottle shelves, one mannequin behind counter."
+    },
+    {
+      "flow_id": "3381ab05",
+      "file": "_flow/scene__rustys-int__medium/3381ab05.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; cash register keys/bottle labels risk legibility."
+    },
+    {
+      "flow_id": "46cd989e",
+      "file": "_flow/scene__rustys-int__medium/46cd989e.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin dominant, no bottle shelves."
+    },
+    {
+      "flow_id": "9f9cec81",
+      "file": "_flow/scene__rustys-int__medium/9f9cec81.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; sink added, few bottles, mannequin large."
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

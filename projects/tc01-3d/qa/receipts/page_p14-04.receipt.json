@@ -1,0 +1,17 @@
+{
+ "job": "page:p14-04",
+ "kind": "page",
+ "prompt_sha": "7e35cc87d33ab786d85efc2c34728e89815e116f53ec37bad53c9ecf8bdf3103",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "scene:lair:medium",
+  "prior:p14-01"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

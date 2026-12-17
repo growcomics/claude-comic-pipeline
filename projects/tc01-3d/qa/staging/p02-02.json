@@ -1,0 +1,27 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "behind the bar, right-centre midground, at the tap",
+  "pose": "one hand on tap handle, other holding a glass under it, body angled toward the customers",
+  "expression": "warm smile, amused"
+ },
+ "hank": {
+  "position": "seated on a stool at the counter, left-centre foreground",
+  "pose": "turned toward the TV, one forearm on the bar, other hand pointing at the screen",
+  "expression": "curious, grinning"
+ },
+ "sloane": {
+  "position": "on the wall TV at far left, background screen",
+  "pose": "posing on a yacht deck, hand on hip",
+  "expression": "confident smile"
+ },
+ "spatial_rules": [
+  "The Regular: 2 hands as posed; recount every hand including the Regular's"
+ ],
+ "lighting": "warm amber bar pendants over the counter, cool flickering TV glow from the left, dark night windows",
+ "regular": {
+  "position": "seated at the counter beside Hank, nearer the TV",
+  "pose": "elbows on the bar, head turned up toward the wall TV",
+  "expression": "slack-jawed, entranced"
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "job": "page:p09-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "4b9b1a9b",
+  "winner_file": "_flow/page__p09-04__a21x9/4b9b1a9b.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "4b9b1a9b",
+      "file": "_flow/page__p09-04__a21x9/4b9b1a9b.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: clear staging, blank HUD, rock held low, two Hollow arms, low wide vista"
+    },
+    {
+      "flow_id": "4bcd586b",
+      "file": "_flow/page__p09-04__a21x9/4bcd586b.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "extra Hollow hand lower left; Tess slightly off-model"
+    },
+    {
+      "flow_id": "cc74543c",
+      "file": "_flow/page__p09-04__a21x9/cc74543c.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "clean; Hollow hands slightly ambiguous"
+    },
+    {
+      "flow_id": "1c05bcd5",
+      "file": "_flow/page__p09-04/1c05bcd5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "clean but Hollow limb count ambiguous (3rd hand near head)"
+    },
+    {
+      "flow_id": "22f30879",
+      "file": "_flow/page__p09-04/22f30879.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good; Hollow shows possible extra hand"
+    },
+    {
+      "flow_id": "3ceae7aa",
+      "file": "_flow/page__p09-04/3ceae7aa.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good; possible extra Hollow hand"
+    },
+    {
+      "flow_id": "03444c37",
+      "file": "_flow/page__p09-04__a21x9/03444c37.jpg",
+      "aspect": "21:9",
+      "pass": false,
+      "blocking_defects": [
+        "HUD panels carry small legible text (HOLLOW LV2 DEAD)"
+      ],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "4a6b425f",
+      "file": "_flow/page__p09-04/4a6b425f.jpg",
+      "aspect": "16:9",
+      "pass": false,
+      "blocking_defects": [
+        "HUD panel shows legible text (HOLLOW / DEAD)"
+      ],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Wide 21:9 suits the low-ground establishing vista with Tess standing over the corpse. HUD blank, slime on rock, bottom sixth is grass.",
+  "verified_fullres": true
+}

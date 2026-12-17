@@ -1,0 +1,77 @@
+{
+  "job": "page:p08-05",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "df8b9ef3",
+  "winner_file": "_flow/page__p08-05__a1x1/df8b9ef3.jpg",
+  "winner_aspect": "1:1",
+  "ranked": [
+    {
+      "flow_id": "df8b9ef3",
+      "file": "page__p08-05__a1x1/df8b9ef3.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner: square gives Tess foreground sprint, Hollow chasing behind"
+    },
+    {
+      "flow_id": "07fb7db9",
+      "file": "page__p08-05/07fb7db9.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "6064c7f0",
+      "file": "page__p08-05/6064c7f0.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "97f85339",
+      "file": "page__p08-05/97f85339.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "a915bc0d",
+      "file": "page__p08-05/a915bc0d.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "0be11e2a",
+      "file": "page__p08-05__a1x1/0be11e2a.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "7ee791f6",
+      "file": "page__p08-05__a1x1/7ee791f6.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    },
+    {
+      "flow_id": "ec36f9cb",
+      "file": "page__p08-05__a1x1/ec36f9cb.jpg",
+      "aspect": "1:1",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates; not selected"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tess mid-stride yelling toward camera, Hollow loping behind with dirt kicks; her foot reaches bottom edge (minor).",
+  "verified_fullres": true
+}

@@ -1,0 +1,18 @@
+{
+ "job": "page:p08-03",
+ "kind": "page",
+ "prompt_sha": "dd86db2dd10c7c142d4c7f6b2a16e9091c13f0fdadb2e022febfe604f3af1ef1",
+ "attach": [
+  "turnaround:hollow:turnaround",
+  "scene:floor1-hills:medium",
+  "prop:hud",
+  "layout:source/panels/p08-03-nolines.jpg"
+ ],
+ "aspect": "9:16",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

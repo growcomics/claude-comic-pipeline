@@ -1,0 +1,232 @@
+{
+ "p02-02": [
+  {
+   "speaker": "TV",
+   "text": "LEVEL UP YOUR LIFE."
+  },
+  {
+   "speaker": "Hank",
+   "text": "Hey Tess, isn't that your old buddy Sloane on the TV?"
+  },
+  {
+   "speaker": "Bald man",
+   "text": "Damn! She looks like a million bucks!"
+  }
+ ],
+ "p02-03": [
+  {
+   "speaker": "Hank",
+   "text": "Didn't you two used to be joined at the hip?"
+  },
+  {
+   "speaker": "Tess",
+   "text": "That was a long time ago, Hank... Last call, guys!"
+  }
+ ],
+ "p10-06": [
+  {
+   "speaker": "Tess",
+   "text": "Skills... Blessings... Shard slots? Why is all this stuff blurry?"
+  },
+  {
+   "speaker": "Tess",
+   "text": "Fine. If MIGHT makes you stronger, then everything goes into MIGHT!"
+  },
+  {
+   "speaker": "HUD",
+   "text": "MENU TESS ROURKE \u00b7 LV 3"
+  },
+  {
+   "speaker": "HUD",
+   "text": "MIGHT 1 \u2192 5"
+  }
+ ],
+ "p13-03": [
+  {
+   "speaker": "Nyx",
+   "text": "Shhh! It'll hear us! I'm Nyx. What's your name?"
+  },
+  {
+   "speaker": "Tess",
+   "text": "Tess... Tess Rourke. Where did YOU come from?!?"
+  }
+ ],
+ "p13-04": [
+  {
+   "speaker": "Nyx",
+   "text": "A planet called Vellar. I was waiting tables when I got zapped here."
+  },
+  {
+   "speaker": "Tess",
+   "text": "No way! I was tending bar when it got me!"
+  },
+  {
+   "speaker": "Nyx",
+   "text": "Ha! Well Tess, that makes us practically sisters! Except I'm the pretty one."
+  },
+  {
+   "speaker": "Tess",
+   "text": "Hey!"
+  }
+ ],
+ "p14-02": [
+  {
+   "speaker": "Nyx",
+   "text": "Are you crazy, Tess?!? That thing just ate ten guys!"
+  },
+  {
+   "speaker": "HUD",
+   "text": "HUD ENVIRONMENTAL KILL BONUS: x3 XP"
+  },
+  {
+   "speaker": "Tess",
+   "text": "See? Bonus XP! The game WANTS us to do it!"
+  }
+ ],
+ "p14-03": [
+  {
+   "speaker": "Nyx",
+   "text": "Okay, okay... but if I die, I'm blaming you, Tess Rourke."
+  },
+  {
+   "speaker": "Tess",
+   "text": "Deal. Just watch your step..."
+  }
+ ],
+ "p15-03": [
+  {
+   "speaker": "Tess",
+   "text": "I'VE GOT YOU! HANG ON!"
+  },
+  {
+   "speaker": "HUD",
+   "text": "NYX \u2022 LV 3 \u2022 HP (bar ~half)"
+  },
+  {
+   "speaker": "Nyx",
+   "text": "TESS! DON'T LET GO!"
+  }
+ ],
+ "p15-06": [
+  {
+   "speaker": "Tess",
+   "text": "PUSH IT, NYX! PUSH!"
+  },
+  {
+   "speaker": "Nyx",
+   "text": "I AM PUSHING! IT'S A COLUMN, TESS! IT DOESN'T MOVE!"
+  }
+ ],
+ "p17-01": [
+  {
+   "speaker": "BROADCAST",
+   "text": "GLOBAL BROADCAST"
+  },
+  {
+   "speaker": "BROADCAST",
+   "text": "FLOOR BOSS SLAIN"
+  },
+  {
+   "speaker": "BROADCAST",
+   "text": "ENVIRONMENTAL KILL x3 / SHARED CREDIT"
+  },
+  {
+   "speaker": "HUD",
+   "text": "+1,800 XP"
+  },
+  {
+   "speaker": "HUD",
+   "text": "+1,800 XP"
+  },
+  {
+   "speaker": "HUD",
+   "text": "TESS LV 5 \u2192 13 \u00b7 NYX LV 3 \u2192 12 / STAT POINTS AUTO-ALLOCATED"
+  },
+  {
+   "speaker": "Nyx",
+   "text": "ME TOO! TESS, LOOK AT US!!!"
+  },
+  {
+   "speaker": "Tess",
+   "text": "OHHHHHH!!! I'M GROWING! I CAN FEEL IT!"
+  }
+ ],
+ "p18-01": [
+  {
+   "speaker": "Nyx",
+   "text": "Tess... look at you! You're HUGE!"
+  },
+  {
+   "speaker": "Tess",
+   "text": "Look at YOU, Nyx! Your legs are incredible!"
+  }
+ ],
+ "p18-03": [
+  {
+   "speaker": "Nyx",
+   "text": "WHOA! Tess, I can jump ten feet in the air!"
+  },
+  {
+   "speaker": "Tess",
+   "text": "And now I can swing this thing with one hand! Let's go, Nyx!"
+  },
+  {
+   "speaker": "HUD",
+   "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIREMENT MET"
+  }
+ ],
+ "p19-06": [
+  {
+   "speaker": "BROADCAST",
+   "text": "GLOBAL BROADCAST"
+  },
+  {
+   "speaker": "BROADCAST",
+   "text": "FLOOR 1 COMPLETE"
+  },
+  {
+   "speaker": "BROADCAST",
+   "text": "ENTERED: 1,204,889 / DIED: 993,482 / SURVIVORS: 211,407"
+  },
+  {
+   "speaker": "Tess (off-panel, likely)",
+   "text": "Nine hundred thousand dead... in ONE day..."
+  },
+  {
+   "speaker": "Nyx (off-panel, likely)",
+   "text": "And somehow we're still alive..."
+  }
+ ],
+ "p20-04": [
+  {
+   "speaker": "Nyx",
+   "text": "...So what do we do now?"
+  },
+  {
+   "speaker": "Tess",
+   "text": "We get stronger. A LOT stronger."
+  }
+ ],
+ "p21-02": [
+  {
+   "speaker": "Tess",
+   "text": "Number nine is a human... from EARTH?!?"
+  },
+  {
+   "speaker": "Nyx",
+   "text": "Why is her name all scrambled?"
+  },
+  {
+   "speaker": "Tess",
+   "text": "I don't know... but I don't like it..."
+  },
+  {
+   "speaker": "HUD",
+   "text": "FLOOR 2 BEGINS IN 00:10:00"
+  },
+  {
+   "speaker": "CAPTION",
+   "text": "to be continued..."
+  }
+ ]
+}

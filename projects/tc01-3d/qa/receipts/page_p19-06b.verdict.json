@@ -1,0 +1,81 @@
+{
+ "job": "page:p19-06b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "5f614ae5",
+ "winner_file": "_flow/page__p19-06b__a4x5/5f614ae5.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "5f614ae5",
+   "file": "_flow/page__p19-06b__a4x5/5f614ae5.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: mouth open mid-word, stunned gaze skyward, torn tee matches parent, bottom sixth is shirt only"
+  },
+  {
+   "flow_id": "312bea56",
+   "file": "_flow/page__p19-06b/312bea56.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "strong, egg nests, mouth open; face smaller"
+  },
+  {
+   "flow_id": "19591bfd",
+   "file": "_flow/page__p19-06b/19591bfd.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, slightly less hollow"
+  },
+  {
+   "flow_id": "6ca4ab4d",
+   "file": "_flow/page__p19-06b/6ca4ab4d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, tight crop"
+  },
+  {
+   "flow_id": "fe61471b",
+   "file": "_flow/page__p19-06b/fe61471b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, mouth slightly open"
+  },
+  {
+   "flow_id": "6b5fabac",
+   "file": "_flow/page__p19-06b__a4x5/6b5fabac.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good; mouth small"
+  },
+  {
+   "flow_id": "71cf9664",
+   "file": "_flow/page__p19-06b__a4x5/71cf9664.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "lips barely parted"
+  },
+  {
+   "flow_id": "a0976f88",
+   "file": "_flow/page__p19-06b__a4x5/a0976f88.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [
+    "tee clean vs parent torn; brown eyes, lighter hair drift"
+   ],
+   "notes": "damage-state mismatch with parent, expression calmer"
+  }
+ ],
+ "tags": [
+  "closeup",
+  "tess"
+ ],
+ "notes_main": "Single speaker, photoreal, face matches parent/face card, mouth open, covered. 4:5 wins for tight stunned expression."
+}

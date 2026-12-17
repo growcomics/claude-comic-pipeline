@@ -1,0 +1,7 @@
+{
+ "staging_type": "single-subject",
+ "spatial_rules": [
+  "Tiefling survivor is not a ledger character"
+ ],
+ "lighting": "Hard sunlight from above on the ledge."
+}

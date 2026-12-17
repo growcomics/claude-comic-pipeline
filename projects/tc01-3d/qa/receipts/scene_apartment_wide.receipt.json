@@ -1,0 +1,17 @@
+{
+ "job": "scene:apartment:wide",
+ "kind": "scene",
+ "prompt_sha": "da05f9772af8f724a5bcb7888ad4f7507670334ed4ac53a4821a1e7fc21f80c9",
+ "attach": [
+  "source/panels/p03-03-nolines.jpg",
+  "source/panels/p04-04-nolines.jpg",
+  "source/panels/p03-02-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

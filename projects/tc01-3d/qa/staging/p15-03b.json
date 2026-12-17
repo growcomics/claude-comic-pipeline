@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "terrified, screaming upward, eyes locked on Tess above frame"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible"
+ ],
+ "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Webbed eggs below catch the green glow."
+}

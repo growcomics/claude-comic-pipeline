@@ -1,0 +1,16 @@
+{
+ "job": "sheet:warriors-sheet",
+ "kind": "sheet",
+ "prompt_sha": "cd48f1754f55ee98f2c5e28fbbc517c9a772157fc49af029dfa25f6da511c662",
+ "attach": [
+  "source/panels/p12-02-nolines.jpg",
+  "source/panels/p12-03-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "creature",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

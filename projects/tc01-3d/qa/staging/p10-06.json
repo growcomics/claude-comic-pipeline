@@ -1,0 +1,8 @@
+{
+ "tess": {
+  "position": "left of frame, back to camera",
+  "pose": "standing, one arm extended to tap the menu",
+  "expression": "determined, reading the panel"
+ },
+ "lighting": "green interface glow, soft cool fill"
+}

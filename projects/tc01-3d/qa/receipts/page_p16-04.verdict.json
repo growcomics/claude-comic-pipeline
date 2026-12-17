@@ -1,0 +1,76 @@
+{
+ "job": "page:p16-04",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "7beac9e0",
+ "winner_file": "_flow/page__p16-04__a5x4/7beac9e0.jpg",
+ "winner_aspect": "5:4",
+ "ranked": [
+  {
+   "flow_id": "7beac9e0",
+   "file": "page__p16-04__a5x4/7beac9e0.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "14cce936",
+   "file": "page__p16-04__a5x4/14cce936.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "56f8e6cb",
+   "file": "page__p16-04__a5x4/56f8e6cb.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "e74118b0",
+   "file": "page__p16-04__a5x4/e74118b0.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "0bde95a1",
+   "file": "page__p16-04/0bde95a1.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "7c27ab45",
+   "file": "page__p16-04/7c27ab45.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "d707190b",
+   "file": "page__p16-04/d707190b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  },
+  {
+   "flow_id": "ec3f05c7",
+   "file": "page__p16-04/ec3f05c7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "not chosen; no hard-gate fail seen at overview read"
+  }
+ ],
+ "tags": [],
+ "notes_main": "5:4 frames column crush, bodice-covered Brood Mother, 8 legs [winner re-checked at full resolution: all hard gates pass]"
+}

@@ -1,0 +1,79 @@
+{
+  "job": "page:p13-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "5831d604",
+  "winner_file": "_flow/page__p13-01__a21x9/5831d604.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "5831d604",
+      "file": "_flow/page__p13-01__a21x9/5831d604.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Tess profile left facing right, startled; only Nyx nose/mouth at right edge, as panel"
+    },
+    {
+      "flow_id": "07104c0e",
+      "file": "_flow/page__p13-01__a21x9/07104c0e.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Tess faces wrong way"
+    },
+    {
+      "flow_id": "0f9301c3",
+      "file": "_flow/page__p13-01__a21x9/0f9301c3.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Nyx too much face"
+    },
+    {
+      "flow_id": "4a78651d",
+      "file": "_flow/page__p13-01__a21x9/4a78651d.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Nyx too much face"
+    },
+    {
+      "flow_id": "186efe6a",
+      "file": "_flow/page__p13-01/186efe6a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; Nyx too visible"
+    },
+    {
+      "flow_id": "69833d4c",
+      "file": "_flow/page__p13-01/69833d4c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; Nyx too visible"
+    },
+    {
+      "flow_id": "dd877049",
+      "file": "_flow/page__p13-01/dd877049.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes"
+    },
+    {
+      "flow_id": "dfd7d53e",
+      "file": "_flow/page__p13-01/dfd7d53e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes"
+    }
+  ],
+  "tags": [
+    "wide-wins"
+  ],
+  "notes_main": "Ultrawide matches the original strip crop.",
+  "verified_fullres": true
+}

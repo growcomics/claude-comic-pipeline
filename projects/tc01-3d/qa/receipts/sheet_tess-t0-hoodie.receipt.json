@@ -1,0 +1,18 @@
+{
+ "job": "sheet:tess-t0-hoodie",
+ "kind": "sheet",
+ "prompt_sha": "87b063a9220db3b9e47cba8906d92bedb35bc14ed702c150fc841d0db49723ec",
+ "attach": [
+  "references/characters/tess/face-card.jpg",
+  "references/characters/tess/turnaround-t0-plain.jpg",
+  "source/panels/p03-01-nolines.jpg",
+  "source/panels/p03-02-nolines.jpg"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": true,
+  "gate": "turnaround",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

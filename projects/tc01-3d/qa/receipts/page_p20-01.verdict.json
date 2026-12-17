@@ -1,0 +1,81 @@
+{
+ "job": "page:p20-01",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "d509da63",
+ "winner_file": "_flow/page__p20-01__a3x4/d509da63.jpg",
+ "winner_aspect": "3:4",
+ "verified_fullres": true,
+ "ranked": [
+  {
+   "flow_id": "d509da63",
+   "file": "_flow/page__p20-01__a3x4/d509da63.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER; verified full-res. Tall frame gives sky panel room over both from behind; clean blank HUD."
+  },
+  {
+   "flow_id": "18ab74a8",
+   "file": "_flow/page__p20-01/18ab74a8.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "614a82d0",
+   "file": "_flow/page__p20-01/614a82d0.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "HUD shows chart/glyph-like detail, risk of text"
+   ],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "64952b16",
+   "file": "_flow/page__p20-01/64952b16.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "e31ba0c7",
+   "file": "_flow/page__p20-01/e31ba0c7.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "4127eccb",
+   "file": "_flow/page__p20-01__a3x4/4127eccb.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "c850092b",
+   "file": "_flow/page__p20-01__a3x4/c850092b.jpg",
+   "aspect": "3:4",
+   "pass": false,
+   "blocking_defects": [
+    "HUD shows chart/glyph-like detail, risk of text"
+   ],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  },
+  {
+   "flow_id": "cb31f820",
+   "file": "_flow/page__p20-01__a3x4/cb31f820.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Not chosen: weaker framing/staging than winner (contact-sheet review); Nyx fully covered incl. rear where visible."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall frame gives sky panel room over both from behind; clean blank HUD. Nyx t1b leotard full coverage confirmed at full res (no bare hip/buttock, no thong, no split two-piece)."
+}

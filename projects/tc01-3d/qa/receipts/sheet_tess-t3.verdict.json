@@ -1,0 +1,15 @@
+{
+ "job": "sheet:tess-t3",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "123b471c",
+ "winner_file": "_flow/sheet__tess-t3/123b471c.jpg",
+ "ranked": [
+  {"flow_id":"123b471c","file":"_flow/sheet__tess-t3/123b471c.jpg","pass":true,"blocking_defects":[],"notes":"Photoreal 3D; face/bun match face card and T2; same height; clearly more muscular than T2 (huge delts, arms, quads, calves, veins); sleeveless black tee covers chest/stomach; frayed denim cutoffs with white pocket lining; clean white sneakers; four consistent views plus one grey mannequin; no text. Minor: black belt not in prompt."},
+  {"flow_id":"3a003dc2","file":"_flow/sheet__tess-t3/3a003dc2.jpg","pass":true,"blocking_defects":[],"notes":"All hard gates ok, white sneakers but with visible white socks (not specified); face slightly drifts in front view; belt present."},
+  {"flow_id":"359eb5c0","file":"_flow/sheet__tess-t3/359eb5c0.jpg","pass":false,"blocking_defects":["sneakers are red/grey/white copied from T2, not white as specified"],"notes":"Otherwise identical quality; belt present."},
+  {"flow_id":"ed12a8af","file":"_flow/sheet__tess-t3/ed12a8af.jpg","pass":false,"blocking_defects":["sneakers red/grey/white (T2 carryover), not white","front view slightly shorter/narrower stance and face less consistent"],"notes":"Otherwise passes hard gates."}
+ ],
+ "tags": [],
+ "notes_main": "All four takes show same face, height, grey mannequin, coverage ok. 123b471c best matches outfit spec (white sneakers, no socks)."
+}

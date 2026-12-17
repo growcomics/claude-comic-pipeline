@@ -1,0 +1,2615 @@
+{
+ "sheet__tess-face": {
+  "files": [
+   "source/panels/p02-03-nolines.jpg",
+   "source/panels/p04-03-nolines.jpg",
+   "source/panels/p13-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-face"
+ },
+ "sheet__nyx-face": {
+  "files": [
+   "source/panels/p13-03-nolines.jpg",
+   "source/panels/p20-03-nolines.jpg",
+   "source/panels/p16-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:nyx-face"
+ },
+ "sheet__hank-face": {
+  "files": [
+   "source/panels/p02-03-nolines.jpg",
+   "source/panels/p02-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:hank-face"
+ },
+ "sheet__regular-face": {
+  "files": [
+   "source/panels/p02-02-nolines.jpg",
+   "source/panels/p02-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:regular-face"
+ },
+ "sheet__sloane-face": {
+  "files": [
+   "source/panels/p03-04-nolines.jpg",
+   "source/panels/p02-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:sloane-face"
+ },
+ "sheet__brood-mother-sheet": {
+  "files": [
+   "source/panels/p15-01-nolines.jpg",
+   "source/panels/p12-03-nolines.jpg",
+   "source/panels/p16-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:brood-mother-sheet"
+ },
+ "sheet__hollow-sheet": {
+  "files": [
+   "source/panels/p08-03-nolines.jpg",
+   "source/panels/p09-01-nolines.jpg",
+   "source/panels/p11-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:hollow-sheet"
+ },
+ "sheet__crystalback-drifter-sheet": {
+  "files": [
+   "source/panels/p07-01-nolines.jpg",
+   "source/panels/p07-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:crystalback-drifter-sheet"
+ },
+ "sheet__warriors-sheet": {
+  "files": [
+   "source/panels/p12-02-nolines.jpg",
+   "source/panels/p12-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:warriors-sheet"
+ },
+ "sheet__cleaver-prop": {
+  "files": [
+   "source/panels/p10-05-nolines.jpg",
+   "source/panels/p18-03-nolines.jpg",
+   "source/panels/p16-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:cleaver-prop"
+ },
+ "sheet__game-setup-prop": {
+  "files": [
+   "source/panels/p03-03-nolines.jpg",
+   "source/panels/p04-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:game-setup-prop"
+ },
+ "sheet__photo-prop": {
+  "files": [
+   "source/panels/p03-04-nolines.jpg",
+   "source/panels/p04-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:photo-prop"
+ },
+ "sheet__hud-prop": {
+  "files": [
+   "source/panels/p06-02-nolines.jpg",
+   "source/panels/p06-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:hud-prop"
+ },
+ "scene__rustys-int__wide": {
+  "files": [
+   "source/panels/p02-02-nolines.jpg",
+   "source/panels/p02-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:rustys-int:wide"
+ },
+ "scene__apartment__wide": {
+  "files": [
+   "source/panels/p03-03-nolines.jpg",
+   "source/panels/p04-04-nolines.jpg",
+   "source/panels/p03-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:apartment:wide"
+ },
+ "scene__sky-islands__wide": {
+  "files": [
+   "source/panels/p05-01-nolines.jpg",
+   "source/panels/p18-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:sky-islands:wide"
+ },
+ "scene__floor1-hills__wide": {
+  "files": [
+   "source/panels/p06-01-nolines.jpg",
+   "source/panels/p07-01-nolines.jpg",
+   "source/panels/p07-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:floor1-hills:wide"
+ },
+ "scene__lake-island__wide": {
+  "files": [
+   "source/panels/p10-01-nolines.jpg",
+   "source/panels/p10-03-nolines.jpg",
+   "source/panels/p08-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:lake-island:wide"
+ },
+ "scene__plateau__wide": {
+  "files": [
+   "source/panels/p12-04-nolines.jpg",
+   "source/panels/p13-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:plateau:wide"
+ },
+ "scene__lair__wide": {
+  "files": [
+   "source/panels/p14-03-nolines.jpg",
+   "source/panels/p19-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:lair:wide"
+ },
+ "sheet__tess-t0-plain": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "source/panels/p01-01-nolines.jpg",
+   "source/panels/p05-01-nolines.jpg",
+   "source/panels/p06-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t0-plain"
+ },
+ "sheet__nyx-t0": {
+  "files": [
+   "references/characters/nyx/face-card.jpg",
+   "source/panels/p14-03-nolines.jpg",
+   "source/panels/p15-03-nolines.jpg",
+   "source/panels/p13-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:nyx-t0"
+ },
+ "scene__rustys-int__medium": {
+  "files": [
+   "references/locations/rustys-int/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:rustys-int:medium"
+ },
+ "scene__apartment__medium": {
+  "files": [
+   "references/locations/apartment/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:apartment:medium"
+ },
+ "scene__floor1-hills__medium": {
+  "files": [
+   "references/locations/floor1-hills/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:floor1-hills:medium"
+ },
+ "scene__plateau__medium": {
+  "files": [
+   "references/locations/plateau/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:plateau:medium"
+ },
+ "scene__lake-island__medium": {
+  "files": [
+   "references/locations/lake-island/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:lake-island:medium"
+ },
+ "sheet__tess-t0-bar": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p02-02-nolines.jpg",
+   "source/panels/p02-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t0-bar"
+ },
+ "sheet__tess-t0-hoodie": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p03-01-nolines.jpg",
+   "source/panels/p03-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t0-hoodie"
+ },
+ "sheet__tess-t1": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p10-07-nolines.jpg",
+   "source/panels/p11-04-nolines.jpg",
+   "source/panels/p12-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t1"
+ },
+ "sheet__nyx-t1": {
+  "files": [
+   "references/characters/nyx/face-card.jpg",
+   "references/characters/nyx/turnaround-t0.jpg",
+   "source/panels/p18-01-nolines.jpg",
+   "source/panels/p20-04-nolines.jpg",
+   "source/panels/p18-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:nyx-t1"
+ },
+ "scene__lair__medium": {
+  "files": [
+   "references/locations/lair/wide.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:lair:medium"
+ },
+ "scene__lair-shattered__wide": {
+  "files": [
+   "references/locations/lair/wide.jpg",
+   "source/panels/p19-01-nolines.jpg",
+   "source/panels/p20-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:lair-shattered:wide"
+ },
+ "sheet__tess-t2": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "source/panels/p15-02-nolines.jpg",
+   "source/panels/p16-02-nolines.jpg",
+   "source/panels/p16-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t2"
+ },
+ "sheet__tess-t3": {
+  "files": [
+   "references/characters/tess/face-card.jpg",
+   "references/characters/tess/turnaround-t2.jpg",
+   "source/panels/p18-03-nolines.jpg",
+   "source/panels/p18-01-nolines.jpg",
+   "source/panels/p18-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:tess-t3"
+ },
+ "page__p01-01": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "source/panels/p01-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p01-01"
+ },
+ "page__p02-03": {
+  "files": [
+   "references/characters/hank/face-card.jpg",
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "source/panels/p02-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-03"
+ },
+ "page__p03-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-hoodie.jpg",
+   "source/panels/p03-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p03-01"
+ },
+ "page__p03-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-hoodie.jpg",
+   "source/panels/p03-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p03-02"
+ },
+ "page__p03-03": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/game-setup/turnaround.jpg",
+   "references/locations/apartment/cams/p03-03.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p03-03"
+ },
+ "page__p04-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/game-setup/turnaround.jpg",
+   "source/panels/p04-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p04-01"
+ },
+ "page__p04-02": {
+  "files": [
+   "references/locations/apartment/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p04-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p04-02"
+ },
+ "page__p04-03": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p04-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p04-03"
+ },
+ "page__p05-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "source/panels/p05-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p05-01"
+ },
+ "page__p06-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p06-01"
+ },
+ "page__p06-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p06-02"
+ },
+ "page__p06-03": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p06-03"
+ },
+ "page__p06-04": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p06-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p06-04"
+ },
+ "page__p07-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/crystalback-drifter/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p07-01"
+ },
+ "page__p07-02": {
+  "files": [
+   "references/characters/crystalback-drifter/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p07-02"
+ },
+ "page__p07-03": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p07-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p07-03"
+ },
+ "page__p07-04": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/lake-island/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p07-04"
+ },
+ "page__p08-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p08-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p08-02"
+ },
+ "page__p08-03": {
+  "files": [
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p08-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p08-03"
+ },
+ "page__p08-04": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p08-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p08-04"
+ },
+ "page__p08-05": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p08-05-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p08-05"
+ },
+ "page__p09-01": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p09-01"
+ },
+ "page__p09-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p09-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p09-02"
+ },
+ "page__p09-03": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p09-03"
+ },
+ "page__p09-04": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p09-04"
+ },
+ "page__p10-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p10-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-02"
+ },
+ "page__p10-04": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p10-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-04"
+ },
+ "page__p10-06": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p10-06-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-06"
+ },
+ "page__p10-07": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p10-07-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-07"
+ },
+ "page__p11-01": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p11-01"
+ },
+ "page__p11-02": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p11-02"
+ },
+ "page__p11-03": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p11-03"
+ },
+ "page__p11-04": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "source/panels/p11-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p11-04"
+ },
+ "page__p12-01": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/locations/lair/cams/p12-01.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p12-01"
+ },
+ "page__p12-02": {
+  "files": [
+   "references/characters/warriors/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/locations/lair/cams/p12-02.png"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p12-02"
+ },
+ "page__p12-03": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/warriors/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p12-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p12-03"
+ },
+ "page__p12-04": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p12-04.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p12-04"
+ },
+ "page__p13-01": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0.jpg",
+   "references/locations/plateau/medium.jpg",
+   "source/panels/p13-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-01"
+ },
+ "page__p13-02": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p13-02.png",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-02"
+ },
+ "page__p13-03": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "source/panels/p13-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-03"
+ },
+ "page__p13-04": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p13-04.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-04"
+ },
+ "page__p14-01": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-01"
+ },
+ "page__p14-02": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p14-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-02"
+ },
+ "page__p14-03": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p14-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-03"
+ },
+ "page__p15-01": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p15-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-01"
+ },
+ "page__p15-02": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/locations/lair/cams/p15-02.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-02"
+ },
+ "page__p15-03": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p15-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-03"
+ },
+ "page__p15-04": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p15-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-04"
+ },
+ "page__p15-05": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/locations/lair/cams/p15-05.png"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-05"
+ },
+ "page__p15-06": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/characters/nyx/face-card.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-06"
+ },
+ "page__p16-01": {
+  "files": [
+   "references/characters/nyx/turnaround-t0.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p16-01-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p16-01"
+ },
+ "page__p16-02": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p16-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p16-02"
+ },
+ "page__p16-03": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p16-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p16-03"
+ },
+ "page__p16-04": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/locations/lair/cams/p16-04.png"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p16-04"
+ },
+ "page__p17-01": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01"
+ },
+ "page__p18-01": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "source/panels/p18-01-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p18-01"
+ },
+ "page__p18-02": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "source/panels/p18-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p18-02"
+ },
+ "page__p18-03": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p18-03"
+ },
+ "page__p19-05": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-05-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-05"
+ },
+ "page__p19-06": {
+  "files": [
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p19-06-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-06"
+ },
+ "page__p20-01": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p20-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p20-01"
+ },
+ "page__p20-02": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "source/panels/p20-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p20-02"
+ },
+ "page__p20-03": {
+  "files": [
+   "references/characters/nyx/turnaround-t1.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p20-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p20-03"
+ },
+ "page__p20-04": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p20-04-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p20-04"
+ },
+ "page__p21-01": {
+  "files": [
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p21-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p21-01"
+ },
+ "page__p21-02": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p21-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p21-02"
+ },
+ "scene__rustys-ext__wide": {
+  "files": [
+   "source/panels/p02-01-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "scene:rustys-ext:wide"
+ },
+ "page__p02-02": {
+  "files": [
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/characters/hank/face-card.jpg",
+   "references/characters/sloane/face-card.jpg",
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-02"
+ },
+ "page__p03-04": {
+  "files": [
+   "references/locations/apartment/medium.jpg",
+   "references/props/photo/turnaround.jpg",
+   "source/panels/p03-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p03-04"
+ },
+ "page__p10-05": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p10-05-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-05"
+ },
+ "page__p19-01": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/locations/lair/cams/p19-01.png"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-01"
+ },
+ "page__p02-04": {
+  "files": [
+   "references/characters/hank/face-card.jpg",
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "source/panels/p02-04-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-04"
+ },
+ "page__p02-01": {
+  "files": [
+   "references/locations/rustys-ext/wide.jpg",
+   "source/panels/p02-01-nolines.jpg",
+   "renders/p02-02.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-01"
+ },
+ "page__p04-04": {
+  "files": [
+   "references/locations/apartment/wide.jpg",
+   "source/panels/p04-04-nolines.jpg",
+   "renders/p04-03.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p04-04"
+ },
+ "page__p10-01": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p10-01-nolines.jpg",
+   "renders/p07-04.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-01"
+ },
+ "page__p14-04": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-04"
+ },
+ "page__p08-01": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p08-01-nolines.jpg",
+   "renders/p07-04.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p08-01"
+ },
+ "page__p16-05": {
+  "files": [
+   "references/locations/lair/medium.jpg",
+   "source/panels/p16-05-nolines.jpg",
+   "renders/p16-04.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p16-05"
+ },
+ "page__p19-02": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-02-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-02"
+ },
+ "page__p19-03": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-03-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-03"
+ },
+ "page__p19-04": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-04-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-04"
+ },
+ "page__p02-03__a4x5": {
+  "files": [
+   "references/characters/hank/face-card.jpg",
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "source/panels/p02-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p02-03"
+ },
+ "page__p01-01__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "source/panels/p01-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p01-01"
+ },
+ "page__p02-01__a21x9": {
+  "files": [
+   "references/locations/rustys-ext/wide.jpg",
+   "source/panels/p02-01-nolines.jpg",
+   "renders/p02-02.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p02-01"
+ },
+ "page__p02-02__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/characters/hank/face-card.jpg",
+   "references/characters/sloane/face-card.jpg",
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p02-02"
+ },
+ "page__p02-04__a4x5": {
+  "files": [
+   "references/characters/hank/face-card.jpg",
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "source/panels/p02-04-nolines.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p02-04"
+ },
+ "page__p03-01__a3x2": {
+  "files": [
+   "references/characters/tess/turnaround-t0-hoodie.jpg",
+   "source/panels/p03-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p03-01"
+ },
+ "page__p03-02__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t0-hoodie.jpg",
+   "source/panels/p03-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p03-02"
+ },
+ "page__p03-03__a5x4": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/game-setup/turnaround.jpg",
+   "references/locations/apartment/cams/p03-03.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p03-03"
+ },
+ "page__p03-04__a5x4": {
+  "files": [
+   "references/locations/apartment/medium.jpg",
+   "references/props/photo/turnaround.jpg",
+   "source/panels/p03-04-nolines.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p03-04"
+ },
+ "page__p04-01__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/game-setup/turnaround.jpg",
+   "source/panels/p04-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p04-01"
+ },
+ "page__p04-02__a4x5": {
+  "files": [
+   "references/locations/apartment/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p04-02-nolines.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p04-02"
+ },
+ "page__p04-03__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/apartment/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p04-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p04-03"
+ },
+ "page__p04-04__a3x2": {
+  "files": [
+   "references/locations/apartment/wide.jpg",
+   "source/panels/p04-04-nolines.jpg",
+   "renders/p04-03.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p04-04"
+ },
+ "page__p05-01__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "source/panels/p05-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p05-01"
+ },
+ "page__p06-01__a3x2": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p06-01"
+ },
+ "page__p06-02__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p06-02"
+ },
+ "page__p06-03__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p06-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p06-03"
+ },
+ "page__p06-04__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p06-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p06-04"
+ },
+ "page__p07-01__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/crystalback-drifter/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-01-nolines.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p07-01"
+ },
+ "page__p07-02__a1x1": {
+  "files": [
+   "references/characters/crystalback-drifter/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-02-nolines.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p07-02"
+ },
+ "page__p07-03__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p07-03-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p07-03"
+ },
+ "page__p07-04__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/lake-island/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p07-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p07-04"
+ },
+ "page__p08-01__a4x5": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p08-01-nolines.jpg",
+   "renders/p07-04.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p08-01"
+ },
+ "page__p08-02__a5x4": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p08-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p08-02"
+ },
+ "page__p08-03__a9x16": {
+  "files": [
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p08-03-nolines.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p08-03"
+ },
+ "page__p08-04__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p08-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p08-04"
+ },
+ "page__p08-05__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p08-05-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p08-05"
+ },
+ "page__p09-01__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-01-nolines.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p09-01"
+ },
+ "page__p09-02__a4x3": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "source/panels/p09-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:3",
+  "count": "x4",
+  "job": "page:p09-02"
+ },
+ "page__p09-03__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-03-nolines.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p09-03"
+ },
+ "page__p09-04__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p09-04-nolines.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p09-04"
+ },
+ "page__p10-01__a21x9": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p10-01-nolines.jpg",
+   "renders/p07-04.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p10-01"
+ },
+ "page__p10-02__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p10-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p10-02"
+ },
+ "page__p10-04__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "source/panels/p10-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p10-04"
+ },
+ "page__p10-05__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p10-05-nolines.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p10-05"
+ },
+ "page__p10-06__a5x4": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p10-06-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p10-06"
+ },
+ "page__p10-07__a3x2": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p10-07-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p10-07"
+ },
+ "page__p11-01__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-01-nolines.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p11-01"
+ },
+ "page__p11-02__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-02-nolines.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p11-02"
+ },
+ "page__p11-03__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/hollow/turnaround.jpg",
+   "references/locations/floor1-hills/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p11-03-nolines.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p11-03"
+ },
+ "page__p11-04__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "source/panels/p11-04-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p11-04"
+ },
+ "page__p12-01__a4x3": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/locations/lair/cams/p12-01.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:3",
+  "count": "x4",
+  "job": "page:p12-01"
+ },
+ "page__p12-02__a21x9": {
+  "files": [
+   "references/characters/warriors/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/locations/lair/cams/p12-02.png"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p12-02"
+ },
+ "page__p12-03__a3x2": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/warriors/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p12-03-nolines.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p12-03"
+ },
+ "page__p12-04__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p12-04.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p12-04"
+ },
+ "page__p13-01__a21x9": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0.jpg",
+   "references/locations/plateau/medium.jpg",
+   "source/panels/p13-01-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p13-01"
+ },
+ "page__p13-02__a3x2": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p13-02.png",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p13-02"
+ },
+ "page__p13-03__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "source/panels/p13-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p13-03"
+ },
+ "page__p13-04__a1x1": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/plateau/medium.jpg",
+   "references/locations/plateau/cams/p13-04.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p13-04"
+ },
+ "page__p14-01__a21x9": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p14-01"
+ },
+ "page__p14-02__a3x4": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p14-02-nolines.jpg"
+  ],
+  "aspect": "3:4",
+  "count": "x4",
+  "job": "page:p14-02"
+ },
+ "page__p14-03__a1x1": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p14-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p14-03"
+ },
+ "page__p14-04__a21x9": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-01.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p14-04"
+ },
+ "page__p15-01__a21x9": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p15-01-nolines.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p15-01"
+ },
+ "page__p15-02__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/locations/lair/cams/p15-02.png",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p15-02"
+ },
+ "page__p15-03__a3x4": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p15-03-nolines.jpg"
+  ],
+  "aspect": "3:4",
+  "count": "x4",
+  "job": "page:p15-03"
+ },
+ "page__p15-04__a21x9": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p15-04-nolines.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p15-04"
+ },
+ "page__p15-05__a21x9": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/locations/lair/cams/p15-05.png"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p15-05"
+ },
+ "page__p15-06__a3x2": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/characters/nyx/face-card.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p15-06"
+ },
+ "page__p16-01__a9x16": {
+  "files": [
+   "references/characters/nyx/turnaround-t0.jpg",
+   "references/locations/lair/medium.jpg",
+   "source/panels/p16-01-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p16-01"
+ },
+ "page__p16-02__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p16-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p16-02"
+ },
+ "page__p16-03__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t2.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "source/panels/p16-03-nolines.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p16-03"
+ },
+ "page__p16-04__a5x4": {
+  "files": [
+   "references/characters/brood-mother/turnaround.jpg",
+   "references/locations/lair/wide.jpg",
+   "references/locations/lair/cams/p16-04.png"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p16-04"
+ },
+ "page__p16-05__a9x16": {
+  "files": [
+   "references/locations/lair/medium.jpg",
+   "source/panels/p16-05-nolines.jpg",
+   "renders/p16-04.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p16-05"
+ },
+ "page__p17-01__a2x3": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01"
+ },
+ "page__p18-01__a3x2": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "source/panels/p18-01-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p18-01"
+ },
+ "page__p18-02__a9x16": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "source/panels/p18-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p18-02"
+ },
+ "page__p18-03__a9x16": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "references/props/hud/turnaround.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p18-03"
+ },
+ "page__p19-01__a21x9": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "references/locations/lair/cams/p19-01.png"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p19-01"
+ },
+ "page__p19-02__a9x16": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-02-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p19-02"
+ },
+ "page__p19-03__a9x16": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-03-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p19-03"
+ },
+ "page__p19-04__a9x16": {
+  "files": [
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-04-nolines.jpg",
+   "renders/p19-01.jpg"
+  ],
+  "aspect": "9:16",
+  "count": "x4",
+  "job": "page:p19-04"
+ },
+ "page__p19-05__a2x3": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p19-05-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p19-05"
+ },
+ "page__p19-06__a21x9": {
+  "files": [
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p19-06-nolines.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p19-06"
+ },
+ "page__p20-01__a3x4": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p20-01-nolines.jpg"
+  ],
+  "aspect": "3:4",
+  "count": "x4",
+  "job": "page:p20-01"
+ },
+ "page__p20-02__a5x4": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "source/panels/p20-02-nolines.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p20-02"
+ },
+ "page__p20-03__a5x4": {
+  "files": [
+   "references/characters/nyx/turnaround-t1.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p20-03-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p20-03"
+ },
+ "page__p20-04__a5x4": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "source/panels/p20-04-nolines.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "5:4",
+  "count": "x4",
+  "job": "page:p20-04"
+ },
+ "page__p21-01__a1x1": {
+  "files": [
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p21-01-nolines.jpg"
+  ],
+  "aspect": "1:1",
+  "count": "x4",
+  "job": "page:p21-01"
+ },
+ "page__p21-02__a3x2": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "references/props/hud/turnaround.jpg",
+   "source/panels/p21-02-nolines.jpg"
+  ],
+  "aspect": "3:2",
+  "count": "x4",
+  "job": "page:p21-02"
+ },
+ "page__p10-03": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p10-03-nolines.jpg",
+   "renders/p10-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-03"
+ },
+ "page__p10-03__a21x9": {
+  "files": [
+   "references/locations/lake-island/wide.jpg",
+   "source/panels/p10-03-nolines.jpg",
+   "renders/p10-01.jpg"
+  ],
+  "aspect": "21:9",
+  "count": "x4",
+  "job": "page:p10-03"
+ },
+ "sheet__nyx-t0b": {
+  "files": [
+   "references/characters/nyx/face-card.jpg",
+   "source/panels/p14-03-nolines.jpg",
+   "source/panels/p15-03-nolines.jpg",
+   "source/panels/p13-02-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:nyx-t0b"
+ },
+ "sheet__nyx-t1b": {
+  "files": [
+   "references/characters/nyx/face-card.jpg",
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "source/panels/p18-01-nolines.jpg",
+   "source/panels/p20-04-nolines.jpg",
+   "source/panels/p18-03-nolines.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "sheet:nyx-t1b"
+ },
+ "page__p02-03b": {
+  "files": [
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "renders/p02-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-03b"
+ },
+ "page__p10-06b": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "renders/p10-06.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p10-06b"
+ },
+ "page__p13-03b": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-03b"
+ },
+ "page__p13-04b": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-04b"
+ },
+ "page__p13-04c": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-04c"
+ },
+ "page__p13-04d": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p13-04d"
+ },
+ "page__p14-02b": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-02.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-02b"
+ },
+ "page__p14-03b": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p14-03b"
+ },
+ "page__p15-03b": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p15-03.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-03b"
+ },
+ "page__p15-06b": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p15-06.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p15-06b"
+ },
+ "page__p17-01b": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01b"
+ },
+ "page__p17-01c": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01c"
+ },
+ "page__p18-01b": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p18-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p18-01b"
+ },
+ "page__p18-03b": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p18-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p18-03b"
+ },
+ "page__p19-06b": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p19-05.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-06b"
+ },
+ "page__p19-06c": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p19-05.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p19-06c"
+ },
+ "page__p20-04b": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p20-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p20-04b"
+ },
+ "page__p21-02b": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p21-02.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p21-02b"
+ },
+ "page__p21-02c": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p21-02.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p21-02c"
+ },
+ "page__p02-02b": {
+  "files": [
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "renders/p02-02.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p02-02b"
+ },
+ "page__p02-02b__a4x5": {
+  "files": [
+   "references/characters/regular/face-card.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "renders/p02-02.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p02-02b"
+ },
+ "page__p02-03b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t0-bar.jpg",
+   "references/locations/rustys-int/medium.jpg",
+   "renders/p02-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p02-03b"
+ },
+ "page__p10-06b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t0-plain.jpg",
+   "renders/p10-06.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p10-06b"
+ },
+ "page__p13-03b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p13-03b"
+ },
+ "page__p13-04b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p13-04b"
+ },
+ "page__p13-04c__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p13-04c"
+ },
+ "page__p13-04d__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/plateau/medium.jpg",
+   "renders/p13-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p13-04d"
+ },
+ "page__p14-02b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-02.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p14-02b"
+ },
+ "page__p14-03b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t1.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p14-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p14-03b"
+ },
+ "page__p15-03b__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p15-03.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p15-03b"
+ },
+ "page__p15-06b__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t0b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p15-06.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p15-06b"
+ },
+ "page__p17-01b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01b"
+ },
+ "page__p17-01c__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01c"
+ },
+ "page__p18-01b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p18-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p18-01b"
+ },
+ "page__p18-03b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p18-03.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p18-03b"
+ },
+ "page__p19-06b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p19-05.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p19-06b"
+ },
+ "page__p19-06c__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p19-05.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p19-06c"
+ },
+ "page__p20-04b__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair-shattered/wide.jpg",
+   "renders/p20-04.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p20-04b"
+ },
+ "page__p21-02b__a4x5": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p21-02.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p21-02b"
+ },
+ "page__p21-02c__a4x5": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/sky-islands/wide.jpg",
+   "renders/p21-02.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p21-02c"
+ }
+}

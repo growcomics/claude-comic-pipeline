@@ -1,0 +1,79 @@
+{
+  "job": "page:p12-03",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "6ad7bbc6",
+  "winner_file": "_flow/page__p12-03__a3x2/6ad7bbc6.jpg",
+  "winner_aspect": "3:2",
+  "ranked": [
+    {
+      "flow_id": "6ad7bbc6",
+      "file": "_flow/page__p12-03__a3x2/6ad7bbc6.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Boss from behind foreground arms raised, acid hits Thul, boulder, Kae falling, Krom flailing; dutch feel"
+    },
+    {
+      "flow_id": "20ec74e6",
+      "file": "_flow/page__p12-03__a3x2/20ec74e6.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; boss side-on"
+    },
+    {
+      "flow_id": "2fe8ce3d",
+      "file": "_flow/page__p12-03__a3x2/2fe8ce3d.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes"
+    },
+    {
+      "flow_id": "f8e9e5b6",
+      "file": "_flow/page__p12-03__a3x2/f8e9e5b6.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes"
+    },
+    {
+      "flow_id": "5cd497f5",
+      "file": "_flow/page__p12-03/5cd497f5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; boss side-on"
+    },
+    {
+      "flow_id": "bbec9ed7",
+      "file": "_flow/page__p12-03/bbec9ed7.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes"
+    },
+    {
+      "flow_id": "c22e7ed1",
+      "file": "_flow/page__p12-03/c22e7ed1.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; strong dutch"
+    },
+    {
+      "flow_id": "e20b60b3",
+      "file": "_flow/page__p12-03/e20b60b3.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Boss faces camera, wrong view"
+    }
+  ],
+  "tags": [
+    "3x2-wins"
+  ],
+  "notes_main": "Only three warriors in every take.",
+  "verified_fullres": true
+}

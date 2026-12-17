@@ -1,0 +1,15 @@
+{
+ "job": "scene:lair:wide",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "6539e601",
+ "winner_file": "_flow/scene__lair__wide/6539e601.jpg",
+ "ranked": [
+  {"flow_id": "6539e601", "file": "_flow/scene__lair__wide/6539e601.jpg", "pass": true, "blocking_defects": [], "notes": "Photoreal render. Purple-violet canyon, sandstone arch over a wide staircase descending into a dark opening, tall leaning broken column left, egg clusters in white webs, rubble. One grey featureless mannequin at plausible scale (arch several times its height). No text, creatures or people. Best match to the arch-over-descending-stairs design."},
+  {"flow_id": "2302cae6", "file": "_flow/scene__lair__wide/2302cae6.jpg", "pass": true, "blocking_defects": [], "notes": "Photoreal. Arch, leaning column, egg nests, rubble and one mannequin all present. Stairs run beside and in front of the arch and rise rather than clearly descending. Mannequin is dark and slightly detailed but featureless. Canyon is darker and more brown-purple."},
+  {"flow_id": "30ddeae9", "file": "_flow/scene__lair__wide/30ddeae9.jpg", "pass": true, "blocking_defects": [], "notes": "Photoreal. One mannequin, arch, leaning column, egg nests. Stairs sit off to the side of the arch, not under it. Floating rock spires add clutter. Mannequin has slight muscle and body definition. Passes the hard gates."},
+  {"flow_id": "7fb8e256", "file": "_flow/scene__lair__wide/7fb8e256.jpg", "pass": true, "blocking_defects": [], "notes": "Photoreal. One mannequin, arch over stairs, leaning column, eggs. Extra standalone broken columns in the background clutter the reference. Rock reads a bit more pink-grey than violet. Mannequin is a light grey and near the stairs. Passes the hard gates."}
+ ],
+ "tags": ["lair", "wide", "all-takes-pass-hard-gates"],
+ "notes_main": "All four takes pass the hard gates (photoreal, exactly one mannequin, no text, no creatures). 6539e601 is the best landmark match, with the arch directly over a staircase descending into darkness and the leaning column in clear view."
+}

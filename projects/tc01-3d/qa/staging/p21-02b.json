@@ -1,0 +1,12 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+  "pose": "head and shoulders, speaking",
+  "expression": "puzzled frown, squinting at the glowing board off frame"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible"
+ ],
+ "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+}

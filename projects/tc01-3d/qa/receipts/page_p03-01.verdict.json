@@ -1,0 +1,79 @@
+{
+  "job": "page:p03-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "714bf7d8",
+  "winner_file": "_flow/page__p03-01__a3x2/714bf7d8.jpg",
+  "winner_aspect": "3:2",
+  "ranked": [
+    {
+      "flow_id": "714bf7d8",
+      "file": "_flow/page__p03-01__a3x2/714bf7d8.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "3:2, lamp-lit concrete wall like original, hood up, apron in hand, face tilted up, rain"
+    },
+    {
+      "flow_id": "6343863d",
+      "file": "_flow/page__p03-01__a3x2/6343863d.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "3:2, brick wall, good"
+    },
+    {
+      "flow_id": "dc359a30",
+      "file": "_flow/page__p03-01__a3x2/dc359a30.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "3:2, good, wet wall"
+    },
+    {
+      "flow_id": "9a57b8b0",
+      "file": "_flow/page__p03-01__a3x2/9a57b8b0.jpg",
+      "aspect": "3:2",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "3:2, wall too dark/flat"
+    },
+    {
+      "flow_id": "381e66fe",
+      "file": "_flow/page__p03-01/381e66fe.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, closest to original look, good"
+    },
+    {
+      "flow_id": "c5408d7c",
+      "file": "_flow/page__p03-01/c5408d7c.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, dark brick, good"
+    },
+    {
+      "flow_id": "066e7a25",
+      "file": "_flow/page__p03-01/066e7a25.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good"
+    },
+    {
+      "flow_id": "37609c2f",
+      "file": "_flow/page__p03-01/37609c2f.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "16:9, good; apron green clearly"
+    }
+  ],
+  "tags": [
+    "orientation:wide"
+  ],
+  "notes_main": "All pass. Original is wide-ish; 3:2 gives a little more sidewalk and a cleaner lamp-lit wall. Walking feet fall in subtitle zone in every take (minor).",
+  "verified_fullres": true
+}

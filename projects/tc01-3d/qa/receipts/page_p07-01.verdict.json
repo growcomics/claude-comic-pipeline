@@ -1,0 +1,77 @@
+{
+  "job": "page:p07-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "7a8a82b6",
+  "winner_file": "_flow/page__p07-01__a21x9/7a8a82b6.jpg",
+  "winner_aspect": "21:9",
+  "ranked": [
+    {
+      "flow_id": "7a8a82b6",
+      "file": "_flow/page__p07-01__a21x9/7a8a82b6.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "three blank plates, all cast legible, wide vista"
+    },
+    {
+      "flow_id": "371e0eb0",
+      "file": "_flow/page__p07-01/371e0eb0.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "3 plates"
+    },
+    {
+      "flow_id": "4a0e120e",
+      "file": "_flow/page__p07-01/4a0e120e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "plates bars only"
+    },
+    {
+      "flow_id": "8c0e46ed",
+      "file": "_flow/page__p07-01/8c0e46ed.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "9226b6e0",
+      "file": "_flow/page__p07-01/9226b6e0.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "ok"
+    },
+    {
+      "flow_id": "7080cb80",
+      "file": "_flow/page__p07-01__a21x9/7080cb80.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "small fighters"
+    },
+    {
+      "flow_id": "b0e87e5b",
+      "file": "_flow/page__p07-01__a21x9/b0e87e5b.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "only 2 plates"
+    },
+    {
+      "flow_id": "f5ebdb0c",
+      "file": "_flow/page__p07-01__a21x9/f5ebdb0c.jpg",
+      "aspect": "21:9",
+      "pass": true,
+      "blocking_defects": "",
+      "notes": "Crystalback head lumpy"
+    }
+  ],
+  "tags": [],
+  "notes_main": "ultra-wide fits the standoff vista and original",
+  "verified_fullres": true
+}

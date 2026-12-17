@@ -1,0 +1,21 @@
+{
+ "job": "page:p11-02",
+ "kind": "page",
+ "prompt_sha": "a36c282e65473a0501370f3c13266fb6aa3b2d6063a47890e4a367742a4f5e7c",
+ "attach": [
+  "turnaround:tess:turnaround_t1",
+  "turnaround:hollow:turnaround",
+  "scene:floor1-hills:medium",
+  "prop:cleaver",
+  "layout:source/panels/p11-02-nolines.jpg"
+ ],
+ "aspect": "2:3",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

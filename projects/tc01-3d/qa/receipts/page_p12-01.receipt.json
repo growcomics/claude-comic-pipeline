@@ -1,0 +1,19 @@
+{
+ "job": "page:p12-01",
+ "kind": "page",
+ "prompt_sha": "3c18cf3059d18940d4becd3016ae4bee54836cfa362aa988cdacce9e29e370ae",
+ "attach": [
+  "turnaround:brood-mother:turnaround",
+  "turnaround:tess:turnaround_t1",
+  "scene:lair:wide",
+  "layout:references/locations/lair/cams/p12-01.png",
+  "face:tess"
+ ],
+ "aspect": "4:3",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

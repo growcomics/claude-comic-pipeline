@@ -1,0 +1,76 @@
+{
+ "job": "page:p10-06b",
+ "pass": true,
+ "judge": "sonnet-fresh-closeup",
+ "winner": "614d3de8",
+ "winner_file": "_flow/page__p10-06b__a4x5/614d3de8.jpg",
+ "winner_aspect": "4x5",
+ "ranked": [
+  {
+   "flow_id": "2646d25b",
+   "file": "_flow/page__p10-06b/2646d25b.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, menu edge glow, looks right"
+  },
+  {
+   "flow_id": "41c423a9",
+   "file": "_flow/page__p10-06b/41c423a9.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, face too flatly lit green, less decisive"
+  },
+  {
+   "flow_id": "56ac2053",
+   "file": "_flow/page__p10-06b/56ac2053.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, bone hilt, worried not decisive"
+  },
+  {
+   "flow_id": "6f22a54f",
+   "file": "_flow/page__p10-06b/6f22a54f.jpg",
+   "aspect": "16x9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, strong green rim, furrowed brow, 16:9"
+  },
+  {
+   "flow_id": "614d3de8",
+   "file": "_flow/page__p10-06b__a4x5/614d3de8.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "best: jaw set, narrowed eyes, green menu glow on face, mouth mid-word"
+  },
+  {
+   "flow_id": "67bb9666",
+   "file": "_flow/page__p10-06b__a4x5/67bb9666.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok but cyan, weaker expression"
+  },
+  {
+   "flow_id": "bcf82c65",
+   "file": "_flow/page__p10-06b__a4x5/bcf82c65.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, neon bar edge, calm gaze, less intense"
+  },
+  {
+   "flow_id": "ea197a29",
+   "file": "_flow/page__p10-06b__a4x5/ea197a29.jpg",
+   "aspect": "4x5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "ok, faces menu side, concerned"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tess T0 plain tee; green menu glow; passes C1-C5 and all story hard gates"
+}

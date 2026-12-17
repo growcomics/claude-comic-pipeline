@@ -1,0 +1,39 @@
+{
+ "job": "sheet:hollow-sheet",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "463f962a",
+ "winner_file": "_flow/sheet__hollow-sheet/463f962a.jpg",
+ "ranked": [
+  {
+   "flow_id": "463f962a",
+   "file": "_flow/sheet__hollow-sheet/463f962a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "4 views, round toothed maw no face, solid grey mannequin, consistent across views."
+  },
+  {
+   "flow_id": "7f554507",
+   "file": "_flow/sheet__hollow-sheet/7f554507.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Equally clean; horns slightly less like design."
+  },
+  {
+   "flow_id": "4ca06e34",
+   "file": "_flow/sheet__hollow-sheet/4ca06e34.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Grid background heavier; fine."
+  },
+  {
+   "flow_id": "bac6bc7a",
+   "file": "_flow/sheet__hollow-sheet/bac6bc7a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Mannequin semi-transparent; fine."
+  }
+ ],
+ "tags": [],
+ "notes_main": "All four pass; smooth anatomy, no genital detail."
+}

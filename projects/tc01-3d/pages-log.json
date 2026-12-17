@@ -1,0 +1,1201 @@
+{
+  "done": {
+    "p02-02": {
+      "flow_id": "b22e7e50-2b7d-46db-b6f5-7610c16696d4",
+      "disk": "renders/p02-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-02.receipt.json",
+        "audit": "qa/receipts/page_p02-02.audit-pass",
+        "verdict": "qa/receipts/page_p02-02.verdict.json",
+        "verdict_tags": [
+          "orientation:wide"
+        ],
+        "prompt_sha": "aeb1cc6309271809071aea0e141d1f8e1a41efe32b617df3715b1e779848b218"
+      }
+    },
+    "p18-01": {
+      "flow_id": "8dd746d7-0665-48b8-9369-d11f26900064",
+      "disk": "renders/p18-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p18-01.receipt.json",
+        "audit": "qa/receipts/page_p18-01.audit-pass",
+        "verdict": "qa/receipts/page_p18-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "c7190d242a6edb16184b16f41b3b45254edda9c93116de5cb84cc7af7d502e19"
+      }
+    },
+    "p02-01": {
+      "flow_id": "00c7f265-372e-497b-9c33-2934a93382b5",
+      "disk": "renders/p02-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-01.receipt.json",
+        "audit": "qa/receipts/page_p02-01.audit-pass",
+        "verdict": "qa/receipts/page_p02-01.verdict.json",
+        "verdict_tags": [
+          "orientation:wide"
+        ],
+        "prompt_sha": "a88b6cffce475934423d54bef465b2cc2349169bfab10fb032af83bb2c5c5b52"
+      }
+    },
+    "p03-01": {
+      "flow_id": "714bf7d8-d390-4e8e-9ab3-8099d9ee8c46",
+      "disk": "renders/p03-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p03-01.receipt.json",
+        "audit": "qa/receipts/page_p03-01.audit-pass",
+        "verdict": "qa/receipts/page_p03-01.verdict.json",
+        "verdict_tags": [
+          "orientation:wide"
+        ],
+        "prompt_sha": "e323d2183a8ac8b381e9a6a5969f6b4ae3227d437bfe1bddcc66f0659b881044"
+      }
+    },
+    "p03-03": {
+      "flow_id": "39f8c2b1-6a8c-44dd-9e6a-03f2f5f4c7f3",
+      "disk": "renders/p03-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p03-03.receipt.json",
+        "audit": "qa/receipts/page_p03-03.audit-pass",
+        "verdict": "qa/receipts/page_p03-03.verdict.json",
+        "verdict_tags": [
+          "orientation:wide"
+        ],
+        "prompt_sha": "8752299060628fa0bdc736178b3ab662c14852d23f315ae6b59c9d294a51d173"
+      }
+    },
+    "p03-04": {
+      "flow_id": "240ab8cf-08b7-42c9-b135-0ead3695e901",
+      "disk": "renders/p03-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p03-04.receipt.json",
+        "audit": "qa/receipts/page_p03-04.audit-pass",
+        "verdict": "qa/receipts/page_p03-04.verdict.json",
+        "verdict_tags": [
+          "orientation:wide"
+        ],
+        "prompt_sha": "1e2b6cbdc77f9f64f6bcee159609ad2d26e14e33e1ddca23b9c74e8ed0f68f51"
+      }
+    },
+    "p04-01": {
+      "flow_id": "b8213a5f-38bc-49f8-a748-d09e2cbd8671",
+      "disk": "renders/p04-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p04-01.receipt.json",
+        "audit": "qa/receipts/page_p04-01.audit-pass",
+        "verdict": "qa/receipts/page_p04-01.verdict.json",
+        "verdict_tags": [
+          "orientation:wide",
+          "minor:cartoon-photos-on-stand"
+        ],
+        "prompt_sha": "f6727e4e83694763e0a937db179bbfe056579bab87ae5d11384f2a36d3249ae4"
+      }
+    },
+    "p04-03": {
+      "flow_id": "1206b7d5-5a87-4240-ae61-eea86c81c74e",
+      "disk": "renders/p04-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p04-03.receipt.json",
+        "audit": "qa/receipts/page_p04-03.audit-pass",
+        "verdict": "qa/receipts/page_p04-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "8c13f691ee90c42ef995f8d0726bf4577b3a80e7768f9b10102ee0b2c1c97901"
+      }
+    },
+    "p06-01": {
+      "flow_id": "fcf2c637-e81a-496c-9a04-14cfeb612a75",
+      "disk": "renders/p06-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p06-01.receipt.json",
+        "audit": "qa/receipts/page_p06-01.audit-pass",
+        "verdict": "qa/receipts/page_p06-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "29cbca31a3eee34acabc4bd3d1154b91539fdf69426ec699b415a546676b9df4"
+      }
+    },
+    "p07-01": {
+      "flow_id": "7a8a82b6-afa7-46f0-95d9-392d3866e583",
+      "disk": "renders/p07-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p07-01.receipt.json",
+        "audit": "qa/receipts/page_p07-01.audit-pass",
+        "verdict": "qa/receipts/page_p07-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "72c7f6501734c27b4f9c3adf761bdc46c04dab3959504c3c96b9795b95943627"
+      }
+    },
+    "p07-02": {
+      "flow_id": "237c4c36-1729-427b-a70f-bafa6bbe98ca",
+      "disk": "renders/p07-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p07-02.receipt.json",
+        "audit": "qa/receipts/page_p07-02.audit-pass",
+        "verdict": "qa/receipts/page_p07-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "314b273e872cf03a14f5c9ce1bbf7a601b3ddc73f994e92c61382ccd509fccab"
+      }
+    },
+    "p07-04": {
+      "flow_id": "37499580-dfaa-4a76-a1eb-e15ca02bb82f",
+      "disk": "renders/p07-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p07-04.receipt.json",
+        "audit": "qa/receipts/page_p07-04.audit-pass",
+        "verdict": "qa/receipts/page_p07-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "9a111c7f07038f2bf2b913eefa962f67c6ae02d9b4b553ebdf96e3cdf74a89a1"
+      }
+    },
+    "p08-02": {
+      "flow_id": "0209de05-cd38-4ab9-bd09-71fc2926fcd3",
+      "disk": "renders/p08-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p08-02.receipt.json",
+        "audit": "qa/receipts/page_p08-02.audit-pass",
+        "verdict": "qa/receipts/page_p08-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "772232dd5e78336cb226a307458ed5eae6fcd5e68a4ac63b70bb89f49b72db3b"
+      }
+    },
+    "p08-04": {
+      "flow_id": "b75e0009-e15e-4fd3-99bc-af70b796eb63",
+      "disk": "renders/p08-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p08-04.receipt.json",
+        "audit": "qa/receipts/page_p08-04.audit-pass",
+        "verdict": "qa/receipts/page_p08-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "3b8e126e2773b4cbb9881f668383b2f01582dd75ef60fcbf155a69409f46e080"
+      }
+    },
+    "p08-05": {
+      "flow_id": "df8b9ef3-9c34-45ad-a460-cceb928bb433",
+      "disk": "renders/p08-05.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p08-05.receipt.json",
+        "audit": "qa/receipts/page_p08-05.audit-pass",
+        "verdict": "qa/receipts/page_p08-05.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "18eecfcda34ff5d6f694aa2db287b4ff7896b0aca5752a7a0d93ce6fae2f86aa"
+      }
+    },
+    "p09-02": {
+      "flow_id": "f7fe7e1c-bfdc-4e9d-96d5-d84d8d594bb3",
+      "disk": "renders/p09-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p09-02.receipt.json",
+        "audit": "qa/receipts/page_p09-02.audit-pass",
+        "verdict": "qa/receipts/page_p09-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "c8a7b76d084cb12c0733bf5012e5c563fb1ec0298250dd0eb085e12b36ff6ba8"
+      }
+    },
+    "p09-04": {
+      "flow_id": "4b9b1a9b-380f-485a-94e7-7c33118bb81b",
+      "disk": "renders/p09-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p09-04.receipt.json",
+        "audit": "qa/receipts/page_p09-04.audit-pass",
+        "verdict": "qa/receipts/page_p09-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "e7a0e6629642d99715839ce4029af83da20ded2c691b011039e45b554c6aea51"
+      }
+    },
+    "p10-02": {
+      "flow_id": "913b536e-d047-4b56-9d34-5bd6c63b214c",
+      "disk": "renders/p10-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-02.receipt.json",
+        "audit": "qa/receipts/page_p10-02.audit-pass",
+        "verdict": "qa/receipts/page_p10-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "8fd28cdebefe9e212d43ba33f85e78b0751ba3cac9be32391460b355f45a5ccb"
+      }
+    },
+    "p10-04": {
+      "flow_id": "e76762a4-21d8-46a6-aebc-913a32879c3c",
+      "disk": "renders/p10-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-04.receipt.json",
+        "audit": "qa/receipts/page_p10-04.audit-pass",
+        "verdict": "qa/receipts/page_p10-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "baef2a22f6815150302d90cbb47f5d9b2878c7897025418060bdb14fdee7de54"
+      }
+    },
+    "p10-06": {
+      "flow_id": "7ac64af3-0d37-456f-b4bd-e3ecb6ed17ff",
+      "disk": "renders/p10-06.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-06.receipt.json",
+        "audit": "qa/receipts/page_p10-06.audit-pass",
+        "verdict": "qa/receipts/page_p10-06.verdict.json",
+        "verdict_tags": [
+          "soft:backdrop_dark"
+        ],
+        "prompt_sha": "87b48805f43b0b3f261c2343aef7ade630b6cc9c691655e02e7502fb706beca6"
+      }
+    },
+    "p10-07": {
+      "flow_id": "04e4972e-d629-4e33-8b78-3a41d7f11f88",
+      "disk": "renders/p10-07.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-07.receipt.json",
+        "audit": "qa/receipts/page_p10-07.audit-pass",
+        "verdict": "qa/receipts/page_p10-07.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "9dd5e3218f58228cd0c80a8d13482199dae865bdea26279241f320739b1346e5"
+      }
+    },
+    "p12-01": {
+      "flow_id": "36397eb3-d242-44e7-ac61-7e3fc19c3cba",
+      "disk": "renders/p12-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p12-01.receipt.json",
+        "audit": "qa/receipts/page_p12-01.audit-pass",
+        "verdict": "qa/receipts/page_p12-01.verdict.json",
+        "verdict_tags": [
+          "tall-ish-wins"
+        ],
+        "prompt_sha": "3c18cf3059d18940d4becd3016ae4bee54836cfa362aa988cdacce9e29e370ae"
+      }
+    },
+    "p12-03": {
+      "flow_id": "6ad7bbc6-4a26-4dae-a21d-a7dc2e042ec2",
+      "disk": "renders/p12-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p12-03.receipt.json",
+        "audit": "qa/receipts/page_p12-03.audit-pass",
+        "verdict": "qa/receipts/page_p12-03.verdict.json",
+        "verdict_tags": [
+          "3x2-wins"
+        ],
+        "prompt_sha": "3228eb8881ed7ea2ad0e7fb7778aeaaa322a228102065966a750815ccf874997"
+      }
+    },
+    "p12-04": {
+      "flow_id": "94bbe6a3-8071-4400-b277-e8f72aa3fdc0",
+      "disk": "renders/p12-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p12-04.receipt.json",
+        "audit": "qa/receipts/page_p12-04.audit-pass",
+        "verdict": "qa/receipts/page_p12-04.verdict.json",
+        "verdict_tags": [
+          "wide-wins"
+        ],
+        "prompt_sha": "f5e832c8ec83d99ee2e70d2b48ea3fc95b2a46d5a74466af44c246c9d9a16267"
+      }
+    },
+    "p13-01": {
+      "flow_id": "5831d604-e854-4c74-b355-a9986553faf7",
+      "disk": "renders/p13-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-01.receipt.json",
+        "audit": "qa/receipts/page_p13-01.audit-pass",
+        "verdict": "qa/receipts/page_p13-01.verdict.json",
+        "verdict_tags": [
+          "wide-wins"
+        ],
+        "prompt_sha": "4304d7a943cbbebae9a8d816328e569c15719937ec4079018f3ad94cba75dd8e"
+      }
+    },
+    "p13-02": {
+      "flow_id": "1488057c-a5e0-4532-9290-4ff3bbfeeb59",
+      "disk": "renders/p13-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-02.receipt.json",
+        "audit": "qa/receipts/page_p13-02.audit-pass",
+        "verdict": "qa/receipts/page_p13-02.verdict.json",
+        "verdict_tags": [
+          "nyx-full-coverage-ok",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "0dcc11c06b80c9b5e76bec1534d33f7429ab3f9e4e45c6b06df2f5d2cd94e4a0"
+      }
+    },
+    "p13-04": {
+      "flow_id": "82dee4f0-1305-4128-8814-b5189fabea1b",
+      "disk": "renders/p13-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-04.receipt.json",
+        "audit": "qa/receipts/page_p13-04.audit-pass",
+        "verdict": "qa/receipts/page_p13-04.verdict.json",
+        "verdict_tags": [
+          "prone-nyx-covered",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "47a80693aa18f437055943e635be39d27d650dcc45a6de136f36d4230bb40a1c"
+      }
+    },
+    "p14-01": {
+      "flow_id": "1487711b-6086-45ad-a6fd-8711d9519bde",
+      "disk": "renders/p14-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-01.receipt.json",
+        "audit": "qa/receipts/page_p14-01.audit-pass",
+        "verdict": "qa/receipts/page_p14-01.verdict.json",
+        "verdict_tags": [
+          "wide-vista",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "3f5a51ea29b363f26d882c797c3015d7ab859645fb94ef322cd736694b50071a"
+      }
+    },
+    "p15-01": {
+      "flow_id": "9506cfd6-82cc-4320-bdaf-e1d8f747b4fd",
+      "disk": "renders/p15-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-01.receipt.json",
+        "audit": "qa/receipts/page_p15-01.audit-pass",
+        "verdict": "qa/receipts/page_p15-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "9a1eea85871a7dd3a93e736bf45b86873ba9925efee30cc071044b282e02c27f"
+      }
+    },
+    "p15-04": {
+      "flow_id": "97970b8f-281b-4a32-95e4-5057050091ec",
+      "disk": "renders/p15-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-04.receipt.json",
+        "audit": "qa/receipts/page_p15-04.audit-pass",
+        "verdict": "qa/receipts/page_p15-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "284c22cdec2881b39fce883b859d268852fdc85bc7c9d7185823e39999b6c9db"
+      }
+    },
+    "p15-05": {
+      "flow_id": "b2d841b1-df66-4516-9b5a-2e2b6dc4ec02",
+      "disk": "renders/p15-05.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-05.receipt.json",
+        "audit": "qa/receipts/page_p15-05.audit-pass",
+        "verdict": "qa/receipts/page_p15-05.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "fb5e662f5ed18abb083598f980b6dd91c12de0cf81e76104fe2e590487492028"
+      }
+    },
+    "p15-06": {
+      "flow_id": "7df6d914-c001-4af2-a0b8-93217b5e2df8",
+      "disk": "renders/p15-06.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-06.receipt.json",
+        "audit": "qa/receipts/page_p15-06.audit-pass",
+        "verdict": "qa/receipts/page_p15-06.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "e11571b3215403ca42865e19f8ff0a3adefb98849378e138405dfe5fcbc77476"
+      }
+    },
+    "p16-04": {
+      "flow_id": "7beac9e0-5134-431e-a8b3-22c4e2ee695f",
+      "disk": "renders/p16-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p16-04.receipt.json",
+        "audit": "qa/receipts/page_p16-04.audit-pass",
+        "verdict": "qa/receipts/page_p16-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "ea7f4312fd8115d777b79acdb4656128a4e07cce2a00f6032086f17cbfd3d37f"
+      }
+    },
+    "p19-01": {
+      "flow_id": "86c06dae-3734-4958-9f77-c4426424ed36",
+      "disk": "renders/p19-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-01.receipt.json",
+        "audit": "qa/receipts/page_p19-01.audit-pass",
+        "verdict": "qa/receipts/page_p19-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "a25e66ded8b44c21805f5ed19dc014db98742189e2b024781bea6c8702ae080c"
+      }
+    },
+    "p19-06": {
+      "flow_id": "411cb1a0-9ef5-46b3-a5c9-69f165200f5e",
+      "disk": "renders/p19-06.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-06.receipt.json",
+        "audit": "qa/receipts/page_p19-06.audit-pass",
+        "verdict": "qa/receipts/page_p19-06.verdict.json",
+        "verdict_tags": [
+          "orient-ultrawide"
+        ],
+        "prompt_sha": "9bbdd45cb3e7e7168b7ccec76e16505575c62f8d2072e4b24a4a2e0030d37de0"
+      }
+    },
+    "p20-02": {
+      "flow_id": "34cf4aed-1f68-4d50-b9fd-ba9acd8914bf",
+      "disk": "renders/p20-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p20-02.receipt.json",
+        "audit": "qa/receipts/page_p20-02.audit-pass",
+        "verdict": "qa/receipts/page_p20-02.verdict.json",
+        "verdict_tags": [
+          "orient-5x4"
+        ],
+        "prompt_sha": "a5288c7881d7bf6742036b58fcf303c5f7ee20b9dc2ee4802386575f84eb288a"
+      }
+    },
+    "p20-03": {
+      "flow_id": "c2e99baf-e40b-48a2-a6e3-2d298b37431c",
+      "disk": "renders/p20-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p20-03.receipt.json",
+        "audit": "qa/receipts/page_p20-03.audit-pass",
+        "verdict": "qa/receipts/page_p20-03.verdict.json",
+        "verdict_tags": [
+          "orient-5x4"
+        ],
+        "prompt_sha": "7b5a296b45b012879de86a917be2290925efe7cd3d41c08b741e58179c3557f4"
+      }
+    },
+    "p20-04": {
+      "flow_id": "bc1e7578-6de9-4381-8b20-9f3be6af586c",
+      "disk": "renders/p20-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p20-04.receipt.json",
+        "audit": "qa/receipts/page_p20-04.audit-pass",
+        "verdict": "qa/receipts/page_p20-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "4763e7779e2e7901b575872a8d4c6dc26dddfad60ea9c9b7fedc1fee3b6245e4"
+      }
+    },
+    "p21-02": {
+      "flow_id": "12b15652-3a2e-4e6e-b705-da0222168ae3",
+      "disk": "renders/p21-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p21-02.receipt.json",
+        "audit": "qa/receipts/page_p21-02.audit-pass",
+        "verdict": "qa/receipts/page_p21-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "656799713ea1d26a4777021b5affb18c5eec937d25066424fc9cb9da592122b3"
+      }
+    },
+    "p16-02": {
+      "flow_id": "72324502-64ff-4060-a2a0-9ee65c591638",
+      "disk": "renders/p16-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p16-02.receipt.json",
+        "audit": "qa/receipts/page_p16-02.audit-pass",
+        "verdict": "qa/receipts/page_p16-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "06793931f0ad82db3a91cb9c44b7ae93978a85802307a623687d77cb3981fded"
+      }
+    },
+    "p16-03": {
+      "flow_id": "03501f0c-dfef-4dd7-b7a7-af023e63bf60",
+      "disk": "renders/p16-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p16-03.receipt.json",
+        "audit": "qa/receipts/page_p16-03.audit-pass",
+        "verdict": "qa/receipts/page_p16-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "607d67263167b1e9a10357a50b0ae2787fdad96e5f7d8ed713b4a176ab8844f2"
+      }
+    },
+    "p16-05": {
+      "flow_id": "7f6cfce3-8506-45ea-b0fc-431e692e4054",
+      "disk": "renders/p16-05.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p16-05.receipt.json",
+        "audit": "qa/receipts/page_p16-05.audit-pass",
+        "verdict": "qa/receipts/page_p16-05.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "c039b029bc8e53642fc49cc9d80018b4d5a6e890ecc90435cd59eec9d008a9cb"
+      }
+    },
+    "p17-01": {
+      "flow_id": "dd4c0668-229b-4e7f-85f3-76032a6e7df4",
+      "disk": "renders/p17-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p17-01.receipt.json",
+        "audit": "qa/receipts/page_p17-01.audit-pass",
+        "verdict": "qa/receipts/page_p17-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "8453ddae6c77a3b11418fe986c826ce990a2a7c5b26ecd8166096f5ca7d2ac56"
+      }
+    },
+    "p18-02": {
+      "flow_id": "33e553ef-cd35-45a0-a6a0-e5309d6a9b0f",
+      "disk": "renders/p18-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p18-02.receipt.json",
+        "audit": "qa/receipts/page_p18-02.audit-pass",
+        "verdict": "qa/receipts/page_p18-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "d268e9ab833d3d3500d2056cdf306e23a967660e01b3474adb8989a2e18c0a4f"
+      }
+    },
+    "p18-03": {
+      "flow_id": "465bf92a-9d1a-4b13-abd3-140885c158ea",
+      "disk": "renders/p18-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p18-03.receipt.json",
+        "audit": "qa/receipts/page_p18-03.audit-pass",
+        "verdict": "qa/receipts/page_p18-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "40f573386e4d34e38710fae38aa07cfe366ab0a15bba325e1b32bb4ca82b9f4d"
+      }
+    },
+    "p19-02": {
+      "flow_id": "5682465c-b695-428a-b6a3-a994105ec5d6",
+      "disk": "renders/p19-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-02.receipt.json",
+        "audit": "qa/receipts/page_p19-02.audit-pass",
+        "verdict": "qa/receipts/page_p19-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "7cf56faa3f503a5bb9658cdecab6bf2aaac0226777ee4e1a354d153a5c52a531"
+      }
+    },
+    "p03-02": {
+      "flow_id": "164264d0-7c17-4b0b-ac2d-bf90ec47fcc8",
+      "disk": "renders/p03-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p03-02.receipt.json",
+        "audit": "qa/receipts/page_p03-02.audit-pass",
+        "verdict": "qa/receipts/page_p03-02.verdict.json",
+        "verdict_tags": [
+          "orientation:tall"
+        ],
+        "prompt_sha": "10449441f07c41a5e9bc138e1a308cd9f88afc5ad693a94bb1b570827ab3caed"
+      }
+    },
+    "p04-02": {
+      "flow_id": "a75036b1-5cbe-4d78-9b76-1304d058fe28",
+      "disk": "renders/p04-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p04-02.receipt.json",
+        "audit": "qa/receipts/page_p04-02.audit-pass",
+        "verdict": "qa/receipts/page_p04-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "7b0ad85f68f083bea4df90645c63d9ff35bf92acaaf47e62ecf86f26a02e3262"
+      }
+    },
+    "p08-01": {
+      "flow_id": "4b669205-918e-44e7-8d22-001fbec17ecf",
+      "disk": "renders/p08-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p08-01.receipt.json",
+        "audit": "qa/receipts/page_p08-01.audit-pass",
+        "verdict": "qa/receipts/page_p08-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "3f6bd7141e0f846b8ef462cc0b90953a87dcdf963b274134a549d7c88c257073"
+      }
+    },
+    "p10-01": {
+      "flow_id": "726c0937-d2e8-46b3-b2bf-36cf15ed7689",
+      "disk": "renders/p10-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-01.receipt.json",
+        "audit": "qa/receipts/page_p10-01.audit-pass",
+        "verdict": "qa/receipts/page_p10-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "dce0171d71c95cecdbb3bbe5eec4819607472c6fc836d7d2e4c1c4072ccf6747"
+      }
+    },
+    "p11-03": {
+      "flow_id": "8070da8b-113f-45e8-953d-5377229dd2b3",
+      "disk": "renders/p11-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p11-03.receipt.json",
+        "audit": "qa/receipts/page_p11-03.audit-pass",
+        "verdict": "qa/receipts/page_p11-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "58d17099baeac6601ddc1b6e6bed36ac3126f140adb455bb3225180b4fbb017e"
+      }
+    },
+    "p13-03": {
+      "flow_id": "c9e3f27a-5304-44f9-bd1d-988227ba9995",
+      "disk": "renders/p13-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-03.receipt.json",
+        "audit": "qa/receipts/page_p13-03.audit-pass",
+        "verdict": "qa/receipts/page_p13-03.verdict.json",
+        "verdict_tags": [
+          "close-up",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "bd078306554b9ec3de1eb84295f261a7bbe82434c5a5381d6e7b639b67cc0193"
+      }
+    },
+    "p14-03": {
+      "flow_id": "529dbdd9-23e1-4adc-8e48-8e59c7a89340",
+      "disk": "renders/p14-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-03.receipt.json",
+        "audit": "qa/receipts/page_p14-03.audit-pass",
+        "verdict": "qa/receipts/page_p14-03.verdict.json",
+        "verdict_tags": [
+          "ledge",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "1b2ae524e0af525137a82e9a914d64a9ba0b35721616a98b0fe60fb9dca256e6"
+      }
+    },
+    "p15-03": {
+      "flow_id": "d4b7aa0f-b922-4d4b-abb4-0eff0f989edc",
+      "disk": "renders/p15-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-03.receipt.json",
+        "audit": "qa/receipts/page_p15-03.audit-pass",
+        "verdict": "qa/receipts/page_p15-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "727954c7c1534436cc30737765a9ef62d451678f4e9b30ac07198adce71d410c"
+      }
+    },
+    "p16-01": {
+      "flow_id": "1f2a4a22-b60b-452d-9fda-5dd8310bd3fe",
+      "disk": "renders/p16-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p16-01.receipt.json",
+        "audit": "qa/receipts/page_p16-01.audit-pass",
+        "verdict": "qa/receipts/page_p16-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "60c83a9fbc9f2064f994186d40edb0fabb02eb982b0635f82909dfcdc42474d9"
+      }
+    },
+    "p21-01": {
+      "flow_id": "3a5e11aa-c1e4-45bd-ad08-534dd3e9c2f7",
+      "disk": "renders/p21-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p21-01.receipt.json",
+        "audit": "qa/receipts/page_p21-01.audit-pass",
+        "verdict": "qa/receipts/page_p21-01.verdict.json",
+        "verdict_tags": [
+          "orient-square"
+        ],
+        "prompt_sha": "e48647e06b56b032b2331fc8463f6ecef91ede9103de7337aa2b6405777a94cf"
+      }
+    },
+    "p02-03": {
+      "flow_id": "a375d81f",
+      "disk": "renders/p02-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-03.receipt.json",
+        "audit": "qa/receipts/page_p02-03.audit-pass",
+        "verdict": "qa/receipts/page_p02-03.verdict.json",
+        "verdict_tags": [
+          "orientation:tall"
+        ],
+        "prompt_sha": "653e46e95a506bd68b95cd08ca40e4c65117bfde4a9d7a430fd67dcc9dc129e5"
+      }
+    },
+    "p06-02": {
+      "flow_id": "452e08b3-5f76-4a20-b1eb-e834642b767d",
+      "disk": "renders/p06-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p06-02.receipt.json",
+        "audit": "qa/receipts/page_p06-02.audit-pass",
+        "verdict": "qa/receipts/page_p06-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "55f2f11e017816ee0b1d3584fca28f4e8d10c8adeb7ccd78276cd456cb29b5d5"
+      }
+    },
+    "p11-04": {
+      "flow_id": "52f5f55c-6e4d-4157-b29a-c13563d239cf",
+      "disk": "renders/p11-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p11-04.receipt.json",
+        "audit": "qa/receipts/page_p11-04.audit-pass",
+        "verdict": "qa/receipts/page_p11-04.verdict.json",
+        "verdict_tags": [
+          "tall-wins"
+        ],
+        "prompt_sha": "793860cfb0f195f9620771ca53c276034765826015f517edcba35da6340a2655"
+      }
+    },
+    "p14-04": {
+      "flow_id": "1ed9a803-00b6-4eaf-8e15-3e7cb703ee16",
+      "disk": "renders/p14-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-04.receipt.json",
+        "audit": "qa/receipts/page_p14-04.audit-pass",
+        "verdict": "qa/receipts/page_p14-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "7e35cc87d33ab786d85efc2c34728e89815e116f53ec37bad53c9ecf8bdf3103"
+      }
+    },
+    "p19-03": {
+      "flow_id": "4324f175-88f4-42c2-af29-0b6c813b76bb",
+      "disk": "renders/p19-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-03.receipt.json",
+        "audit": "qa/receipts/page_p19-03.audit-pass",
+        "verdict": "qa/receipts/page_p19-03.verdict.json",
+        "verdict_tags": [
+          "orient-tall"
+        ],
+        "prompt_sha": "7fb6e06995627d9c6aa24b659eee0337825866d1873e9e61bfa5329d47e0cbf5"
+      }
+    },
+    "p01-01": {
+      "flow_id": "726285d5-f0de-4c77-9da2-0e5e15e965bf",
+      "disk": "renders/p01-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p01-01.receipt.json",
+        "audit": "qa/receipts/page_p01-01.audit-pass",
+        "verdict": "qa/receipts/page_p01-01.verdict.json",
+        "verdict_tags": [
+          "orientation:tall"
+        ],
+        "prompt_sha": "1318438a7ceb48eaf11c258239bb8f0c33a69ff2a0ddf206a5789b26a5bb231a"
+      }
+    },
+    "p02-04": {
+      "flow_id": "95b17b7e-260a-4058-99dc-cae073adf69b",
+      "disk": "renders/p02-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-04.receipt.json",
+        "audit": "qa/receipts/page_p02-04.audit-pass",
+        "verdict": "qa/receipts/page_p02-04.verdict.json",
+        "verdict_tags": [
+          "orientation:tall"
+        ],
+        "prompt_sha": "3458d6b3d7f2afd4e54067fe5761a2972998e296027690d4cfc64c2ba1b9fd3f"
+      }
+    },
+    "p04-04": {
+      "flow_id": "9a68bbb1-a997-41ab-be69-a1009d1bbcc6",
+      "disk": "renders/p04-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p04-04.receipt.json",
+        "audit": "qa/receipts/page_p04-04.audit-pass",
+        "verdict": "qa/receipts/page_p04-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "9bd404fce15d0d0693114ff0f27ed3b7e34addd3a6e1f9c9f6508948a1a63cd1"
+      }
+    },
+    "p06-03": {
+      "flow_id": "6a1d0cf1-2fd8-4d48-886a-7754efdc56ff",
+      "disk": "renders/p06-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p06-03.receipt.json",
+        "audit": "qa/receipts/page_p06-03.audit-pass",
+        "verdict": "qa/receipts/page_p06-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "5d60dba9065bf951ea867d52b96e2f2758efe9dcad29d982837866ff8e1b6e01"
+      }
+    },
+    "p07-03": {
+      "flow_id": "2a2dc32c-e537-4c33-a346-d20e7e3abb71",
+      "disk": "renders/p07-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p07-03.receipt.json",
+        "audit": "qa/receipts/page_p07-03.audit-pass",
+        "verdict": "qa/receipts/page_p07-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "a516e1bc2a6cbaf6eb3390fc93a57934becc460ed3605cbe04949ffb45737278"
+      }
+    },
+    "p08-03": {
+      "flow_id": "e496dfb7-1a52-41b4-b0df-b933e6d0afa5",
+      "disk": "renders/p08-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p08-03.receipt.json",
+        "audit": "qa/receipts/page_p08-03.audit-pass",
+        "verdict": "qa/receipts/page_p08-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "dd86db2dd10c7c142d4c7f6b2a16e9091c13f0fdadb2e022febfe604f3af1ef1"
+      }
+    },
+    "p09-03": {
+      "flow_id": "303e9c4e-4d0b-4ab2-b9ad-6084c1b670bb",
+      "disk": "renders/p09-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p09-03.receipt.json",
+        "audit": "qa/receipts/page_p09-03.audit-pass",
+        "verdict": "qa/receipts/page_p09-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "82c0f3d667326a577a83675b08fbd811fac3a2d51ffc9977a6629278350a1d0c"
+      }
+    },
+    "p11-01": {
+      "flow_id": "67769702-fe9d-4dde-8e30-1b3318888f77",
+      "disk": "renders/p11-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p11-01.receipt.json",
+        "audit": "qa/receipts/page_p11-01.audit-pass",
+        "verdict": "qa/receipts/page_p11-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "de25a96b262306bbd508a11b20792a51703313a204eb31a9b584ee4ed6ce3ca9"
+      }
+    },
+    "p19-04": {
+      "flow_id": "3cda8982-07b0-4b66-bba9-efd2d91f14dd",
+      "disk": "renders/p19-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-04.receipt.json",
+        "audit": "qa/receipts/page_p19-04.audit-pass",
+        "verdict": "qa/receipts/page_p19-04.verdict.json",
+        "verdict_tags": [
+          "orient-tall"
+        ],
+        "prompt_sha": "a9ecde98c02468a1596d89f00ab6d6b77eb1ad5c4ab989e096fde280fa9de0a8"
+      }
+    },
+    "p05-01": {
+      "flow_id": "c4239670-b417-4f26-b3bb-fc3ec2fccdb4",
+      "disk": "renders/p05-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p05-01.receipt.json",
+        "audit": "qa/receipts/page_p05-01.audit-pass",
+        "verdict": "qa/receipts/page_p05-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "d6db2bc7251a83ba283e9bd21384ee2f2e2e057e62ad28260dfe0b1a75f564ee"
+      }
+    },
+    "p06-04": {
+      "flow_id": "b12ea278-7f8c-42d4-b35b-815559c91695",
+      "disk": "renders/p06-04.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p06-04.receipt.json",
+        "audit": "qa/receipts/page_p06-04.audit-pass",
+        "verdict": "qa/receipts/page_p06-04.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "51ddcd9a2f7bbf6aeb3942948517c58176192319224c77139ac1d124613dc99b"
+      }
+    },
+    "p10-05": {
+      "flow_id": "46f1b622-22f3-4b10-b509-c9ddc0e9642c",
+      "disk": "renders/p10-05.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-05.receipt.json",
+        "audit": "qa/receipts/page_p10-05.audit-pass",
+        "verdict": "qa/receipts/page_p10-05.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "153306263c01e553fa76f39734ba511044b02a8a3ae3077c531f7b14e9193e98"
+      }
+    },
+    "p11-02": {
+      "flow_id": "c69111d4-fd3e-46a7-866b-eb84cbe931c7",
+      "disk": "renders/p11-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p11-02.receipt.json",
+        "audit": "qa/receipts/page_p11-02.audit-pass",
+        "verdict": "qa/receipts/page_p11-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "a36c282e65473a0501370f3c13266fb6aa3b2d6063a47890e4a367742a4f5e7c"
+      }
+    },
+    "p12-02": {
+      "flow_id": "f6d2049f-e0d2-4f3a-a081-184e753948a0",
+      "disk": "renders/p12-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p12-02.receipt.json",
+        "audit": "qa/receipts/page_p12-02.audit-pass",
+        "verdict": "qa/receipts/page_p12-02.verdict.json",
+        "verdict_tags": [
+          "wide-wins",
+          "three-warriors-confirmed"
+        ],
+        "prompt_sha": "3a912ab4de73e5e1647259dbb3cf7d07949dbf8ea06dc0e61bba818b17d9a25a"
+      }
+    },
+    "p14-02": {
+      "flow_id": "51b2aa50-5dfb-4c8d-b7cb-a1d8c0eb51f3",
+      "disk": "renders/p14-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-02.receipt.json",
+        "audit": "qa/receipts/page_p14-02.audit-pass",
+        "verdict": "qa/receipts/page_p14-02.verdict.json",
+        "verdict_tags": [
+          "hud-blank",
+          "nyx-t0b-fullcoverage-checked"
+        ],
+        "prompt_sha": "0dc80c9dfd8ae7ed5a26e6f36a1f1ea509a390e40b3e891a05de24655d434638"
+      }
+    },
+    "p15-02": {
+      "flow_id": "3e9fba71-f570-4de3-ae12-7942a9af0136",
+      "disk": "renders/p15-02.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-02.receipt.json",
+        "audit": "qa/receipts/page_p15-02.audit-pass",
+        "verdict": "qa/receipts/page_p15-02.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "1c7da52fddbb820609ad99d0102abcdffb7574971bc5a6e89b472291f9a11407"
+      }
+    },
+    "p19-05": {
+      "flow_id": "19c8fcbd-da58-4db4-ae1f-1e895cfd481e",
+      "disk": "renders/p19-05.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-05.receipt.json",
+        "audit": "qa/receipts/page_p19-05.audit-pass",
+        "verdict": "qa/receipts/page_p19-05.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "12fda2f8bff869982d5386fc281a215740fc5a3c30fa83bb210e047b2baeb15c"
+      }
+    },
+    "p09-01": {
+      "flow_id": "959594ad-2f25-4b73-948a-287bf9c2a59b",
+      "disk": "renders/p09-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p09-01.receipt.json",
+        "audit": "qa/receipts/page_p09-01.audit-pass",
+        "verdict": "qa/receipts/page_p09-01.verdict.json",
+        "verdict_tags": [
+          "hud-abstract-icons-no-text"
+        ],
+        "prompt_sha": "f48b84985baf7ff85292bf7ebdad3ea23ef99ad95e9396128f850ee2fe8e0b44"
+      }
+    },
+    "p10-03": {
+      "flow_id": "447a7042-1c92-4f12-9891-ad42e69a9ae7",
+      "disk": "renders/p10-03.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-03.receipt.json",
+        "audit": "qa/receipts/page_p10-03.audit-pass",
+        "verdict": "qa/receipts/page_p10-03.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "d1d00e99febc860b399e5efc35ec67ee7e83b72c0fe66d1fb902e9e86609895d"
+      }
+    },
+    "p20-01": {
+      "flow_id": "d509da63-c5e9-4ecf-90bb-e4cbe788c72f",
+      "disk": "renders/p20-01.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p20-01.receipt.json",
+        "audit": "qa/receipts/page_p20-01.audit-pass",
+        "verdict": "qa/receipts/page_p20-01.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "5a2447c0d93ceff26fb57a86946e5a4c0e33b7d1f154e6b58c7afe927ef83893"
+      }
+    },
+    "p02-02b": {
+      "flow_id": "fced92dc-4819-435b-a8b7-b788c64d3f9c",
+      "disk": "renders/p02-02b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-02b.receipt.json",
+        "audit": "qa/receipts/page_p02-02b.audit-pass",
+        "verdict": "qa/receipts/page_p02-02b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "8a13b1abb1d51d1b29dd2b3f3d99375222d788d4a5312634d71e213f7cf0b35f"
+      }
+    },
+    "p02-03b": {
+      "flow_id": "4c4ff3f4-8574-4824-abb8-5ac512b742b0",
+      "disk": "renders/p02-03b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p02-03b.receipt.json",
+        "audit": "qa/receipts/page_p02-03b.audit-pass",
+        "verdict": "qa/receipts/page_p02-03b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "640232bc3045882c578200639a309e51e49d30e02da08073bb6ce9c8c7b7ff0f"
+      }
+    },
+    "p10-06b": {
+      "flow_id": "614d3de8-13ba-4354-84b4-2de78c239012",
+      "disk": "renders/p10-06b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p10-06b.receipt.json",
+        "audit": "qa/receipts/page_p10-06b.audit-pass",
+        "verdict": "qa/receipts/page_p10-06b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "65cbcf027eb17052f3739c8b204687a16008a86ff1b3a83a979a1029103654ed"
+      }
+    },
+    "p13-03b": {
+      "flow_id": "353c9bbe-05aa-4c67-9409-81ede7a8f78c",
+      "disk": "renders/p13-03b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-03b.receipt.json",
+        "audit": "qa/receipts/page_p13-03b.audit-pass",
+        "verdict": "qa/receipts/page_p13-03b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "1f9c365d79d82a1dc7dc16e1bb6eb4f95bdb6b1f38a3da48c2a1b44247ad8f52"
+      }
+    },
+    "p13-04b": {
+      "flow_id": "42276930-4c6f-4ffd-b935-7871f1bdbacf",
+      "disk": "renders/p13-04b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-04b.receipt.json",
+        "audit": "qa/receipts/page_p13-04b.audit-pass",
+        "verdict": "qa/receipts/page_p13-04b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "b9af0548707e32d19900a3f3600c89cd78d0deb4c9f4b8818bbfa9955b63020d"
+      }
+    },
+    "p13-04c": {
+      "flow_id": "58ae9341-4e6d-48f5-a9e4-99a1d5dee112",
+      "disk": "renders/p13-04c.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-04c.receipt.json",
+        "audit": "qa/receipts/page_p13-04c.audit-pass",
+        "verdict": "qa/receipts/page_p13-04c.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "e3e4ab7059e0e55c18e21354869cfad3a63e06910d2f3a906f6feac95a1373d1"
+      }
+    },
+    "p13-04d": {
+      "flow_id": "0239bf5b-773a-4d7f-b504-ec75e506653e",
+      "disk": "renders/p13-04d.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p13-04d.receipt.json",
+        "audit": "qa/receipts/page_p13-04d.audit-pass",
+        "verdict": "qa/receipts/page_p13-04d.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "66345889d49d4e06c9c110905f3e3007fef483b7b31921c525e515f49494417c"
+      }
+    },
+    "p14-02b": {
+      "flow_id": "c15ce7f4-91bc-441b-bc78-1a757848d397",
+      "disk": "renders/p14-02b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-02b.receipt.json",
+        "audit": "qa/receipts/page_p14-02b.audit-pass",
+        "verdict": "qa/receipts/page_p14-02b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "f106625273987da9d36a4dc13cee051b9759be91e9eb2b13b280a29ab978bef1"
+      }
+    },
+    "p14-03b": {
+      "flow_id": "0198f5be-c53a-4d11-98f5-5498786a6f29",
+      "disk": "renders/p14-03b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p14-03b.receipt.json",
+        "audit": "qa/receipts/page_p14-03b.audit-pass",
+        "verdict": "qa/receipts/page_p14-03b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "87bc1574c065626233f63926a82cb46b3d53902c9802fc92d862495719596a36"
+      }
+    },
+    "p15-03b": {
+      "flow_id": "400117ad-a002-4fa8-9b99-78bc51bafd92",
+      "disk": "renders/p15-03b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-03b.receipt.json",
+        "audit": "qa/receipts/page_p15-03b.audit-pass",
+        "verdict": "qa/receipts/page_p15-03b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "74570085438a6fdb987316ed9dd2bbb9c2306f03e2d501b79520ee9a38aaf7ef"
+      }
+    },
+    "p15-06b": {
+      "flow_id": "7ae1cae4-f0f1-415c-8f75-40e88f44fba3",
+      "disk": "renders/p15-06b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p15-06b.receipt.json",
+        "audit": "qa/receipts/page_p15-06b.audit-pass",
+        "verdict": "qa/receipts/page_p15-06b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "fcd8d96d2dde967e0a196ef39f93d013a91bde372d853d431962155c1d50d320"
+      }
+    },
+    "p17-01b": {
+      "flow_id": "0442ea5a-108d-404a-a1c3-1b24dd1fd348",
+      "disk": "renders/p17-01b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p17-01b.receipt.json",
+        "audit": "qa/receipts/page_p17-01b.audit-pass",
+        "verdict": "qa/receipts/page_p17-01b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "cf3dbb719854c34de53f91ab0215697595305b6fca6a21149c95f43bb7c1e4f1"
+      }
+    },
+    "p17-01c": {
+      "flow_id": "b3996408-1148-4bf4-ba23-d790d2ed51c8",
+      "disk": "renders/p17-01c.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p17-01c.receipt.json",
+        "audit": "qa/receipts/page_p17-01c.audit-pass",
+        "verdict": "qa/receipts/page_p17-01c.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "80e1f9521774ac9ca49d9b556ac2cffdc36f7c13be9e8183bec2ef3561fdd746"
+      }
+    },
+    "p18-01b": {
+      "flow_id": "1b9a81c2-755d-4693-b864-0708a3053df5",
+      "disk": "renders/p18-01b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p18-01b.receipt.json",
+        "audit": "qa/receipts/page_p18-01b.audit-pass",
+        "verdict": "qa/receipts/page_p18-01b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "1d947ad3cc2b67226e007231f6046f6b652a9a82ae9c9136ae76832d9ab8b4f5"
+      }
+    },
+    "p18-03b": {
+      "flow_id": "886a6758-16db-48a5-a6be-ead04f093b0f",
+      "disk": "renders/p18-03b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p18-03b.receipt.json",
+        "audit": "qa/receipts/page_p18-03b.audit-pass",
+        "verdict": "qa/receipts/page_p18-03b.verdict.json",
+        "verdict_tags": [],
+        "prompt_sha": "408ebfc9e9834d411621f1265cde0c4c1ed8ab941d29171ae38094feef27f4ed"
+      }
+    },
+    "p19-06b": {
+      "flow_id": "5f614ae5-bdc9-4557-8e5c-96eef273d1ff",
+      "disk": "renders/p19-06b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-06b.receipt.json",
+        "audit": "qa/receipts/page_p19-06b.audit-pass",
+        "verdict": "qa/receipts/page_p19-06b.verdict.json",
+        "verdict_tags": [
+          "closeup",
+          "tess"
+        ],
+        "prompt_sha": "f02c5da447cbdd6d418a0668d2276dc65859fec3cd5f189bc0e42082dce414ba"
+      }
+    },
+    "p19-06c": {
+      "flow_id": "17bfc425-f58f-4103-8103-4dfbdcaff74f",
+      "disk": "renders/p19-06c.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p19-06c.receipt.json",
+        "audit": "qa/receipts/page_p19-06c.audit-pass",
+        "verdict": "qa/receipts/page_p19-06c.verdict.json",
+        "verdict_tags": [
+          "closeup",
+          "nyx"
+        ],
+        "prompt_sha": "e6fbf64c40558d70c137a6217c981a10de544ea29ad21cc70643a8b5b5091497"
+      }
+    },
+    "p20-04b": {
+      "flow_id": "20378859-a045-4e40-9b3b-f48b67010e0e",
+      "disk": "renders/p20-04b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p20-04b.receipt.json",
+        "audit": "qa/receipts/page_p20-04b.audit-pass",
+        "verdict": "qa/receipts/page_p20-04b.verdict.json",
+        "verdict_tags": [
+          "closeup",
+          "tess",
+          "note:tee torn vs parent clean (all takes)"
+        ],
+        "prompt_sha": "80c80bd9553df1ee66bbbf55ea2b4f92252dad25c82423e40f8916252c861c45"
+      }
+    },
+    "p21-02b": {
+      "flow_id": "c3e88076-072b-4438-9734-2d0006665b45",
+      "disk": "renders/p21-02b.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p21-02b.receipt.json",
+        "audit": "qa/receipts/page_p21-02b.audit-pass",
+        "verdict": "qa/receipts/page_p21-02b.verdict.json",
+        "verdict_tags": [
+          "closeup",
+          "nyx",
+          "note:hair warm-blonde in sunlight"
+        ],
+        "prompt_sha": "7d29493f6226adcb9d30d2c59f6df6a774f0fac763b44b855c81e2709f9f7d04"
+      }
+    },
+    "p21-02c": {
+      "flow_id": "6dbc0116-490b-4ecd-a394-4e1a0c312723",
+      "disk": "renders/p21-02c.jpg",
+      "chain": {
+        "receipt": "qa/receipts/page_p21-02c.receipt.json",
+        "audit": "qa/receipts/page_p21-02c.audit-pass",
+        "verdict": "qa/receipts/page_p21-02c.verdict.json",
+        "verdict_tags": [
+          "closeup",
+          "tess"
+        ],
+        "prompt_sha": "a43b42af8eaf3950bcd433c4263b2845f69811be6167294c52f4970919e09c23"
+      }
+    }
+  },
+  "pending": []
+}

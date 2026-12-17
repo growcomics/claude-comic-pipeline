@@ -1,0 +1,39 @@
+{
+  "job": "scene:apartment:medium",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "ef8fb885",
+  "winner_file": "_flow/scene__apartment__medium/ef8fb885.jpg",
+  "ranked": [
+    {
+      "flow_id": "ef8fb885",
+      "file": "_flow/scene__apartment__medium/ef8fb885.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Same room: red couch, table with console controller, TV on stand, bookshelf with frame, one mannequin beside couch."
+    },
+    {
+      "flow_id": "a3e996be",
+      "file": "_flow/scene__apartment__medium/a3e996be.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin in front of window, TV edge-on."
+    },
+    {
+      "flow_id": "4e98951a",
+      "file": "_flow/scene__apartment__medium/4e98951a.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; TV seen from back, mannequin behind couch."
+    },
+    {
+      "flow_id": "86ea68fc",
+      "file": "_flow/scene__apartment__medium/86ea68fc.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "Passes; mannequin by lamp/bookshelf."
+    }
+  ],
+  "tags": [],
+  "notes_main": ""
+}

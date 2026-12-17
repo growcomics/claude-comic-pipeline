@@ -1,0 +1,41 @@
+{
+ "job": "sheet:game-setup-prop",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "1361124a",
+ "winner_file": "_flow/sheet__game-setup-prop/1361124a.jpg",
+ "ranked": [
+  {
+   "flow_id": "1361124a",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Cleanest: grey console with cartridge slot, wired controller, crushed can, TV on low stand, table in front; only blurry unreadable console marking",
+   "file": "_flow/sheet__game-setup-prop/1361124a.jpg"
+  },
+  {
+   "flow_id": "82d8278d",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; extra props (chips bag, multiple cans, photos); console marking blurry",
+   "file": "_flow/sheet__game-setup-prop/82d8278d.jpg"
+  },
+  {
+   "flow_id": "135a17a7",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; console has small embossed logo-like marking (blurry), chips bag extra",
+   "file": "_flow/sheet__game-setup-prop/135a17a7.jpg"
+  },
+  {
+   "flow_id": "a6521025",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Passes; console looks PlayStation-like, cluttered shelf, tiny marks, TV shown from back",
+   "file": "_flow/sheet__game-setup-prop/a6521025.jpg"
+  }
+ ],
+ "tags": [
+  "soft:console-brand-lookalike"
+ ],
+ "notes_main": "All pass; no legible text. Minor console marking blur in all."
+}

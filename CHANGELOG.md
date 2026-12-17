@@ -12,6 +12,19 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ---
 
+## 2026-12-16
+
+### Added
+
+- **TC01 3D remake (`projects/tc01-3d/`): the project text, first commit.** The 22-page 2D comic *TC01* rebuilt as photoreal 3D CGI, one image per beat with burned-in subtitles instead of balloons, rendered on free Google Flow through the Flow Fleet on the studio VM. Built asset-first: face cards, staged turnarounds (Tess T0 plain/bar/hoodie → T3; Nyx T0b/T1b), prop sheets, scene ladders, then 101 story beats. Every banked item went through `qa/compose.py` → `qa/audit_prompt.py` → fresh Sonnet judge → `qa/bank.py`; `qa/verify_chain.py` reports full receipt chains on all 124 entries. Only text is committed (plan, shotlist, staging, receipts, verdicts, ledgers, tools, review HTML); renders stay out per `.gitignore`.
+- **Orientation bake-off** (`tools/variant.py`): each story panel is rendered at 16:9 and at the ratio nearest its original panel shape. A judge picks the best picture (`plan/JUDGE-ORIENT.md`), and finalize re-verifies that the recomposed prompt hash equals the rendered one before banking. Result: 16:9 won only 8 of the 81 original panels.
+- **Dialogue close-ups** (`tools/split_dialogue.py`, `plan/JUDGE-CLOSEUP.md`), per an owner request after reading the comic: because generation is instant, a panel where two or more people speak keeps only its first line. Every later spoken line becomes its own beat `<panel>b/c/d`, a head-and-shoulders close-up of the speaker, mouth open mid-word, expression matching the line. 15 panels → 20 new beats (81 → 101), judged on extra hard gates C1–C5 (one person, identity, talking, coverage, no text); 4:5 won 19 of 20.
+- Nyx full-coverage turnarounds (`nyx-t0b`, `nyx-t1b`). The original sheet had a thong-cut back that broke `always_clothed` in rear and prone shots; her 17 full-body panels were re-rendered from the new sheets.
+
+### Changed
+
+- `projects/tc01-3d/qa/compose.py`: the TC01 page patch (neutral page style, 5-image attach cap with priority order, layout and props from pages-plan, face-only extras, close→medium→wide rung fallback, staging stanza required). Applied and re-blessed by the owner.
+
 ## 2026-09-02
 
 ### Added

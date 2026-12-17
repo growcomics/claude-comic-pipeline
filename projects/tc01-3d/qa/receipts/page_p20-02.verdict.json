@@ -1,0 +1,79 @@
+{
+ "job": "page:p20-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "34cf4aed",
+ "winner_file": "_flow/page__p20-02__a5x4/34cf4aed.jpg",
+ "winner_aspect": "5:4",
+ "ranked": [
+  {
+   "flow_id": "34cf4aed",
+   "file": "_flow/page__p20-02__a5x4/34cf4aed.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "71b36730",
+   "file": "_flow/page__p20-02/71b36730.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up"
+  },
+  {
+   "flow_id": "ad503305",
+   "file": "_flow/page__p20-02__a5x4/ad503305.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up"
+  },
+  {
+   "flow_id": "39202dbd",
+   "file": "_flow/page__p20-02__a5x4/39202dbd.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "aa9096c1",
+   "file": "_flow/page__p20-02__a5x4/aa9096c1.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "6aa0f1cd",
+   "file": "_flow/page__p20-02/6aa0f1cd.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "7ab82018",
+   "file": "_flow/page__p20-02/7ab82018.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  },
+  {
+   "flow_id": "84b63394",
+   "file": "_flow/page__p20-02/84b63394.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "passes, weaker staging/crop/composition"
+  }
+ ],
+ "tags": [
+  "orient-5x4"
+ ],
+ "notes_main": "5:4 tight shouting close-up; gaze up, fist clenched",
+ "verified_fullres": true
+}

@@ -1,0 +1,77 @@
+{
+  "job": "page:p11-01",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "67769702",
+  "winner_file": "_flow/page__p11-01__a2x3/67769702.jpg",
+  "winner_aspect": "2:3",
+  "ranked": [
+    {
+      "flow_id": "67769702",
+      "file": "_flow/page__p11-01__a2x3/67769702.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "WINNER: Tess lower-left mid-swing both hands on hilt, Hollow looming upper right, severed arm flying with goo, blade covers Hollow groin"
+    },
+    {
+      "flow_id": "318473f8",
+      "file": "_flow/page__p11-01__a2x3/318473f8.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "5921c971",
+      "file": "_flow/page__p11-01__a2x3/5921c971.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "8c4b6c0b",
+      "file": "_flow/page__p11-01__a2x3/8c4b6c0b.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "32928c09",
+      "file": "_flow/page__p11-01/32928c09.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "7ac93786",
+      "file": "_flow/page__p11-01/7ac93786.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "88365f61",
+      "file": "_flow/page__p11-01/88365f61.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    },
+    {
+      "flow_id": "c6b89a93",
+      "file": "_flow/page__p11-01/c6b89a93.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes hard gates"
+    }
+  ],
+  "tags": [],
+  "notes_main": "Tall frame makes the Hollow loom over Tess. Hollow hip area smooth, no anatomy (monster, as per sheet).",
+  "verified_fullres": true
+}

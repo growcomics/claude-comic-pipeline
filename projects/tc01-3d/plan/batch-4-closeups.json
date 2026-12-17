@@ -1,0 +1,956 @@
+[
+ {
+  "panel_id": "p02-02b",
+  "shot": {
+   "panel_id": "p02-02b",
+   "characters": [
+    "regular"
+   ],
+   "location": "rustys-int",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of the bar regular speaking: mouth open mid-word, lips and jaw caught in natural speech; impressed whistle-grin, eyebrows raised, eyes on the TV just off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p02-02"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Regular",
+     "text": "Damn! She looks like a million bucks!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p02-02"
+  },
+  "plan": {
+   "id": "p02-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {},
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "regular": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "impressed whistle-grin, eyebrows raised, eyes on the TV just off frame"
+   },
+   "spatial_rules": [
+    "Only the bar regular in frame; nobody else visible"
+   ],
+   "lighting": "warm amber bar pendants over the counter, cool flickering TV glow from the left, dark night windows"
+  }
+ },
+ {
+  "panel_id": "p02-03b",
+  "shot": {
+   "panel_id": "p02-03b",
+   "characters": [
+    "tess"
+   ],
+   "location": "rustys-int",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; wistful half-smile turning brisk, eyes sliding away from the TV. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee, green waist apron, jeans",
+   "continuity_refs": [
+    "p02-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "That was a long time ago, Hank... Last call, guys!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p02-03"
+  },
+  "plan": {
+   "id": "p02-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_bar"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "wistful half-smile turning brisk, eyes sliding away from the TV"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "warm amber bar pendants and back-bar glow, soft shadows, night"
+  }
+ },
+ {
+  "panel_id": "p10-06b",
+  "shot": {
+   "panel_id": "p10-06b",
+   "characters": [
+    "tess"
+   ],
+   "location": null,
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; jaw set, eyes narrowed in decision, green menu glow on her face. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee torn at the shoulder, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p10-06"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Fine. If MIGHT makes you stronger, then everything goes into MIGHT!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "MIGHT 1 \u2192 5"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p10-06"
+  },
+  "plan": {
+   "id": "p10-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t0_plain"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "jaw set, eyes narrowed in decision, green menu glow on her face"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "green interface glow, soft cool fill"
+  }
+ },
+ {
+  "panel_id": "p13-03b",
+  "shot": {
+   "panel_id": "p13-03b",
+   "characters": [
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; wide-eyed and startled, whispering hoarsely, still catching her breath. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p13-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Tess... Tess Rourke. Where did YOU come from?!?"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p13-03"
+  },
+  "plan": {
+   "id": "p13-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "wide-eyed and startled, whispering hoarsely, still catching her breath"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "daylight, soft"
+  }
+ },
+ {
+  "panel_id": "p13-04b",
+  "shot": {
+   "panel_id": "p13-04b",
+   "characters": [
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; delighted disbelief, laughing as she talks. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p13-04"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "No way! I was tending bar when it got me!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p13-04"
+  },
+  "plan": {
+   "id": "p13-04b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "delighted disbelief, laughing as she talks"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "sunlit plateau, clear daylight"
+  }
+ },
+ {
+  "panel_id": "p13-04c",
+  "shot": {
+   "panel_id": "p13-04c",
+   "characters": [
+    "nyx"
+   ],
+   "location": "plateau",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; teasing grin, one eyebrow cocked, playful. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p13-04"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Ha! Well Tess, that makes us practically sisters! Except I'm the pretty one."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p13-04"
+  },
+  "plan": {
+   "id": "p13-04c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "teasing grin, one eyebrow cocked, playful"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "sunlit plateau, clear daylight"
+  }
+ },
+ {
+  "panel_id": "p13-04d",
+  "shot": {
+   "panel_id": "p13-04d",
+   "characters": [
+    "tess"
+   ],
+   "location": "plateau",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; mock-indignant, mouth open in protest but fighting a smile. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p13-04"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Hey!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p13-04"
+  },
+  "plan": {
+   "id": "p13-04d",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "mock-indignant, mouth open in protest but fighting a smile"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "sunlit plateau, clear daylight"
+  }
+ },
+ {
+  "panel_id": "p14-02b",
+  "shot": {
+   "panel_id": "p14-02b",
+   "characters": [
+    "tess"
+   ],
+   "location": "lair",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; eager reckless grin, eyes bright with the idea. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p14-02"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "See? Bonus XP! The game WANTS us to do it!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p14-02"
+  },
+  "plan": {
+   "id": "p14-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "eager reckless grin, eyes bright with the idea"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "pink burst backlight with canyon daylight"
+  }
+ },
+ {
+  "panel_id": "p14-03b",
+  "shot": {
+   "panel_id": "p14-03b",
+   "characters": [
+    "tess"
+   ],
+   "location": "lair",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; focused confident smirk, whispering, eyes on the ledge ahead. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee tight and torn at sleeves, jeans, belt, sneakers",
+   "continuity_refs": [
+    "p14-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Deal. Just watch your step..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p14-03"
+  },
+  "plan": {
+   "id": "p14-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t1"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "focused confident smirk, whispering, eyes on the ledge ahead"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "canyon daylight, red rock bounce light"
+  }
+ },
+ {
+  "panel_id": "p15-03b",
+  "shot": {
+   "panel_id": "p15-03b",
+   "characters": [
+    "nyx"
+   ],
+   "location": "lair",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; terrified, screaming upward, eyes locked on Tess above frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "nyx: leotard, thigh-high boots",
+   "continuity_refs": [
+    "p15-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "TESS! DON'T LET GO!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p15-03"
+  },
+  "plan": {
+   "id": "p15-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "terrified, screaming upward, eyes locked on Tess above frame"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss. Webbed eggs below catch the green glow."
+  }
+ },
+ {
+  "panel_id": "p15-06b",
+  "shot": {
+   "panel_id": "p15-06b",
+   "characters": [
+    "nyx"
+   ],
+   "location": "lair",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; straining and exasperated, teeth gritted between shouted words, cheek against the stone. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "nyx: leotard, thigh-high boots",
+   "continuity_refs": [
+    "p15-06"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "I AM PUSHING! IT'S A COLUMN, TESS! IT DOESN'T MOVE!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p15-06"
+  },
+  "plan": {
+   "id": "p15-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t0b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "straining and exasperated, teeth gritted between shouted words, cheek against the stone"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "Hard overhead canyon sunlight, cool bounce from purple rock walls, green acid glow near the boss."
+  }
+ },
+ {
+  "panel_id": "p17-01b",
+  "shot": {
+   "panel_id": "p17-01b",
+   "characters": [
+    "tess"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; ecstatic shout, head tipped back in the golden light. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+   "continuity_refs": [
+    "p17-01"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "OHHHHHH!!! I'M GROWING! I CAN FEEL IT!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p17-01"
+  },
+  "plan": {
+   "id": "p17-01b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "ecstatic shout, head tipped back in the golden light"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+  }
+ },
+ {
+  "panel_id": "p17-01c",
+  "shot": {
+   "panel_id": "p17-01c",
+   "characters": [
+    "nyx"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; thrilled, laughing shout, eyes wide with wonder. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+   "continuity_refs": [
+    "p17-01"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "ME TOO! TESS, LOOK AT US!!!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p17-01"
+  },
+  "plan": {
+   "id": "p17-01c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "thrilled, laughing shout, eyes wide with wonder"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "Radiant burst of golden light behind the figures, sunlit clouds, strong rim light."
+  }
+ },
+ {
+  "panel_id": "p18-01b",
+  "shot": {
+   "panel_id": "p18-01b",
+   "characters": [
+    "tess"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; beaming, amazed, looking Nyx up and down off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: sleeveless ripped black tee, frayed denim cutoffs, belt",
+   "continuity_refs": [
+    "p18-01"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "Look at YOU, Nyx! Your legs are incredible!"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p18-01"
+  },
+  "plan": {
+   "id": "p18-01b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "beaming, amazed, looking Nyx up and down off frame"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+  }
+ },
+ {
+  "panel_id": "p18-03b",
+  "shot": {
+   "panel_id": "p18-03b",
+   "characters": [
+    "tess"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; fierce eager grin, battle-ready, cleaver hilt resting on her shoulder. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: sleeveless tee, denim cutoffs",
+   "continuity_refs": [
+    "p18-03"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "And now I can swing this thing with one hand! Let's go, Nyx!"
+    },
+    {
+     "speaker": "HUD",
+     "text": "HOLLOWFANG CLEAVER \u00b7 RARE / REQUIREMENT MET"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p18-03"
+  },
+  "plan": {
+   "id": "p18-03b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "fierce eager grin, battle-ready, cleaver hilt resting on her shoulder"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+  }
+ },
+ {
+  "panel_id": "p19-06b",
+  "shot": {
+   "panel_id": "p19-06b",
+   "characters": [
+    "tess"
+   ],
+   "location": "lair-shattered",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; stunned and hollow, staring up at the sky, speaking quietly. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p19-05"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess (off-panel, likely)",
+     "text": "Nine hundred thousand dead... in ONE day..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p19-06"
+  },
+  "plan": {
+   "id": "p19-06b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "stunned and hollow, staring up at the sky, speaking quietly"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Canyon daylight with dust haze and cool shadows."
+  }
+ },
+ {
+  "panel_id": "p19-06c",
+  "shot": {
+   "panel_id": "p19-06c",
+   "characters": [
+    "nyx"
+   ],
+   "location": "lair-shattered",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; shaken, a small disbelieving breath, eyes glistening, looking up. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "",
+   "continuity_refs": [
+    "p19-05"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx (off-panel, likely)",
+     "text": "And somehow we're still alive..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p19-06"
+  },
+  "plan": {
+   "id": "p19-06c",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "shaken, a small disbelieving breath, eyes glistening, looking up"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "Canyon daylight with dust haze and cool shadows."
+  }
+ },
+ {
+  "panel_id": "p20-04b",
+  "shot": {
+   "panel_id": "p20-04b",
+   "characters": [
+    "tess"
+   ],
+   "location": "lair-shattered",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; steely resolve, low voice, eyes hard and forward. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: sleeveless tee, denim cutoffs, belt, white sneakers",
+   "continuity_refs": [
+    "p20-04"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "We get stronger. A LOT stronger."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p20-04"
+  },
+  "plan": {
+   "id": "p20-04b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "steely resolve, low voice, eyes hard and forward"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Cool cyan starlight from the void below, purple rock rimlit."
+  }
+ },
+ {
+  "panel_id": "p21-02b",
+  "shot": {
+   "panel_id": "p21-02b",
+   "characters": [
+    "nyx"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Nyx speaking: mouth open mid-word, lips and jaw caught in natural speech; puzzled frown, squinting at the glowing board off frame. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "nyx: leotard",
+   "continuity_refs": [
+    "p21-02"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Nyx",
+     "text": "Why is her name all scrambled?"
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p21-02"
+  },
+  "plan": {
+   "id": "p21-02b",
+   "aspect": "4:5",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 4:5 frame",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "nyx": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "puzzled frown, squinting at the glowing board off frame"
+   },
+   "spatial_rules": [
+    "Only Nyx in frame; nobody else visible"
+   ],
+   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+  }
+ },
+ {
+  "panel_id": "p21-02c",
+  "shot": {
+   "panel_id": "p21-02c",
+   "characters": [
+    "tess"
+   ],
+   "location": "sky-islands",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "action": "Dialogue close-up of Tess speaking: mouth open mid-word, lips and jaw caught in natural speech; wary and grim, eyes narrowed, lips tight between words. Background soft and out of focus. No text, no speech balloon, no lettering.",
+   "costume_state": "tess: sleeveless torn black tee",
+   "continuity_refs": [
+    "p21-02"
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tess",
+     "text": "I don't know... but I don't like it..."
+    },
+    {
+     "speaker": "HUD",
+     "text": "FLOOR 2 BEGINS IN 00:10:00"
+    },
+    {
+     "speaker": "CAPTION",
+     "text": "to be continued..."
+    }
+   ],
+   "sfx": "",
+   "source_flag": "dialogue-closeup",
+   "parent": "p21-02"
+  },
+  "plan": {
+   "id": "p21-02c",
+   "aspect": "16:9",
+   "camera": "dialogue close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "4:5"
+  },
+  "staging": {
+   "staging_type": "single-subject",
+   "tess": {
+    "position": "centre-left of frame, face turned three-quarters toward the listener off frame",
+    "pose": "head and shoulders, speaking",
+    "expression": "wary and grim, eyes narrowed, lips tight between words"
+   },
+   "spatial_rules": [
+    "Only Tess in frame; nobody else visible"
+   ],
+   "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+  }
+ }
+]

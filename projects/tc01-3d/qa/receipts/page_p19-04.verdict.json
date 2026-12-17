@@ -1,0 +1,79 @@
+{
+  "job": "page:p19-04",
+  "pass": true,
+  "judge": "sonnet-fresh-orient",
+  "winner": "3cda8982",
+  "winner_file": "_flow/page__p19-04__a9x16/3cda8982.jpg",
+  "winner_aspect": "9:16",
+  "ranked": [
+    {
+      "flow_id": "3cda8982",
+      "file": "_flow/page__p19-04__a9x16/3cda8982.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "winner"
+    },
+    {
+      "flow_id": "29a9649f",
+      "file": "_flow/page__p19-04__a9x16/29a9649f.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "e0617f97",
+      "file": "_flow/page__p19-04__a9x16/e0617f97.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "runner-up"
+    },
+    {
+      "flow_id": "1913eaf5",
+      "file": "_flow/page__p19-04__a9x16/1913eaf5.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "4faa7107",
+      "file": "_flow/page__p19-04/4faa7107.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "bb6f9a9b",
+      "file": "_flow/page__p19-04/bb6f9a9b.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "e7ea265e",
+      "file": "_flow/page__p19-04/e7ea265e.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    },
+    {
+      "flow_id": "f25c7970",
+      "file": "_flow/page__p19-04/f25c7970.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "passes, weaker staging/crop/composition"
+    }
+  ],
+  "tags": [
+    "orient-tall"
+  ],
+  "notes_main": "tall low-angle awe, open sky and cave arch behind",
+  "verified_fullres": true
+}

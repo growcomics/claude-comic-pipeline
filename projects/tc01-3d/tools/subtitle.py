@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Burn the panel's dialogue into the bottom of its banked render as film-style subtitles (the TC01 lettering rule:
+no balloons). Reads shotlist.json (dialogue[], sfx) + pages-log.json (banked render), writes final/<panel>.jpg.
+  python3 tools/subtitle.py            # every banked panel
+  python3 tools/subtitle.py p02-02 ... # just these
+Conventions: spoken line = coloured speaker name + white text; thought = italic; TV/phone = italic;
+CAPTION = italic, set off with dashes; HUD = cyan in brackets; SFX = grey italic in brackets (closed-caption style)."""
+import json, os, re, sys, textwrap
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
+F = "/System/Library/Fonts/Supplemental/"
+COL = {"Tess": (255, 196, 120), "Nyx": (205, 170, 255), "Hank": (255, 150, 110), "Regular": (190, 200, 210),
+       "Sloane": (255, 170, 210), "Brood Mother": (255, 110, 110)}
+ALIAS = {"bald man": "Regular", "bald bearded man": "Regular", "regular": "Regular", "brood mother": "Brood Mother"}
+
+def kind_of(speaker):
+    s = speaker.lower()
+    if s.startswith("caption") or s.startswith("narration"): return "caption", ""
+    if s.startswith("hud") or "system" in s: return "hud", ""
+    if s.startswith("sfx"): return "sfx", ""
+    name = re.sub(r"\s*\(.*?\)", "", speaker).strip()
+    name = ALIAS.get(name.lower(), name)
+    if "thought" in s or "think" in s: return "thought", name
+    if s.startswith("tv") or "(tv)" in s or "phone" in s or "(off" in s: return "remote", name
+    return "speech", name
+
+def lines_for(panel):
+    out = []
+    for d in panel.get("dialogue") or []:
+        k, name = kind_of(d.get("speaker", ""))
+        t = " ".join(d.get("text", "").split())
+        if not t: continue
+        if k == "caption": out.append(("italic", None, f"— {t} —"))
+        elif k == "hud": out.append(("hud", None, f"[ {t} ]"))
+        elif k == "sfx": out.append(("sfx", None, f"[{t}]"))
+        elif k == "thought": out.append(("italic", name, t))
+        elif k == "remote": out.append(("italic", name, t))
+        else: out.append(("regular", name, t))
+    sfx = (panel.get("sfx") or "").strip()
+    if sfx: out.append(("sfx", None, f"[{sfx}]"))
+    return out
+
+def trim_black(im, thresh=10, max_frac=.12):
+    """Cut solid near-black bars off any edge (Flow occasionally letterboxes a take)."""
+    from PIL import ImageStat
+    W, H = im.size; box = [0, 0, W, H]
+    def dark(b): return ImageStat.Stat(im.crop(b).convert("L")).mean[0] < thresh
+    while box[3] - box[1] > H * (1 - max_frac) and dark((0, box[3] - 2, W, box[3])): box[3] -= 2
+    while box[3] - box[1] > H * (1 - max_frac) and dark((0, box[1], W, box[1] + 2)): box[1] += 2
+    while box[2] - box[0] > W * (1 - max_frac) and dark((box[2] - 2, 0, box[2], H)): box[2] -= 2
+    while box[2] - box[0] > W * (1 - max_frac) and dark((box[0], 0, box[0] + 2, H)): box[0] += 2
+    return im.crop(tuple(box)) if box != [0, 0, W, H] else im
+
+def render(pid, panel, src, dst):
+    im = trim_black(Image.open(src).convert("RGB")); W, H = im.size
+    items = lines_for(panel)
+    if not items:
+        im.save(dst, quality=92); return
+    size = max(18, int(min(W, H * 16 / 9) / 42))
+    while True:
+        fonts = {"regular": ImageFont.truetype(F + "Arial Bold.ttf", size),
+                 "italic": ImageFont.truetype(F + "Arial Bold Italic.ttf", size),
+                 "hud": ImageFont.truetype(F + "Arial Bold.ttf", int(size * .9)),
+                 "sfx": ImageFont.truetype(F + "Arial Bold Italic.ttf", int(size * .85))}
+        maxw = int(W * .88); rows = []
+        for style, name, text in items:
+            f = fonts[style]; prefix = f"{name}: " if name else ""
+            avg = f.getlength("abcdefghijklmnopqrstuvwxyz") / 26
+            wrapped = textwrap.wrap(prefix + text, max(10, int(maxw / avg)))
+            for i, w in enumerate(wrapped):
+                rows.append((style, name if (i == 0 and name) else None, w, f))
+        lh = int(size * 1.32); block = lh * len(rows) + int(size * .8)
+        if block <= H * .30 or size <= 14: break
+        size -= 2
+    d = ImageDraw.Draw(im, "RGBA")
+    top = H - block - int(H * .025)
+    d.rectangle([0, top - int(size * .4), W, H], fill=(0, 0, 0, 120))
+    y = top
+    for style, name, text, f in rows:
+        x = (W - f.getlength(text)) / 2
+        fill = {"hud": (120, 235, 255), "sfx": (200, 200, 200)}.get(style, (255, 255, 255))
+        if name and text.startswith(name + ": "):
+            tag = name + ": "
+            d.text((x, y), tag, font=f, fill=COL.get(name, (255, 230, 140)), stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0))
+            d.text((x + f.getlength(tag), y), text[len(tag):], font=f, fill=fill, stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0))
+        else:
+            d.text((x, y), text, font=f, fill=fill, stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0))
+        y += lh
+    im.save(dst, quality=92)
+
+shot = {p["panel_id"]: p for pg in json.load(open("shotlist.json"))["pages"] for p in pg["panels"]}
+done = json.load(open("pages-log.json"))["done"]
+want = sys.argv[1:] or sorted(done)
+os.makedirs("final", exist_ok=True)
+for pid in want:
+    if pid not in done: print("not banked:", pid); continue
+    render(pid, shot[pid], done[pid]["disk"], f"final/{pid}.jpg"); print("final/" + pid + ".jpg")

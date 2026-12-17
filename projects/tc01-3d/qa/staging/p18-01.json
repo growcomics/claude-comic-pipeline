@@ -1,0 +1,17 @@
+{
+ "staging_type": "tension-block",
+ "nyx": {
+  "position": "left, turned three-quarters toward Tess",
+  "pose": "one hand on hip, other arm relaxed, weight on one leg",
+  "expression": "impressed, amazed"
+ },
+ "tess": {
+  "position": "right, turned three-quarters toward Nyx",
+  "pose": "one arm extended with open palm toward Nyx, other hand on belt",
+  "expression": "delighted, admiring"
+ },
+ "spatial_rules": [
+  "Nyx: 2 hands, one on hip, one at side; Tess: 2 hands, one gesturing, one on belt; total 4 hands"
+ ],
+ "lighting": "Bright high-altitude sunlight, soft cloud-bounce fill, warm rim light on the figures."
+}

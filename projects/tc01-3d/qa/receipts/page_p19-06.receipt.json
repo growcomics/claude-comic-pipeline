@@ -1,0 +1,17 @@
+{
+ "job": "page:p19-06",
+ "kind": "page",
+ "prompt_sha": "9bbdd45cb3e7e7168b7ccec76e16505575c62f8d2072e4b24a4a2e0030d37de0",
+ "attach": [
+  "scene:sky-islands:wide",
+  "prop:hud",
+  "layout:source/panels/p19-06-nolines.jpg"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

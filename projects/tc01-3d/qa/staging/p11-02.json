@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "foreground centre",
+  "pose": "cleaver buried in the ground, one hand shaking out",
+  "expression": "pained, angry"
+ },
+ "hollow": {
+  "position": "behind her, upper frame",
+  "pose": "staggering, clutching a wound",
+  "expression": "hurt, snarling"
+ },
+ "spatial_rules": [
+  "Tess: 1 hand on the cleaver hilt, 1 hand shaking out; Hollow: 2 hands clutching its body; total 4 hands"
+ ],
+ "lighting": "daylight with dust kicked up, warm orange tint"
+}

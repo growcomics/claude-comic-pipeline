@@ -1,0 +1,10 @@
+{
+ "staging_type": "single",
+ "tess": {
+  "position": "behind the translucent panel, filling the frame",
+  "pose": "one finger touching the panel",
+  "expression": "shocked, eyes wide"
+ },
+ "spatial_rules": [],
+ "lighting": "daylight with cyan glow from the panel across her face"
+}

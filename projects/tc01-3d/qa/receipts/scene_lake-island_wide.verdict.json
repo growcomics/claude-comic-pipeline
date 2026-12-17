@@ -1,0 +1,41 @@
+{
+  "job": "scene:lake-island:wide",
+  "pass": true,
+  "judge": "sonnet-fresh",
+  "winner": "4ee2fd34",
+  "winner_file": "_flow/scene__lake-island__wide/4ee2fd34.jpg",
+  "ranked": [
+    {
+      "flow_id": "4ee2fd34",
+      "file": "_flow/scene__lake-island__wide/4ee2fd34.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin near shore, ruined arch, leaning column, stair, light column, swirl clouds, crescent moons."
+    },
+    {
+      "flow_id": "10203794",
+      "file": "_flow/scene__lake-island__wide/10203794.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, arch, stair, leaning column, light beam."
+    },
+    {
+      "flow_id": "0b4e208e",
+      "file": "_flow/scene__lake-island__wide/0b4e208e.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, broken columns, stair, light beam; no arch."
+    },
+    {
+      "flow_id": "03b21b60",
+      "file": "_flow/scene__lake-island__wide/03b21b60.jpg",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "One mannequin, temple ruin, stair, beam; two moons."
+    }
+  ],
+  "tags": [
+    "lake"
+  ],
+  "notes_main": "All pass."
+}

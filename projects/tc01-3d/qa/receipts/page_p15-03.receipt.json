@@ -1,0 +1,22 @@
+{
+ "job": "page:p15-03",
+ "kind": "page",
+ "prompt_sha": "727954c7c1534436cc30737765a9ef62d451678f4e9b30ac07198adce71d410c",
+ "attach": [
+  "turnaround:tess:turnaround_t2",
+  "turnaround:nyx:turnaround_t0b",
+  "scene:lair:medium",
+  "prop:hud",
+  "layout:source/panels/p15-03-nolines.jpg"
+ ],
+ "aspect": "3:4",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess",
+   "face:nyx"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

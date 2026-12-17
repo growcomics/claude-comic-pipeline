@@ -1,0 +1,15 @@
+{
+ "job": "scene:apartment:medium",
+ "kind": "scene",
+ "prompt_sha": "ca58f3b22cd2a1906cd420220a01b025e62c24afa7c279005214028a49e86dd0",
+ "attach": [
+  "PARENT PLATE apartment:wide (references/locations/apartment/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

@@ -1,0 +1,79 @@
+{
+ "job": "page:p03-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "39f8c2b1",
+ "winner_file": "_flow/page__p03-03__a5x4/39f8c2b1.jpg",
+ "winner_aspect": "5:4",
+ "ranked": [
+  {
+   "flow_id": "39f8c2b1",
+   "file": "_flow/page__p03-03__a5x4/39f8c2b1.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "5:4, high angle from TV side as asked, both hands on controller, cans, chips, hoodie-like throw on couch arm"
+  },
+  {
+   "flow_id": "0a417527",
+   "file": "_flow/page__p03-03__a5x4/0a417527.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "5:4, side view, TV edge at left, good"
+  },
+  {
+   "flow_id": "6eb6726b",
+   "file": "_flow/page__p03-03__a5x4/6eb6726b.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "5:4, good, console on table clutter"
+  },
+  {
+   "flow_id": "fefde96f",
+   "file": "_flow/page__p03-03__a5x4/fefde96f.jpg",
+   "aspect": "5:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "5:4, good, console and crushed can"
+  },
+  {
+   "flow_id": "a3465a37",
+   "file": "_flow/page__p03-03/a3465a37.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, good, Tess smaller"
+  },
+  {
+   "flow_id": "1e84c31a",
+   "file": "_flow/page__p03-03/1e84c31a.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, good"
+  },
+  {
+   "flow_id": "c6d669ac",
+   "file": "_flow/page__p03-03/c6d669ac.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, good"
+  },
+  {
+   "flow_id": "3cd99375",
+   "file": "_flow/page__p03-03/3cd99375.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9, plain"
+  }
+ ],
+ "tags": [
+  "orientation:wide"
+ ],
+ "notes_main": "All pass. 5:4 high angle from beside the TV matches the prompt and shows Tess's wry smile plus coffee-table props; the throw on the couch arm is dark grey-blue rather than clearly purple.",
+ "verified_fullres": true
+}

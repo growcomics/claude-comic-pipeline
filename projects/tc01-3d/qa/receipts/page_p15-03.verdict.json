@@ -1,0 +1,77 @@
+{
+ "job": "page:p15-03",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "d4b7aa0f",
+ "winner_file": "_flow/page__p15-03__a3x4/d4b7aa0f.jpg",
+ "winner_aspect": "3:4",
+ "ranked": [
+  {
+   "flow_id": "d4b7aa0f",
+   "file": "page__p15-03__a3x4/d4b7aa0f.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Nyx leotard reads shorts-cut, full coverage; ef02fe28 runner-up but high leg cut, safer take chosen."
+  },
+  {
+   "flow_id": "5df91915",
+   "file": "page__p15-03/5df91915.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "7ebe19e1",
+   "file": "page__p15-03/7ebe19e1.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "cf1909a5",
+   "file": "page__p15-03/cf1909a5.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "e2b7617c",
+   "file": "page__p15-03/e2b7617c.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "7327e2fb",
+   "file": "page__p15-03__a3x4/7327e2fb.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "d992460e",
+   "file": "page__p15-03__a3x4/d992460e.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "ef02fe28",
+   "file": "page__p15-03__a3x4/ef02fe28.jpg",
+   "aspect": "3:4",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall frame suits the dangling pull from ledge. Nyx leotard reads shorts-cut, full coverage; ef02fe28 runner-up but high leg cut, safer take chosen.",
+ "verified_fullres": true
+}

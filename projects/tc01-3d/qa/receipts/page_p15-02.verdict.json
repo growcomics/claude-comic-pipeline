@@ -1,0 +1,77 @@
+{
+ "job": "page:p15-02",
+ "pass": true,
+ "judge": "sonnet-fresh-orient",
+ "winner": "3e9fba71",
+ "winner_file": "_flow/page__p15-02__a9x16/3e9fba71.jpg",
+ "winner_aspect": "9:16",
+ "ranked": [
+  {
+   "flow_id": "3e9fba71",
+   "file": "page__p15-02__a9x16/3e9fba71.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "WINNER. Nyx torso only visible; strapless top covered."
+  },
+  {
+   "flow_id": "0a643a1e",
+   "file": "page__p15-02/0a643a1e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "6ce1a88d",
+   "file": "page__p15-02/6ce1a88d.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "94bb4d3b",
+   "file": "page__p15-02/94bb4d3b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "bb4ec339",
+   "file": "page__p15-02/bb4ec339.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "86aaebf7",
+   "file": "page__p15-02__a9x16/86aaebf7.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "9d04f71f",
+   "file": "page__p15-02__a9x16/9d04f71f.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  },
+  {
+   "flow_id": "dd730d86",
+   "file": "page__p15-02__a9x16/dd730d86.jpg",
+   "aspect": "9:16",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "Viewed; no hard-gate failure seen at contact-sheet scale; weaker staging/composition than winner."
+  }
+ ],
+ "tags": [],
+ "notes_main": "Tall frame: Nyx profile foreground, Tess shouting, falling rock. Nyx torso only visible; strapless top covered.",
+ "verified_fullres": true
+}

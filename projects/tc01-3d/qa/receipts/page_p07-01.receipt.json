@@ -1,0 +1,21 @@
+{
+ "job": "page:p07-01",
+ "kind": "page",
+ "prompt_sha": "72c7f6501734c27b4f9c3adf761bdc46c04dab3959504c3c96b9795b95943627",
+ "attach": [
+  "turnaround:tess:turnaround_t0_plain",
+  "turnaround:crystalback-drifter:turnaround",
+  "scene:floor1-hills:wide",
+  "prop:hud",
+  "layout:source/panels/p07-01-nolines.jpg"
+ ],
+ "aspect": "21:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

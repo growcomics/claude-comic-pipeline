@@ -1,0 +1,17 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "foreground, running toward camera",
+  "pose": "mid-stride sprint, arms pumping, leaning forward",
+  "expression": "terrified, shouting"
+ },
+ "hollow": {
+  "position": "background behind her, closing in diagonally",
+  "pose": "loping on all fours, head low",
+  "expression": "ravenous, maw open"
+ },
+ "spatial_rules": [
+  "Tess: 2 hands pumping at her sides; Hollow: 2 hands clawing the ground; total 4 hands"
+ ],
+ "lighting": "late daylight on grass and red cliffs, long shadows"
+}

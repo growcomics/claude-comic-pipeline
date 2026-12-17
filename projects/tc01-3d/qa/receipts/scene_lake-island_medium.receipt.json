@@ -1,0 +1,15 @@
+{
+ "job": "scene:lake-island:medium",
+ "kind": "scene",
+ "prompt_sha": "a1c9b18d273051911e7a140ec81f361b9b91a3adbc0c5884a04d265e124127f7",
+ "attach": [
+  "PARENT PLATE lake-island:wide (references/locations/lake-island/wide.jpg)"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "gate": "",
+  "tier_job": false
+ },
+ "gates_fingerprint": "66361e08a950be25"
+}

@@ -1,0 +1,42 @@
+{
+ "job": "sheet:nyx-face",
+ "pass": true,
+ "judge": "sonnet-fresh",
+ "winner": "5c755a2e",
+ "winner_file": "_flow/sheet__nyx-face/5c755a2e.jpg",
+ "ranked": [
+  {
+   "flow_id": "5c755a2e",
+   "file": "_flow/sheet__nyx-face/5c755a2e.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "lavender skin, long ears, pale ice-blue eyes, white blunt-bang bob, black strapless; frontal and clean"
+  },
+  {
+   "flow_id": "accb535f",
+   "file": "_flow/sheet__nyx-face/accb535f.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, eyes slightly greenish-grey, light smile"
+  },
+  {
+   "flow_id": "f111552c",
+   "file": "_flow/sheet__nyx-face/f111552c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, slight smile, shoulders cropped wide"
+  },
+  {
+   "flow_id": "b08a18be",
+   "file": "_flow/sheet__nyx-face/b08a18be.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, head 3/4 turned, crop tight"
+  }
+ ],
+ "tags": [
+  "face",
+  "photoreal"
+ ],
+ "notes_main": "All pass; eyes read pale blue-grey, acceptable."
+}
