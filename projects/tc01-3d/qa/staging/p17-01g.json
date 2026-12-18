@@ -1,0 +1,14 @@
+{
+ "staging_type": "single-subject",
+ "nyx": {
+  "position": "head and shoulders centred, looking off frame right",
+  "pose": "one hand at her mouth",
+  "expression": "stunned, delighted, mouth open mid-word"
+ },
+ "spatial_rules": [
+  "Only Nyx in frame; nobody else visible",
+  "clothing covers chest and hips completely",
+  "muscle grows but height does not change"
+ ],
+ "lighting": "radiant golden level-up glow pouring off her body, sparks drifting, canyon daylight and settling dust behind, strong warm rim light"
+}

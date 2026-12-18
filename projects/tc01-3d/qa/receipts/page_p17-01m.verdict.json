@@ -1,0 +1,78 @@
+{
+ "job": "page:p17-01m",
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "187e37dc",
+ "winner_file": "_flow/page__p17-01m__a2x3/187e37dc.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "187e37dc",
+   "file": "_flow/page__p17-01m__a2x3/187e37dc.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "4cee3e8f",
+   "file": "_flow/page__p17-01m/4cee3e8f.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "9db9d041",
+   "file": "_flow/page__p17-01m/9db9d041.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "b59d99ef",
+   "file": "_flow/page__p17-01m/b59d99ef.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up 4:5, cleaner but less debris"
+  },
+  {
+   "flow_id": "e324b113",
+   "file": "_flow/page__p17-01m/e324b113.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch background, heavy glow"
+  },
+  {
+   "flow_id": "2ff2c424",
+   "file": "_flow/page__p17-01m__a2x3/2ff2c424.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch background"
+  },
+  {
+   "flow_id": "5543e160",
+   "file": "_flow/page__p17-01m__a2x3/5543e160.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch background"
+  },
+  {
+   "flow_id": "d3d11e3a",
+   "file": "_flow/page__p17-01m__a2x3/d3d11e3a.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arch background"
+  }
+ ],
+ "tags": [
+  "growth-sequence"
+ ],
+ "notes_main": "Low-angle roar, corded neck, shirt torn, golden blaze, canyon and column behind.",
+ "pass": true
+}

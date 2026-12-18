@@ -2746,7 +2746,7 @@
    "renders/p18-02.jpg",
    "references/characters/tess/face-card.jpg"
   ],
-  "aspect": "4:5",
+  "aspect": "16:9",
   "count": "x4",
   "job": "page:p18-02b"
  },
@@ -2933,5 +2933,227 @@
   "aspect": "16:9",
   "count": "x4",
   "job": "sheet:surv-helm-face"
+ },
+ "page__p17-01d": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01d"
+ },
+ "page__p17-01e": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01e"
+ },
+ "page__p17-01f": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01f"
+ },
+ "page__p17-01g": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01g"
+ },
+ "page__p17-01h": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01h"
+ },
+ "page__p17-01i": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01i"
+ },
+ "page__p17-01j": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01j"
+ },
+ "page__p17-01k": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01k"
+ },
+ "page__p17-01m": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "4:5",
+  "count": "x4",
+  "job": "page:p17-01m"
+ },
+ "page__p17-01n": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "renders/p17-01.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01n"
+ },
+ "page__p17-01d__a16x9": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01d"
+ },
+ "page__p17-01e__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01e"
+ },
+ "page__p17-01f__a16x9": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01f"
+ },
+ "page__p17-01g__a16x9": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01g"
+ },
+ "page__p17-01h__a2x3": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01h"
+ },
+ "page__p17-01i__a2x3": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01i"
+ },
+ "page__p17-01j__a16x9": {
+  "files": [
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/nyx/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01j"
+ },
+ "page__p17-01k__a16x9": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01k"
+ },
+ "page__p17-01m__a2x3": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/locations/lair/medium.jpg",
+   "renders/p17-01.jpg",
+   "references/characters/tess/face-card.jpg"
+  ],
+  "aspect": "2:3",
+  "count": "x4",
+  "job": "page:p17-01m"
+ },
+ "page__p17-01n__a16x9": {
+  "files": [
+   "references/characters/tess/turnaround-t3.jpg",
+   "references/characters/nyx/turnaround-t1b.jpg",
+   "references/locations/lair/medium.jpg",
+   "references/props/cleaver/turnaround.jpg",
+   "renders/p17-01.jpg"
+  ],
+  "aspect": "16:9",
+  "count": "x4",
+  "job": "page:p17-01n"
  }
 }

@@ -1,79 +1,79 @@
 {
- "job": "page:p18-01c",
- "judge": "sonnet-fresh-reground-showcase",
- "winner": "830d45bc",
- "winner_file": "_flow/page__p18-01c/830d45bc.jpg",
- "winner_aspect": "4:5",
- "ranked": [
-  {
-   "flow_id": "830d45bc",
-   "file": "_flow/page__p18-01c/830d45bc.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "winner",
-   "pass": true
-  },
-  {
-   "flow_id": "02434c57",
-   "file": "_flow/page__p18-01c/02434c57.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "b81016a4",
-   "file": "_flow/page__p18-01c/b81016a4.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "fd098d0a",
-   "file": "_flow/page__p18-01c/fd098d0a.jpg",
-   "aspect": "4:5",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "1f74959d",
-   "file": "_flow/page__p18-01c__a9x16/1f74959d.jpg",
-   "aspect": "9:16",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "3cff5a27",
-   "file": "_flow/page__p18-01c__a9x16/3cff5a27.jpg",
-   "aspect": "9:16",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "cd8b6aba",
-   "file": "_flow/page__p18-01c__a9x16/cd8b6aba.jpg",
-   "aspect": "9:16",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  },
-  {
-   "flow_id": "f9ff2124",
-   "file": "_flow/page__p18-01c__a9x16/f9ff2124.jpg",
-   "aspect": "9:16",
-   "blocking_defects": [],
-   "notes": "",
-   "pass": true
-  }
- ],
- "tags": [
-  "reground",
-  "showcase"
- ],
- "notes_main": "Purple canyon, arch, stairs, dust match parent; legs hero; leotard covers seat.",
- "pass": true
+  "job": "page:p18-01c",
+  "pass": true,
+  "judge": "sonnet-fresh-reground-showcase",
+  "winner": "41a68c7e",
+  "winner_file": "_flow/page__p18-01c/41a68c7e.jpg",
+  "winner_aspect": "4:5",
+  "ranked": [
+    {
+      "flow_id": "41a68c7e",
+      "file": "_flow/page__p18-01c/41a68c7e.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "low knee-height rear 3/4, fallen column+arch canyon, leotard covers seat"
+    },
+    {
+      "flow_id": "ba279aaa",
+      "file": "_flow/page__p18-01c/ba279aaa.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "strong, rock on right dominates, seat covered"
+    },
+    {
+      "flow_id": "28f5fd72",
+      "file": "_flow/page__p18-01c/28f5fd72.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "mossy log foot rest, seat covered, column crowding"
+    },
+    {
+      "flow_id": "3f095260",
+      "file": "_flow/page__p18-01c/3f095260.jpg",
+      "aspect": "4:5",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "hem edge on raised-leg side close, seat covered"
+    },
+    {
+      "flow_id": "1a80e8ec",
+      "file": "_flow/page__p18-01c__a9x16/1a80e8ec.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, covered, hem sits high on cheek edge"
+    },
+    {
+      "flow_id": "5e1044fb",
+      "file": "_flow/page__p18-01c__a9x16/5e1044fb.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "covered, good legs"
+    },
+    {
+      "flow_id": "e20c1a32",
+      "file": "_flow/page__p18-01c__a9x16/e20c1a32.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "covered, slightly tight hem"
+    },
+    {
+      "flow_id": "42d850e0",
+      "file": "_flow/page__p18-01c__a9x16/42d850e0.jpg",
+      "aspect": "9:16",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "covered, soft hazy canyon, steps, no arch"
+    }
+  ],
+  "tags": [
+    "reground",
+    "showcase"
+  ],
+  "notes_main": "All takes keep leotard over seat, canyon background. 41a68c7e best low rear angle, legs, place continuity."
 }

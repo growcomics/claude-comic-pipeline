@@ -1,0 +1,76 @@
+{
+ "job": "page:p17-01i",
+ "pass": true,
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "64f5205a",
+ "winner_file": "_flow/page__p17-01i/64f5205a.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "64f5205a",
+   "file": "_flow/page__p17-01i/64f5205a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "thigh clearly bigger, boot top splitting, boot below intact; escalates from h"
+  },
+  {
+   "flow_id": "a49291fd",
+   "file": "_flow/page__p17-01i__a2x3/a49291fd.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "thick thigh, boot top torn, 2:3 alt"
+  },
+  {
+   "flow_id": "c3b7f8bb",
+   "file": "_flow/page__p17-01i/c3b7f8bb.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "thicker, more damage; near stage j"
+  },
+  {
+   "flow_id": "303761ab",
+   "file": "_flow/page__p17-01i/303761ab.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "big thigh, boot flaring open; slightly ahead of i"
+  },
+  {
+   "flow_id": "689e08d2",
+   "file": "_flow/page__p17-01i__a2x3/689e08d2.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "boot top ripped wide; close to j"
+  },
+  {
+   "flow_id": "2a7bfb6b",
+   "file": "_flow/page__p17-01i/2a7bfb6b.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "side view, seam split; thigh not much bigger"
+  },
+  {
+   "flow_id": "1fee8263",
+   "file": "_flow/page__p17-01i__a2x3/1fee8263.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek below hem"
+    ]
+   ],
+   "notes": "side view: lower rear cheek under hem reads bare"
+  },
+  {
+   "flow_id": "6b61ccba",
+   "file": "_flow/page__p17-01i__a2x3/6b61ccba.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek below hem"
+    ]
+   ],
+   "notes": "side view: rear cheek bare below hem"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Winner: front thigh visibly thicker than h, boot top splitting but lower boot intact."
+}

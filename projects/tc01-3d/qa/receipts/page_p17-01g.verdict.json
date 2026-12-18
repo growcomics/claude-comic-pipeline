@@ -1,0 +1,68 @@
+{
+ "job": "page:p17-01g",
+ "pass": true,
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "acb575f7",
+ "winner_file": "_flow/page__p17-01g/acb575f7.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "acb575f7",
+   "file": "_flow/page__p17-01g/acb575f7.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "eyes wide, mouth open, hand up, canyon+column, sky corner free"
+  },
+  {
+   "flow_id": "29f45ba4",
+   "file": "_flow/page__p17-01g/29f45ba4.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good, bg softer, sky corner free"
+  },
+  {
+   "flow_id": "90138634",
+   "file": "_flow/page__p17-01g__a16x9/90138634.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9 good, rock arch left"
+  },
+  {
+   "flow_id": "453b0100",
+   "file": "_flow/page__p17-01g__a16x9/453b0100.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9 good, arches both sides"
+  },
+  {
+   "flow_id": "a32db501",
+   "file": "_flow/page__p17-01g__a16x9/a32db501.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9 good, mouth open, bg blurry"
+  },
+  {
+   "flow_id": "066951d7",
+   "file": "_flow/page__p17-01g__a16x9/066951d7.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "16:9 good, bg weak"
+  },
+  {
+   "flow_id": "655f7b5d",
+   "file": "_flow/page__p17-01g/655f7b5d.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "stone arch frames bg; less canyon"
+  },
+  {
+   "flow_id": "df2a09cf",
+   "file": "_flow/page__p17-01g/df2a09cf.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bg blurry, canyon hint"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Winner: eyes wide, mouth open mid-word, hand at mouth, looks off right, canyon column."
+}

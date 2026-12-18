@@ -1873,6 +1873,225 @@
      "parent": "p17-01"
     },
     {
+     "panel_id": "p17-01d",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "medium shot, waist up, 50mm, slightly low angle",
+     "action": "Growth stage 1 of 3: Tess lifts her right arm and stares at it as the golden glow gathers around the bicep; the muscle tenses and starts to swell, the black tee sleeve stump pulling tight around it. Her left hand hovers near the arm. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [
+      {
+       "speaker": "Tess",
+       "text": "Nyx... it's WORKING!"
+      }
+     ],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "THROB",
+      "at": "tr"
+     }
+    },
+    {
+     "panel_id": "p17-01e",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "medium close-up on the right arm and shoulder, 85mm, slightly low angle",
+     "action": "Growth stage 2 of 3: the same raised arm, visibly bigger now; the bicep rounds out and the sleeve seam stretches open, threads starting to pop, veins surfacing along the forearm and over the bicep, skin sheened with sweat in the golden light. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "CREEEAK",
+      "at": "bl"
+     }
+    },
+    {
+     "panel_id": "p17-01f",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "extreme close-up on the bicep peak, 100mm, low angle",
+     "action": "Growth stage 3 of 3: the bicep peaks hard and huge, the last of the sleeve bursting apart, torn black fabric and threads flying off the arm, a ripple of displaced air and golden sparks around the muscle; thick veins, hard sheen. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "RRRIP!",
+      "at": "tr"
+     }
+    },
+    {
+     "panel_id": "p17-01g",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "reaction close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+     "action": "Reaction close-up of Nyx watching Tess grow just off frame: eyes blown wide, one hand flying to her open mouth, golden light on her face, sparks drifting past. Background soft and out of focus. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [
+      {
+       "speaker": "Nyx",
+       "text": "TESS!!! Your ARMS!"
+      }
+     ],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01"
+    },
+    {
+     "panel_id": "p17-01h",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "medium shot from hip to boot, 50mm, knee height",
+     "action": "Growth stage 1 of 3: Nyx's legs brace as the golden glow climbs them; her thighs tense and start to swell, the thigh-high boot leather tightening and creasing around the thigh. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "CREAK",
+      "at": "tl"
+     }
+    },
+    {
+     "panel_id": "p17-01i",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "medium close-up on one thigh and the boot top, 85mm, knee height",
+     "action": "Growth stage 2 of 3: the same thigh, visibly thicker, the quad separating into hard teardrop muscle; the boot top splits along its seam, leather peeling back, lavender skin sheened in the golden light. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "SKRITCH",
+      "at": "tr"
+     }
+    },
+    {
+     "panel_id": "p17-01j",
+     "characters": [
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "extreme close-up on the thigh, 100mm, low angle",
+     "action": "Growth stage 3 of 3: the thigh at full peak, the boot top bursting open in a spray of leather scraps and golden sparks, buckles snapping loose, the quad huge, striated and hard. No text, no lettering.",
+     "costume_state": "nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "POP! POP!",
+      "at": "tl"
+     }
+    },
+    {
+     "panel_id": "p17-01k",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "reaction close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+     "action": "Reaction close-up of Tess watching Nyx grow just off frame: laughing out loud, eyebrows up, pointing off frame with one finger, golden light on her face. Background soft and out of focus. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [
+      {
+       "speaker": "Tess",
+       "text": "Nyx, your LEGS! HAHAHA!"
+      }
+     ],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01"
+    },
+    {
+     "panel_id": "p17-01m",
+     "characters": [
+      "tess"
+     ],
+     "location": "lair",
+     "camera": "close-up, low angle, 35mm, looking up at the face and shoulders",
+     "action": "Growth peak: Tess throws her head back and roars as the last surge hits, golden light blazing up from her body, neck and shoulder muscles corded and straining, the shredded tee collar pulling tight, sweat flying. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [
+      {
+       "speaker": "Tess",
+       "text": "AAAAAAHHHHHH!!!"
+      }
+     ],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01",
+     "sfx_fx": {
+      "text": "THOOOM",
+      "at": "bl"
+     }
+    },
+    {
+     "panel_id": "p17-01n",
+     "characters": [
+      "tess",
+      "nyx"
+     ],
+     "location": "lair",
+     "camera": "low-angle full shot, 24mm, hero angle, both figures head to boot",
+     "action": "Full-body reveal as the golden light fades: Tess and Nyx stand transformed on the canyon floor beside the fallen column, dust and the last sparks settling around them; Tess's arms and shoulders thick with new muscle in the torn tee and cutoffs, Nyx's thighs powerful above the burst boots. Both are their usual height; the fallen column and the cleaver keep the scale. No text, no lettering.",
+     "costume_state": "tess: black tee ripped, sleeves shredded, torn denim short-shorts, belt; nyx: strapless leotard stretched, thigh-high boots torn at thigh and knee",
+     "continuity_refs": [
+      "p17-01"
+     ],
+     "dialogue": [],
+     "sfx": "",
+     "source_flag": "growth-sequence",
+     "parent": "p17-01"
+    },
+    {
      "panel_id": "p17-01t1",
      "characters": [
       "tess"
@@ -2054,7 +2273,7 @@
      ],
      "location": "lair",
      "camera": "low-angle close-up from behind, rear three-quarter, 35mm, knee height",
-     "action": "Body close-up: Nyx shows off her new legs from behind, one boot planted on a mossy rock, long powerful thighs and calves, glutes covered by the full-seat leotard, sky islands soft behind. No text, no lettering.",
+     "action": "Body close-up: Nyx shows off her new legs from behind, one boot planted on a mossy rock, long powerful thighs and calves, glutes covered by the full-seat leotard, the purple canyon walls and fallen column soft behind. No text, no lettering.",
      "costume_state": "nyx: leotard, thigh-high boots torn",
      "continuity_refs": [
       "p18-01"
@@ -2095,7 +2314,7 @@
      ],
      "location": "lair",
      "camera": "medium close-up from behind, 50mm, eye-level",
-     "action": "Body close-up: Tess hits a back double-biceps pose seen from behind, the sleeveless torn tee stretched over a broad muscular back, both biceps peaked, denim cutoffs below; cyan halftone void behind. No text, no lettering.",
+     "action": "Body close-up: Tess hits a back double-biceps pose seen from behind, the sleeveless torn tee stretched over a broad muscular back, both biceps peaked, denim cutoffs below; the purple canyon and stone arch behind. No text, no lettering.",
      "costume_state": "tess: sleeveless torn tee, denim shorts with frayed white pocket lining",
      "continuity_refs": [
       "p18-02"

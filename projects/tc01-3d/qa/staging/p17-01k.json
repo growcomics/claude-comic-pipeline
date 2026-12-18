@@ -1,0 +1,14 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "head and shoulders centred, looking off frame left",
+  "pose": "pointing off frame left",
+  "expression": "laughing, mouth open mid-word, thrilled"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible",
+  "clothing covers chest and hips completely",
+  "muscle grows but height does not change"
+ ],
+ "lighting": "radiant golden level-up glow pouring off her body, sparks drifting, canyon daylight and settling dust behind, strong warm rim light"
+}

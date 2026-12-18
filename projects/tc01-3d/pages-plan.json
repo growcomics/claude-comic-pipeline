@@ -868,6 +868,109 @@
    "alt_aspect": "4:5"
   },
   {
+   "id": "p17-01d",
+   "aspect": "4:5",
+   "camera": "medium shot, waist up, 50mm, slightly low angle",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "16:9"
+  },
+  {
+   "id": "p17-01e",
+   "aspect": "2:3",
+   "camera": "medium close-up on the right arm and shoulder, 85mm, slightly low angle \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "2:3"
+  },
+  {
+   "id": "p17-01f",
+   "aspect": "16:9",
+   "camera": "extreme close-up on the bicep peak, 100mm, low angle \u2014 composed for a 16:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "16:9"
+  },
+  {
+   "id": "p17-01g",
+   "aspect": "4:5",
+   "camera": "reaction close-up, head and shoulders, 85mm, eye-level, shallow depth of field",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "16:9"
+  },
+  {
+   "id": "p17-01h",
+   "aspect": "4:5",
+   "camera": "medium shot from hip to boot, 50mm, knee height",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "2:3"
+  },
+  {
+   "id": "p17-01i",
+   "aspect": "4:5",
+   "camera": "medium close-up on one thigh and the boot top, 85mm, knee height",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "2:3"
+  },
+  {
+   "id": "p17-01j",
+   "aspect": "4:5",
+   "camera": "extreme close-up on the thigh, 100mm, low angle",
+   "turnarounds": {
+    "nyx": "turnaround_t1b"
+   },
+   "props": [],
+   "alt_aspect": "16:9"
+  },
+  {
+   "id": "p17-01k",
+   "aspect": "16:9",
+   "camera": "reaction close-up, head and shoulders, 85mm, eye-level, shallow depth of field \u2014 composed for a 16:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "16:9"
+  },
+  {
+   "id": "p17-01m",
+   "aspect": "2:3",
+   "camera": "close-up, low angle, 35mm, looking up at the face and shoulders \u2014 composed for a 2:3 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3"
+   },
+   "props": [],
+   "alt_aspect": "2:3"
+  },
+  {
+   "id": "p17-01n",
+   "aspect": "16:9",
+   "camera": "low-angle full shot, 24mm, hero angle, both figures head to boot \u2014 composed for a 16:9 frame",
+   "turnarounds": {
+    "tess": "turnaround_t3",
+    "nyx": "turnaround_t1b"
+   },
+   "props": [
+    "cleaver"
+   ],
+   "alt_aspect": "16:9"
+  },
+  {
    "id": "p17-01t1",
    "aspect": "2:3",
    "camera": "tight vertical close-up, 85mm, eye-level \u2014 composed for a 2:3 frame",

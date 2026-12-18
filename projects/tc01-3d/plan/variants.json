@@ -1239,24 +1239,24 @@
   "page__p18-01c__a9x16": {
    "aspect": "9:16",
    "camera_suffix": " \u2014 composed for a 9:16 frame",
-   "prompt_sha": "8e903d733c05bf880a8c96656a68bb6bccff312a88df2651b42984e4064ac5cd"
+   "prompt_sha": "949f8bbe53dae2f18c41bd1f5cf31f826d3e88118051cb407fd7c3af939e59ac"
   },
   "page__p18-01c": {
    "aspect": "4:5",
    "camera_suffix": null,
-   "prompt_sha": "b578db3a6b23e108d565fdc893ea4813d64e587faa8a1c45fd0389f88d0cd3ad"
+   "prompt_sha": "7b3d78533c2b6d1c111fe958dafdabefec5e10402e53a32309a2b5cb2bed715d"
   }
  },
  "p18-02b": {
   "page__p18-02b__a16x9": {
    "aspect": "16:9",
    "camera_suffix": " \u2014 composed for a 16:9 frame",
-   "prompt_sha": "64c46529aa02a9845f3264ce51f77009f7e78d04b1f9de650d495fbf7ad3a2b1"
+   "prompt_sha": "d38c8c805bd9b3d01f01d6b76660f2dbf312f34d4f6c726a8f2327817591b607"
   },
   "page__p18-02b": {
-   "aspect": "4:5",
-   "camera_suffix": null,
-   "prompt_sha": "f9d03a11f1e2b068fa74f1a72410597b9812543623383410dd91e3390ff3aeea"
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "d38c8c805bd9b3d01f01d6b76660f2dbf312f34d4f6c726a8f2327817591b607"
   }
  },
  "p17-01t1": {
@@ -1329,6 +1329,126 @@
    "aspect": "9:16",
    "camera_suffix": null,
    "prompt_sha": "c461029029c29da5b7603c5901ee3ae0acc2fe229992c804416e5584b651f2d1"
+  }
+ },
+ "p17-01d": {
+  "page__p17-01d__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "0cea4cd034ca8d040f43c72fe8e348222e5a97ed6ce207a1a1a57dcb03517835"
+  },
+  "page__p17-01d": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "f4b4d60213876b55eae6716d163dcd7803bc5358e4a707575639f6c236c5659b"
+  }
+ },
+ "p17-01e": {
+  "page__p17-01e__a2x3": {
+   "aspect": "2:3",
+   "camera_suffix": " \u2014 composed for a 2:3 frame",
+   "prompt_sha": "cfc5b7dcebf076a707f932477db3bc0efb7e88e20e5e54e6e432984dcfc9b103"
+  },
+  "page__p17-01e": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "f9a129eb73f385a9fb9182304e4c14f140290a78ed59230248c3f859af19f7cc"
+  }
+ },
+ "p17-01f": {
+  "page__p17-01f__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "24deedbcc61aa80dcaf261b83fa5567951a3da04ed4487e78e95e42b0e1ac5f4"
+  },
+  "page__p17-01f": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "bf75b6a83c7f16ba12106a700db59107ab6ed9c9dfdb5b64c47be4b960887253"
+  }
+ },
+ "p17-01g": {
+  "page__p17-01g__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "6960fadcf0ee9e6a2b6027bfdac470117cfad06d91239b6712a0648fd79eb4da"
+  },
+  "page__p17-01g": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "8636b01b96e283afd325e912e0b483c8750117cded0b8a191f536bb1243ffb81"
+  }
+ },
+ "p17-01h": {
+  "page__p17-01h__a2x3": {
+   "aspect": "2:3",
+   "camera_suffix": " \u2014 composed for a 2:3 frame",
+   "prompt_sha": "392b23b3f4e41eb01d6ba53fac26adecf43deb8d7bc552aba3e70d751f80fb38"
+  },
+  "page__p17-01h": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "4bbd5cf5e0cab02dea4633398bcaf002da15c9fc9e197b57f0ecf5999a5e3faf"
+  }
+ },
+ "p17-01i": {
+  "page__p17-01i__a2x3": {
+   "aspect": "2:3",
+   "camera_suffix": " \u2014 composed for a 2:3 frame",
+   "prompt_sha": "ac8929846ed01768dd39879966befccce37fe0df14f8836e914794f9b87717b1"
+  },
+  "page__p17-01i": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "201c4c36ec5bd8029bae13251e7a7a9dd7f9686331725915edda38e6f1a03fc7"
+  }
+ },
+ "p17-01j": {
+  "page__p17-01j__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "31e757082690893c061e77a4926623409c12c7415637f44bdc313646cdfe7217"
+  },
+  "page__p17-01j": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "1c1adcb6d1ff7234611ceb27ab8c43b1e21d82e86d7b5e30dac39eca3908c420"
+  }
+ },
+ "p17-01k": {
+  "page__p17-01k__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "b24d67894447ddc0edcb746258df83f80e71a7444ab5aca9c7e0d0dd2898ba2b"
+  },
+  "page__p17-01k": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "624ff5739d28c75f94e24ae042d13772815bf6f4f1bb02e36a3ff3970dae853f"
+  }
+ },
+ "p17-01m": {
+  "page__p17-01m__a2x3": {
+   "aspect": "2:3",
+   "camera_suffix": " \u2014 composed for a 2:3 frame",
+   "prompt_sha": "c0f312883aab796690d0b7d96c4e338a21446dc4c0545abb99d6e810dd2a2971"
+  },
+  "page__p17-01m": {
+   "aspect": "4:5",
+   "camera_suffix": null,
+   "prompt_sha": "628c11a8657436d6d23c668e7e08e788dbf704f7561a4ad3e3e6a57956e8efb9"
+  }
+ },
+ "p17-01n": {
+  "page__p17-01n__a16x9": {
+   "aspect": "16:9",
+   "camera_suffix": " \u2014 composed for a 16:9 frame",
+   "prompt_sha": "ebe55a5f092bf25ccec20e5649c28b03851f262ccfd8a0f323b7e8f3ae40cea4"
+  },
+  "page__p17-01n": {
+   "aspect": "2:3",
+   "camera_suffix": null,
+   "prompt_sha": "0d4ded27aee58916d6ebe7bb7ca808f4b53b975f56c38b03f517e3e5047d874c"
   }
  }
 }

@@ -1,0 +1,61 @@
+{
+ "job": "page:p17-01h",
+ "pass": true,
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "37b2363f",
+ "winner_file": "_flow/page__p17-01h/37b2363f.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "37b2363f",
+   "file": "_flow/page__p17-01h/37b2363f.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "hip-to-boot, canyon+column, small boot tears, warm rim; best stage-h"
+  },
+  {
+   "flow_id": "895fe72a",
+   "file": "_flow/page__p17-01h__a2x3/895fe72a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good 2:3 alt, thicker thighs, tears slightly more"
+  },
+  {
+   "flow_id": "7ff5b272",
+   "file": "_flow/page__p17-01h__a2x3/7ff5b272.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "good 2:3, strapless top visible, canyon"
+  },
+  {
+   "flow_id": "bdf4b56c",
+   "file": "_flow/page__p17-01h/bdf4b56c.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "clean, similar to winner"
+  },
+  {
+   "flow_id": "a239b6df",
+   "file": "_flow/page__p17-01h/a239b6df.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bg shifted to egg nest/arch; ok"
+  },
+  {
+   "flow_id": "c48e8247",
+   "file": "_flow/page__p17-01h/c48e8247.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "wide stance, odd glow wisps, stronger tears"
+  },
+  {
+   "flow_id": "c743cc98",
+   "file": "_flow/page__p17-01h__a2x3/c743cc98.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "low angle, stairs bg, golden boots; less continuity"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Winner: clean hip-to-boot, parent canyon light, light tears (stage h)."
+}

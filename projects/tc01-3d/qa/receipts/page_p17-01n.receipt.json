@@ -1,0 +1,22 @@
+{
+ "job": "page:p17-01n",
+ "kind": "page",
+ "prompt_sha": "ebe55a5f092bf25ccec20e5649c28b03851f262ccfd8a0f323b7e8f3ae40cea4",
+ "attach": [
+  "turnaround:tess:turnaround_t3",
+  "turnaround:nyx:turnaround_t1b",
+  "scene:lair:medium",
+  "prop:cleaver",
+  "prior:p17-01"
+ ],
+ "aspect": "16:9",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": [
+   "face:tess",
+   "face:nyx"
+  ]
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

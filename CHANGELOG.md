@@ -16,6 +16,12 @@ Categories used per dated section: **Added** / **Changed** / **Fixed** / **Remov
 
 ### Changed
 
+- **TC01 3D remake (`projects/tc01-3d`), round 4 — expanded p17 growth sequence ("more Gribble-like").**
+  - `tools/growth_seq.py` adds 10 beats (p17-01d..n) built from the corpus escalation devices: Tess's bicep and Nyx's thigh each in three stages with zoom escalation (medium → MCU → ECU) and clothing destruction, a reaction close-up of the other woman after each run, a growth-peak roar, and a full-body reveal with the fallen column for scale. New lines use names and loud punctuation.
+  - `tools/subtitle.py` `sfx_fx`: lettered 2D comic SFX overlay (THROB, CREEEAK, RRRIP!, CREAK, SKRITCH, POP! POP!, THOOOM) in the L19 lettering layer, placed by corner and clear of the subtitle band.
+  - Re-rendered p18-01c and p18-02b after fixing showcase prompt text that still asked for sky islands / a halftone void.
+  - Every beat 8 takes, fresh Sonnet judges checked stage-to-stage escalation and coverage; `plan/variants.json` p18-02b base entry given the 16:9 suffix it was actually rendered with (base and alt shared one prompt). Plan stable on recompose, `verify_chain.py` clean.
+
 - **TC01 3D remake (`projects/tc01-3d`), round 3 — backgrounds, muscle showcase, pop-ups, survivors board.**
   - Re-grounded 16 beats that inherited 2D backdrops or location jumps from the source comic (`tools/reground.py`): meadow for Tess's menu/first flex, purple canyon for the p17–p18 growth, shattered plateau for p20–p21; p20-02/03 starfield and p20-04 teal sky removed; p18-02 arms fixed. Two-wave render so the 19 close-ups/triptych parts re-rendered with their new parent as prior (`tools/winner.py` `fresh_only`).
   - Muscle showcase (`tools/showcase.py`): 4 single close-ups plus Tess and Nyx growth triptychs (three renders each, joined by `subtitle.py`).

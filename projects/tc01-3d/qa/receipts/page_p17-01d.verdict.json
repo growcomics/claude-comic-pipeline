@@ -1,0 +1,80 @@
+{
+ "job": "page:p17-01d",
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "61df300b",
+ "winner_file": "_flow/page__p17-01d/61df300b.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "61df300b",
+   "file": "_flow/page__p17-01d/61df300b.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "03b91567",
+   "file": "_flow/page__p17-01d/03b91567.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "hair lighter; arm glow ok"
+  },
+  {
+   "flow_id": "9fab1e1d",
+   "file": "_flow/page__p17-01d/9fab1e1d.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "glow cloud obscures arm"
+  },
+  {
+   "flow_id": "69b2e5cf",
+   "file": "_flow/page__p17-01d__a16x9/69b2e5cf.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "strong runner-up 16:9"
+  },
+  {
+   "flow_id": "89633178",
+   "file": "_flow/page__p17-01d__a16x9/89633178.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "d00eda21",
+   "file": "_flow/page__p17-01d__a16x9/d00eda21.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "f3ce9a49",
+   "file": "_flow/page__p17-01d__a16x9/f3ce9a49.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "369d138b",
+   "file": "_flow/page__p17-01d/369d138b.jpg",
+   "aspect": "4:5",
+   "pass": false,
+   "blocking_defects": [
+    "hair drifts dark grey-black vs brown bun"
+   ],
+   "notes": ""
+  }
+ ],
+ "tags": [
+  "growth-sequence"
+ ],
+ "notes_main": "Stage 1: raised right arm swelling in golden swirl, sleeve stump tight, canyon+column, mouth parted.",
+ "pass": true
+}

@@ -1,0 +1,14 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "centred, angled three-quarter to camera",
+  "pose": "right arm raised and bent at the elbow, fist loosely closed, left hand hovering near the right bicep",
+  "expression": "wide-eyed, lips parted in disbelief, eyes on her own arm"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible",
+  "clothing covers chest and hips completely",
+  "muscle grows but height does not change"
+ ],
+ "lighting": "radiant golden level-up glow pouring off her body, sparks drifting, canyon daylight and settling dust behind, strong warm rim light"
+}

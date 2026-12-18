@@ -50,12 +50,12 @@ B = [
   [], "", "p17-01u", "9:16", "2:3"),
  ("p18-01c", "p18-01", "nyx", "low-angle close-up from behind, rear three-quarter, 35mm, knee height",
   "Body close-up: Nyx shows off her new legs from behind, one boot planted on a mossy rock, long powerful thighs "
-  "and calves, glutes covered by the full-seat leotard, sky islands soft behind.",
+  "and calves, glutes covered by the full-seat leotard, the purple canyon walls and fallen column soft behind.",
   "legs and hips fill the frame, seen from behind, looking back over her shoulder", "one foot up on the rock, hand on hip",
   "proud grin, looking back over her shoulder", [], "", None, "4:5", "9:16"),
  ("p18-02b", "p18-02", "tess", "medium close-up from behind, 50mm, eye-level",
   "Body close-up: Tess hits a back double-biceps pose seen from behind, the sleeveless torn tee stretched over a "
-  "broad muscular back, both biceps peaked, denim cutoffs below; cyan halftone void behind.",
+  "broad muscular back, both biceps peaked, denim cutoffs below; the purple canyon and stone arch behind.",
   "back to camera, centred, head to hips", "back double-biceps flex", "face turned in profile, grinning",
   [], "", None, "4:5", "16:9"),
 ]

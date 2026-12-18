@@ -1,0 +1,83 @@
+{
+ "job": "page:p17-01e",
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "9e73e130",
+ "winner_file": "_flow/page__p17-01e__a2x3/9e73e130.jpg",
+ "winner_aspect": "2:3",
+ "ranked": [
+  {
+   "flow_id": "9e73e130",
+   "file": "_flow/page__p17-01e__a2x3/9e73e130.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "3b0a9878",
+   "file": "_flow/page__p17-01e/3b0a9878.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arm side ambiguous"
+  },
+  {
+   "flow_id": "8ab14a43",
+   "file": "_flow/page__p17-01e/8ab14a43.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up, seam ripping, column bg"
+  },
+  {
+   "flow_id": "9b204d29",
+   "file": "_flow/page__p17-01e/9b204d29.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "9df8f71e",
+   "file": "_flow/page__p17-01e__a2x3/9df8f71e.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "cleaver blade intrudes bottom-right"
+  },
+  {
+   "flow_id": "cf538e6c",
+   "file": "_flow/page__p17-01e__a2x3/cf538e6c.jpg",
+   "aspect": "2:3",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "638bf83e",
+   "file": "_flow/page__p17-01e/638bf83e.jpg",
+   "aspect": "4:5",
+   "pass": false,
+   "blocking_defects": [
+    "hair blonde vs brown"
+   ],
+   "notes": ""
+  },
+  {
+   "flow_id": "b0bd65a0",
+   "file": "_flow/page__p17-01e__a2x3/b0bd65a0.jpg",
+   "aspect": "2:3",
+   "pass": false,
+   "blocking_defects": [
+    "hair blonde vs brown",
+    "arm reads as lowered/left arm, not raised flex"
+   ],
+   "notes": ""
+  }
+ ],
+ "tags": [
+  "growth-sequence"
+ ],
+ "notes_main": "Stage 2: bigger veined sweaty arm, sleeve seam ripping, grin, canyon glow, face visible.",
+ "pass": true
+}

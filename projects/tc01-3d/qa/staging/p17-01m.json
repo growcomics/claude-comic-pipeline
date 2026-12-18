@@ -1,0 +1,14 @@
+{
+ "staging_type": "single-subject",
+ "tess": {
+  "position": "face and shoulders fill the frame from below",
+  "pose": "head thrown back, shoulders flexed",
+  "expression": "roaring, eyes squeezed shut, mouth wide open"
+ },
+ "spatial_rules": [
+  "Only Tess in frame; nobody else visible",
+  "clothing covers chest and hips completely",
+  "muscle grows but height does not change"
+ ],
+ "lighting": "radiant golden level-up glow pouring off her body, sparks drifting, canyon daylight and settling dust behind, strong warm rim light"
+}

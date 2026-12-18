@@ -1,0 +1,79 @@
+{
+  "job": "page:p17-01n",
+  "pass": true,
+  "judge": "sonnet-fresh-growthseq",
+  "winner": "ca407d83",
+  "winner_file": "_flow/page__p17-01n__a16x9/ca407d83.jpg",
+  "winner_aspect": "16:9",
+  "ranked": [
+    {
+      "flow_id": "ca407d83",
+      "file": "_flow/page__p17-01n__a16x9/ca407d83.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "low hero angle, Tess nearer, torn boots visible, column+cleaver scale, stone frame depth"
+    },
+    {
+      "flow_id": "30bc0b4a",
+      "file": "_flow/page__p17-01n__a16x9/30bc0b4a.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "low full-body, clean two-shot, Nyx boots look less burst"
+    },
+    {
+      "flow_id": "bfba1ac5",
+      "file": "_flow/page__p17-01n__a16x9/bfba1ac5.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "arch framing, figures smaller in frame"
+    },
+    {
+      "flow_id": "c79e7fbb",
+      "file": "_flow/page__p17-01n__a16x9/c79e7fbb.jpg",
+      "aspect": "16:9",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "good depth, boots intact-looking"
+    },
+    {
+      "flow_id": "d5fbb6d5",
+      "file": "_flow/page__p17-01n/d5fbb6d5.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, cleaver planted, Tess feet near frame bottom"
+    },
+    {
+      "flow_id": "4d31a7dc",
+      "file": "_flow/page__p17-01n/4d31a7dc.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, near-copy of parent staging"
+    },
+    {
+      "flow_id": "e125dae8",
+      "file": "_flow/page__p17-01n/e125dae8.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, eye-level feel, weaker low angle"
+    },
+    {
+      "flow_id": "467772c1",
+      "file": "_flow/page__p17-01n/467772c1.jpg",
+      "aspect": "2:3",
+      "pass": true,
+      "blocking_defects": [],
+      "notes": "tall, Tess fist lifted, mostly parent-like"
+    }
+  ],
+  "tags": [
+    "growth-sequence",
+    "hero-reveal"
+  ],
+  "notes_main": "All 8 pass: two figures, 4 hands, covered, normal height vs column. 16:9 ca407d83 best low hero angle, depth, torn boots."
+}

@@ -1,0 +1,78 @@
+{
+ "job": "page:p17-01f",
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "0d77068b",
+ "winner_file": "_flow/page__p17-01f__a16x9/0d77068b.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "0d77068b",
+   "file": "_flow/page__p17-01f__a16x9/0d77068b.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "231f810d",
+   "file": "_flow/page__p17-01f/231f810d.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "blonde wisps, shoulder join odd"
+  },
+  {
+   "flow_id": "58fc7fe7",
+   "file": "_flow/page__p17-01f/58fc7fe7.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arm points down, not peak flex"
+  },
+  {
+   "flow_id": "65944ef0",
+   "file": "_flow/page__p17-01f/65944ef0.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up 4:5, matches e composition"
+  },
+  {
+   "flow_id": "f3ee8427",
+   "file": "_flow/page__p17-01f/f3ee8427.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "arm points down"
+  },
+  {
+   "flow_id": "1909674f",
+   "file": "_flow/page__p17-01f__a16x9/1909674f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "ade301e2",
+   "file": "_flow/page__p17-01f__a16x9/ade301e2.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "huge but fist cropped, top-right busy"
+  },
+  {
+   "flow_id": "d58abe8f",
+   "file": "_flow/page__p17-01f__a16x9/d58abe8f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  }
+ ],
+ "tags": [
+  "growth-sequence"
+ ],
+ "notes_main": "Stage 3: peak bicep huge and veined, sleeve burst with flying scraps, fist top-right free.",
+ "pass": true
+}

@@ -1,0 +1,18 @@
+{
+ "job": "page:p17-01i",
+ "kind": "page",
+ "prompt_sha": "201c4c36ec5bd8029bae13251e7a7a9dd7f9686331725915edda38e6f1a03fc7",
+ "attach": [
+  "turnaround:nyx:turnaround_t1b",
+  "scene:lair:medium",
+  "prior:p17-01",
+  "face:nyx"
+ ],
+ "aspect": "4:5",
+ "flags": {
+  "bootstrap": false,
+  "tier_job": false,
+  "dropped_refs": []
+ },
+ "gates_fingerprint": "37472623612ff090"
+}

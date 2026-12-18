@@ -1,0 +1,20 @@
+{
+ "staging_type": "depth-staged",
+ "tess": {
+  "position": "right, a step closer to camera",
+  "pose": "fists at her sides, chest out, cleaver leaning against her leg",
+  "expression": "breathless grin, looking down at her own body"
+ },
+ "nyx": {
+  "position": "left, a step further back, angled toward Tess",
+  "pose": "one hand on her hip, weight on one leg",
+  "expression": "proud smirk, looking at Tess"
+ },
+ "spatial_rules": [
+  "Only Tess and Nyx in frame; nobody else visible",
+  "clothing covers chest and hips completely",
+  "muscle grows but height does not change",
+  "Tess: 2 hands at her sides; Nyx: 1 hand on hip, 1 relaxed; total 4 hands"
+ ],
+ "lighting": "fading golden glow around both figures, canyon daylight, dust settling, warm rim light"
+}

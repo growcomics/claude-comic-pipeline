@@ -1,0 +1,80 @@
+{
+ "job": "page:p17-01k",
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "ef0ac2d8",
+ "winner_file": "_flow/page__p17-01k__a16x9/ef0ac2d8.jpg",
+ "winner_aspect": "16:9",
+ "ranked": [
+  {
+   "flow_id": "ef0ac2d8",
+   "file": "_flow/page__p17-01k__a16x9/ef0ac2d8.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "winner"
+  },
+  {
+   "flow_id": "0c0858a1",
+   "file": "_flow/page__p17-01k/0c0858a1.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "0c11fd68",
+   "file": "_flow/page__p17-01k/0c11fd68.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": ""
+  },
+  {
+   "flow_id": "4771dc22",
+   "file": "_flow/page__p17-01k/4771dc22.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "background is mostly bokeh, canyon weak"
+  },
+  {
+   "flow_id": "b670cb5e",
+   "file": "_flow/page__p17-01k/b670cb5e.jpg",
+   "aspect": "4:5",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up 4:5, canyon+glow"
+  },
+  {
+   "flow_id": "01c2883f",
+   "file": "_flow/page__p17-01k__a16x9/01c2883f.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "stone arch frames, fine"
+  },
+  {
+   "flow_id": "7a41971e",
+   "file": "_flow/page__p17-01k__a16x9/7a41971e.jpg",
+   "aspect": "16:9",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "runner-up 16:9, orange rock top-left"
+  },
+  {
+   "flow_id": "45c6989e",
+   "file": "_flow/page__p17-01k__a16x9/45c6989e.jpg",
+   "aspect": "16:9",
+   "pass": false,
+   "blocking_defects": [
+    "second figure visible in background (S1/C1)"
+   ],
+   "notes": ""
+  }
+ ],
+ "tags": [
+  "growth-sequence"
+ ],
+ "notes_main": "Laughing, mouth open, pointing left, brown bun, canyon column and golden glow.",
+ "pass": true
+}

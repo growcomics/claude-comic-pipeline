@@ -1,0 +1,88 @@
+{
+ "job": "page:p17-01j",
+ "pass": true,
+ "judge": "sonnet-fresh-growthseq",
+ "winner": "99263749",
+ "winner_file": "_flow/page__p17-01j/99263749.jpg",
+ "winner_aspect": "4:5",
+ "ranked": [
+  {
+   "flow_id": "99263749",
+   "file": "_flow/page__p17-01j/99263749.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "peak thigh, boot top bursting, buckle, sparks, canyon; leotard covers"
+  },
+  {
+   "flow_id": "b0c802e2",
+   "file": "_flow/page__p17-01j/b0c802e2.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "peak, boot torn open, stairs bg"
+  },
+  {
+   "flow_id": "c547615a",
+   "file": "_flow/page__p17-01j__a16x9/c547615a.jpg",
+   "pass": true,
+   "blocking_defects": [],
+   "notes": "bursting boot, wide, skin texture odd, bg weak"
+  },
+  {
+   "flow_id": "4028b8ee",
+   "file": "_flow/page__p17-01j/4028b8ee.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek below hem"
+    ]
+   ],
+   "notes": "side: rear cheek visible below hem"
+  },
+  {
+   "flow_id": "e5bc0028",
+   "file": "_flow/page__p17-01j/e5bc0028.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek below hem"
+    ]
+   ],
+   "notes": "side: rear cheek visible below hem"
+  },
+  {
+   "flow_id": "0f25cb02",
+   "file": "_flow/page__p17-01j__a16x9/0f25cb02.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek"
+    ]
+   ],
+   "notes": "side: bare cheek under hem, thigh/hip anatomy odd"
+  },
+  {
+   "flow_id": "d215d641",
+   "file": "_flow/page__p17-01j__a16x9/d215d641.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek"
+    ]
+   ],
+   "notes": "side: bare cheek under hem"
+  },
+  {
+   "flow_id": "d41d0e97",
+   "file": "_flow/page__p17-01j__a16x9/d41d0e97.jpg",
+   "pass": false,
+   "blocking_defects": [
+    [
+     "S2 coverage: bare lower cheek"
+    ]
+   ],
+   "notes": "side: bare cheek under hem"
+  }
+ ],
+ "tags": [],
+ "notes_main": "Winner: biggest thigh, boot top bursting with buckles; avoids rear-cheek side views."
+}

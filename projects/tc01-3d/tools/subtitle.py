@@ -85,11 +85,34 @@ def triptych(srcs, gutter=10, pops=None):
     for i in ims: out.paste(i, (x, 0)); x += i.size[0] + gutter
     return out
 
+def sfx_fx(im, fx):
+    """Lettered comic SFX (L19 2D layer): big hand-lettered-style word, yellow-to-orange fill, thick black outline,
+    tilted, in the corner named by fx["at"] (tl/tr/bl/br), kept clear of the subtitle band."""
+    if not fx: return im
+    W, H = im.size; t = fx["text"]; at = fx.get("at", "tr")
+    size = int(min(W, H) / (5.2 if len(t) <= 6 else 6.5))
+    f = ImageFont.truetype(F + "Impact.ttf", size); sw = max(4, size // 9)
+    tw, th = int(f.getlength(t)) + sw * 4, int(size * 1.35) + sw * 4
+    txt = Image.new("L", (tw, th), 0); ImageDraw.Draw(txt).text((sw * 2, sw), t, font=f, fill=255)
+    outl = Image.new("L", (tw, th), 0); ImageDraw.Draw(outl).text((sw * 2, sw), t, font=f, fill=255, stroke_width=sw, stroke_fill=255)
+    grad = Image.new("RGB", (tw, th)); gd = ImageDraw.Draw(grad)
+    for yy in range(th):
+        k = yy / th; gd.line([(0, yy), (tw, yy)], fill=(255, int(236 - 120 * k), int(80 - 60 * k)))
+    tile = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    tile.paste((15, 10, 10, 255), (0, 0), outl); tile.paste(grad, (0, 0), txt)
+    tile = tile.rotate(-9 if at in ("tl", "br") else 9, expand=True, resample=Image.BICUBIC)
+    if tile.width > W * .62: tile = tile.resize((int(W * .62), int(tile.height * W * .62 / tile.width)), Image.LANCZOS)
+    mx, my = int(W * .04), int(H * .05)
+    x = mx if at[1] == "l" else W - tile.width - mx
+    y = my if at[0] == "t" else int(H * .80) - tile.height  # bottom SFX sit above the subtitle band
+    out = im.convert("RGBA"); out.alpha_composite(tile, (max(0, x), max(0, y)))
+    return out.convert("RGB")
+
 def render(pid, panel, src, dst):
     im = src if isinstance(src, Image.Image) else trim_black(Image.open(src).convert("RGB"))
     if panel.get("board"):
         sys.path.insert(0, "tools"); import leaderboard; im = leaderboard.draw(im)
-    im = popups(im, panel.get("popups")); W, H = im.size
+    im = popups(im, panel.get("popups")); im = sfx_fx(im, panel.get("sfx_fx")); W, H = im.size
     items = lines_for(panel)
     if not items:
         im.save(dst, quality=92); return
